@@ -529,5 +529,22 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_proper_apostrophe_colloquial_and_abbrev_top1(self):
+        """Missing-apostrophe proper nouns, colloquial contractions, and undotted abbrevs suggest gold at Top-1."""
+        test_pairs = [
+            ("Antarktikayı", "Antarktika'yı", 1),
+            ("Danimarkayı", "Danimarka'yı", 1),
+            ("Hindistanı", "Hindistan'ı", 1),
+            ("Mardinin", "Mardin'in", 1),
+            ("Musanın", "Musa'nın", 1),
+            ("Polonyayı", "Polonya'yı", 1),
+            ("anlamıycak", "anlamayacak", 1),
+            ("arıycam", "arayacağım", 1),
+            ("anlatmıycaz", "anlatmayacağız", 1),
+            ("Dr", "Dr.", 1),
+            ("Prof", "Prof.", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
 if __name__ == "__main__":
     unittest.main()

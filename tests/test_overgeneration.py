@@ -174,6 +174,29 @@ class TestOvergenerationProtection(unittest.TestCase):
         leaked = check_illegal_words(illegal)
         self.assertEqual(leaked, [], f"Illegal apostrophed or leaked abbreviation/override forms accepted: {leaked}")
 
+    def test_country_and_proper_noun_leaks_rejected(self):
+        """Un-apostrophed and lowercase country/proper-noun leaks must be rejected."""
+        illegal = [
+            "Cezayirde", "Ermenistana", "Fasta", "Gürcistanda", "Kenyada",
+            "Kuveytte", "Tunusta", "İrlandada", "İzlandada", "Çadda",
+            "cezayir", "ermenistan", "gürcistan", "kenya", "tunus", "fas", "çad",
+        ]
+        leaked = check_illegal_words(illegal)
+        self.assertEqual(leaked, [], f"Country/proper-noun leaks accepted: {leaked}")
+
+    def test_tdk_false_apostrophe_and_abbreviation_traps_rejected(self):
+        """TDK false apostrophe traps, undotted/lowercase abbrevs, and colloquial/circumflex leaks must fail."""
+        illegal = [
+            "Ahmet'ler", "Ayşe'ler", "Türk'ler", "Alman'lar",
+            "Ankara'lı", "İstanbul'lu", "Alman'ca", "Türkçe'de",
+            "İngilizce'nin", "Atatürkçülük'ün", "İstanbullu'ların",
+            "Dr", "Prof", "Doç", "vb", "TC", "Dr'un", "Prof'un",
+            "oecd", "unesco", "botaş", "kosgeb",
+            "burdayım", "burdalar", "nerdesin", "yarence",
+        ]
+        leaked = check_illegal_words(illegal)
+        self.assertEqual(leaked, [], f"False apostrophe, abbreviation, or colloquial traps leaked: {leaked}")
+
 
 if __name__ == "__main__":
     unittest.main()

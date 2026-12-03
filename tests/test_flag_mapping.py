@@ -19,6 +19,7 @@ from utf8_flag_mapping import (
     UTF8_TO_LONG,
     ALL_FLAGS,
     PROPER_NOUN_FLAGS_3,
+    ACRONYM_DERIV_FLAGS,
     STAGE2_VERB_FLAGS,
     remap_flag_string,
 )
@@ -29,7 +30,7 @@ class TestFlagMappingStability(unittest.TestCase):
 
     def test_flag_count_and_uniqueness(self):
         """All long flags must map to unique UTF-8 characters."""
-        self.assertEqual(len(LONG_TO_UTF8), 200, f"Expected 200 flags, got {len(LONG_TO_UTF8)}")
+        self.assertEqual(len(LONG_TO_UTF8), 204, f"Expected 204 flags, got {len(LONG_TO_UTF8)}")
         # All flags except NE->X should have unique codepoints
         non_ne_values = [v for k, v in LONG_TO_UTF8.items() if k != "NE"]
         self.assertEqual(
@@ -43,8 +44,8 @@ class TestFlagMappingStability(unittest.TestCase):
         self.assertEqual(LONG_TO_UTF8["NE"], "X")
 
     def test_proper_noun_3char_remapping(self):
-        """3-char proper noun flags like pBA, pON, pFR must remap cleanly."""
-        for flag in ["pBA", "pBL", "pON", "pOR", "pFN", "pUL"]:
+        """3-char proper noun flags like pBA, pON, pFR and acronym flags aBC..aUC must remap cleanly."""
+        for flag in ["pBA", "pBL", "pON", "pOR", "pFN", "pUL", "aBC", "aOC", "aFC", "aUC"]:
             utf8_char = remap_flag_string(flag)
             self.assertEqual(len(utf8_char), 1)
             self.assertEqual(utf8_char, LONG_TO_UTF8[flag])

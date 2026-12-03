@@ -49,6 +49,9 @@ NUMERAL_FLAGS = [
     "N5", "N6", "N7", "N8", "N9", "NA", "NB", "NC", "ND"
 ]
 
+# Acronym/unit apostrophe-inflection flags for plural & derivational suffixes (e.g. ABD'li, KDV'siz, TL'lik)
+ACRONYM_DERIV_FLAGS = ["aBC", "aOC", "aFC", "aUC"]
+
 # Map each flag to a unique Mathematical Operator codepoint starting at \u2200 (8704)
 LONG_TO_UTF8 = {}
 for idx, flag in enumerate(ALL_FLAGS):
@@ -63,6 +66,9 @@ for idx, flag in enumerate(STAGE2_VERB_FLAGS):
 _offset_num = _offset_s2 + len(STAGE2_VERB_FLAGS)
 for idx, flag in enumerate(NUMERAL_FLAGS):
     LONG_TO_UTF8[flag] = chr(8704 + _offset_num + idx)
+_offset_acro = _offset_num + len(NUMERAL_FLAGS)
+for idx, flag in enumerate(ACRONYM_DERIV_FLAGS):
+    LONG_TO_UTF8[flag] = chr(8704 + _offset_acro + idx)
 
 # Override NE to ASCII 'X' to guarantee correct NEEDAFFIX parsing by Hunspell
 LONG_TO_UTF8["NE"] = "X"
@@ -88,7 +94,7 @@ def remap_flag_string(s: str) -> str:
                 result.append(LONG_TO_UTF8[three])
                 i += 3
                 matched_3 = True
-            elif three in LONG_TO_UTF8 and three.startswith("p") and len(three) == 3 and three[1] in "BOFU" and three[2] in "NLRYAIPC":
+            elif three in LONG_TO_UTF8 and three.startswith(("p", "a")) and len(three) == 3 and three[1] in "BOFU" and three[2] in "NLRYAIPC":
                 # If remaining length is odd, a 3-char match would leave an orphan 1-char.
                 # Check if a 2-char match + next 2-char match can parse cleanly instead:
                 if i + 3 < n and (n - (i + 3)) % 2 != 0:

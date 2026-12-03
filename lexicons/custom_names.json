@@ -7971,11 +7971,6 @@
     "attributes": []
   },
   {
-    "lemma": "Garpkâri",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Garplı",
     "pos": "ProperNoun",
     "attributes": []
@@ -25448,11 +25443,6 @@
     "attributes": []
   },
   {
-    "lemma": "Şarkkâri",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Şarklı",
     "pos": "ProperNoun",
     "attributes": []
@@ -25736,6 +25726,166 @@
   },
   {
     "lemma": "Şırnaklılık",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Dominik",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Lesotho",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Elazığ",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Hakkari",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Berna",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "İrem",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Melis",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Tuğba",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Özdemir",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Öztürk",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Arslan",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Aslı",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Demir",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Doğan",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Duygu",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Gözde",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Gül",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Hande",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Kara",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Kaya",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Kılıç",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Pelin",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Umut",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Yasemin",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Yıldız",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Yılmaz",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Çelik",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Özge",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Şahin",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Alanyalı",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Londralı",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Parizyen",
     "pos": "ProperNoun",
     "attributes": []
   }

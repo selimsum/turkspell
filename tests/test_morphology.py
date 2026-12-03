@@ -223,7 +223,7 @@ class TestAuthorityHeadwords(unittest.TestCase):
             "sürücüsüz", "statüsüz", "kovuksuz", "temsilen", "sanayiinde",
             "buzdağı", "buzdağları", "buzdağında", "buzdağından", "buzdağının",
             "gökcismi", "gökcisimleri", "gökcisimlerinin", "gökcisminde",
-            "fas", "go", "hut", "çad"
+            "Fas", "go", "hut", "Çad"
         ]
         accepted, rejected = check_words(words)
         self.assertEqual(rejected, [], f"Failing authority words: {rejected}")
@@ -942,6 +942,32 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         ]
         _, rej = check_words(valid_words)
         self.assertEqual(rej, [], f"Valid TDK dotted/superscript or control forms rejected: {rej}")
+
+    def test_countries_derived_proper_names_and_dotted_abbrevs(self):
+        """Countries, TDK un-apostrophed proper plurals/derivatives, person names, and dotted abbreviations."""
+        valid_words = [
+            # Countries & provinces with apostrophe
+            "Cezayir'de", "Ermenistan'a", "Fas'ta", "Gürcistan'da", "Kenya'da",
+            "Kuveyt'te", "Tunus'ta", "İrlanda'da", "İzlanda'da", "Çad'da",
+            "Dominik'te", "Lesotho'da",
+            # TDK un-apostrophed proper plurals & derived proper nouns
+            "Ahmetler", "Ayşeler", "Mustafalar", "Türkler", "Türklerde", "Almanlar",
+            "Türkçede", "Türkçenin", "İngilizcenin", "Almancanın",
+            "Ankaralılar", "İstanbulluların", "Atatürkçülüğün", "Osmanlılar",
+            # Acronym/unit apostrophe derivations still valid
+            "ABD'li", "AB'liler", "CHP'li", "KDV'siz", "kg'lık", "cm'lik",
+            # New & homograph person names/surnames + lowercase common nouns
+            "Berna'da", "İrem'in", "Melis'e", "Tuğba'ya", "Özdemir'in", "Öztürk'e",
+            "Demir'de", "Duygu'nun", "Gül'de", "Yılmaz'a", "Şahin'in", "Aslı'ya", "Çelik'te", "Kurt'a",
+            "demir", "duygu", "gül", "şahin", "kurt",
+            # Dotted abbreviations
+            "Tümh.", "İtal.", "Arap.tan", "Doç.un", "Prof.un", "Prof.ün",
+            "Rus.tan", "Yzb.a", "bkz.da", "mad.ye", "md.sinde", "çev.in",
+        ]
+        if not is_tdk_profile():
+            valid_words.extend(["Elazığ'da", "Hakkari'de"])
+        _, rej = check_words(valid_words)
+        self.assertEqual(rej, [], f"Valid proper noun, derived proper, or dotted abbreviation forms rejected: {rej}")
 
 
 if __name__ == "__main__":
