@@ -2398,7 +2398,7 @@ BREAK —
 
 # Suggestion parameters
 KEY {key_param}
-TRY aeinrlıdkmutsboüşzcgçhpvğfjâîûAEİRLNIDKMUTSBOÜŞZCGÇHPVĞFJÂÎÛ'’
+TRY aeinrlıdk'mutsboüşzcgçhpvğfjâîûAEİRLNIDKMUTSBOÜŞZCGÇHPVĞFJÂÎÛ’
 {map_block}
 MAXDIFF 5
 MAXNGRAMSUGS 8
@@ -2807,7 +2807,7 @@ def gen_proper_flags() -> list[str]:
             rules_P.append(sfx(f"{flag_prefix}P", "0", f"'{poss3_v_ins}/{prop_cop}", cond_pattern))
         blocks.append(make_flag_block(f"{flag_prefix}P", unique(rules_P)))
 
-        # --- Copula flag ---
+        # --- Copula flag (pure proper nouns: NO apostrophed plurals or derivational suffixes) ---
         COPULAS_PROP = [
             "'dI", "'dIm", "'dIn", "'dIk", "'dInIz", "'dIlAr",
             "'tI", "'tIm", "'tIn", "'tIk", "'tInIz", "'tIlAr",
@@ -2825,12 +2825,6 @@ def gen_proper_flags() -> list[str]:
             "'ImIz", "'ImIzIn", "'ImIzA", "'ImIzI", "'ImIzdA", "'ImIzdAn", "'ImIzlA",
             # 2pl possessives (consonant-ending stem)
             "'InIz", "'InIzIn", "'InIzA", "'InIzI", "'InIzdA", "'InIzdAn", "'InIzlA",
-            # 3pl possessives
-            "'lArI", "'lArInI", "'lArInA", "'lArIndA", "'lArIndAn", "'lArInIn", "'lArIylA",
-            "'lArIn", "'lArA", "'lArdA", "'lArdAn", "'lArlA",
-            # Plural locative relative-ki (e.g. server'lardaki, server'larındaki)
-            "'lArdAki", "'lArdAkiler", "'lArdAkilerden", "'lArdAkileri",
-            "'lArIndAki", "'lArIndAkiler",
             # 1sg possessives (vowel-ending stem)
             "'m", "'mIn", "'mA", "'mI", "'mdA", "'mdAn", "'mlA",
             # 2sg possessives (vowel-ending stem)
@@ -2841,17 +2835,8 @@ def gen_proper_flags() -> list[str]:
             "'nIz", "'nIzIn", "'nIzA", "'nIzI", "'nIzdA", "'nIzdAn", "'nIzlA",
             # Productive proper noun compounding forms (-spor and -oğlu)
             "spor", "spor'un", "spor'a", "spor'da", "spor'dan", "spor'u", "spor'la",
-            "spor'lu", "spor'lular", "spor'lunun", "spor'luların", "spor'lulara", "spor'lularda", "spor'lulardan",
             "oğlu", "oğlu'nun", "oğlu'na", "oğlu'nda", "oğlu'ndan", "oğlu'nu", "oğlu'yla",
             "oğulları", "oğullarının", "oğullarına", "oğullarında", "oğullarından",
-            # Plural institutional proper noun forms (e.g. Tesisleri'nde, Ödülleri'nde, Elemeleri'nde)
-            "lArI'nIn", "lArI'nA", "lArI'ndA", "lArI'ndAn", "lArI'nI", "lArI'ylA",
-            "lArI'ndAki", "lArI'ndAkiler",
-            # Unit / Abbreviation derivation suffixes (e.g. TL'lik, cm'lik, kg'lık, ABD'li, CHP'liler, KDV'siz)
-            "'lIk", "'lIklAr", "'lIğI", "'lIğIn", "'lIğA", "'lIktA", "'lIktAn",
-            "'lI", "'lIlAr", "'lInIn", "'lIyA", "'lIyI", "'lIdA", "'lIdAn",
-            "'lIlArIn", "'lIlArA", "'lIlArdA", "'lIlArdAn", "'lIlArI",
-            "'sIz", "'sIzlAr", "'cA"
         ]
         rules_C = []
         for cop_tmpl in COPULAS_PROP:
@@ -2859,6 +2844,26 @@ def gen_proper_flags() -> list[str]:
             if resolved:
                 rules_C.append(sfx(f"{flag_prefix}C", "0", resolved, "."))
         blocks.append(make_flag_block(f"{flag_prefix}C", unique(rules_C)))
+
+        # --- Acronym / Unit apostrophe plural & derivation flag (aBC, aOC, aFC, aUC) ---
+        ACRONYM_DERIV_TEMPLATES = [
+            "'lAr", "'lArdIr",
+            "'lArI", "'lArInI", "'lArInA", "'lArIndA", "'lArIndAn", "'lArInIn", "'lArIylA",
+            "'lArIn", "'lArA", "'lArdA", "'lArdAn", "'lArlA",
+            "'lArdAki", "'lArdAkiler", "'lArdAkilerden", "'lArdAkileri",
+            "'lArIndAki", "'lArIndAkiler",
+            "'lIk", "'lIklAr", "'lIğI", "'lIğIn", "'lIğA", "'lIktA", "'lIktAn",
+            "'lI", "'lIlAr", "'lInIn", "'lIyA", "'lIyI", "'lIdA", "'lIdAn",
+            "'lIlArIn", "'lIlArA", "'lIlArdA", "'lIlArdAn", "'lIlArI",
+            "'sIz", "'sIzlAr", "'cA",
+        ]
+        acro_flag = flag_prefix.replace("p", "a") + "C"
+        rules_acro = []
+        for acro_tmpl in ACRONYM_DERIV_TEMPLATES:
+            resolved = harmonize(cop_suffix, acro_tmpl)
+            if resolved:
+                rules_acro.append(sfx(acro_flag, "0", resolved, "."))
+        blocks.append(make_flag_block(acro_flag, unique(rules_acro)))
 
     # -----------------------------------------------------------------------
     # Family BU: back-unrounded (last vowel a/ı) – e.g. İstanbul, Ankara

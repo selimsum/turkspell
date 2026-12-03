@@ -1720,17 +1720,7 @@
     "attributes": []
   },
   {
-    "lemma": "Alb",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Alb.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Alm",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -1741,11 +1731,6 @@
   },
   {
     "lemma": "Ank.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Apt",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -1800,11 +1785,6 @@
     "attributes": []
   },
   {
-    "lemma": "Asb",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Asb.",
     "pos": "ProperNoun",
     "attributes": []
@@ -1816,11 +1796,6 @@
   },
   {
     "lemma": "Atgm.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Atğm",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -4575,11 +4550,6 @@
     "attributes": []
   },
   {
-    "lemma": "Bl",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Bl.",
     "pos": "ProperNoun",
     "attributes": []
@@ -4600,17 +4570,7 @@
     "attributes": []
   },
   {
-    "lemma": "Bn",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Bn.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Bnb",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -4646,11 +4606,6 @@
   },
   {
     "lemma": "Bul.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Bulg",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -4750,17 +4705,7 @@
     "attributes": []
   },
   {
-    "lemma": "Bçvş",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Bçvş.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Böl",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -4826,11 +4771,6 @@
   },
   {
     "lemma": "BŞT",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Bşk",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -6891,11 +6831,6 @@
   },
   {
     "lemma": "CaCO",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Cad",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -9320,17 +9255,7 @@
     "attributes": []
   },
   {
-    "lemma": "Doç",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Doç.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Dr",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -11225,11 +11150,6 @@
     "attributes": []
   },
   {
-    "lemma": "Ecz",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Ecz.",
     "pos": "ProperNoun",
     "attributes": []
@@ -11255,17 +11175,7 @@
     "attributes": []
   },
   {
-    "lemma": "Ens",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Ens.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Erm",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -13096,11 +13006,6 @@
   },
   {
     "lemma": "FZÖ",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Fak",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -15370,11 +15275,6 @@
     "attributes": []
   },
   {
-    "lemma": "Gnkur",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Gnkur.",
     "pos": "ProperNoun",
     "attributes": []
@@ -16990,11 +16890,6 @@
     "attributes": []
   },
   {
-    "lemma": "Hv",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Hv.",
     "pos": "ProperNoun",
     "attributes": []
@@ -17006,11 +16901,6 @@
   },
   {
     "lemma": "Hv. Kuv. K.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Hz",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -21035,11 +20925,6 @@
     "attributes": []
   },
   {
-    "lemma": "Jap",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Jap.",
     "pos": "ProperNoun",
     "attributes": []
@@ -23310,17 +23195,7 @@
     "attributes": []
   },
   {
-    "lemma": "Kora",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Kora.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Korg",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -23346,11 +23221,6 @@
   },
   {
     "lemma": "Kur. Bşk.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Kuv",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -25296,11 +25166,6 @@
   },
   {
     "lemma": "LZX",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Lat",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -28140,17 +28005,7 @@
     "attributes": []
   },
   {
-    "lemma": "Mac",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Mac.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Mah",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -28167,11 +28022,6 @@
   {
     "lemma": "Mbps",
     "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "Md",
-    "pos": "ProperNoun",
     "attributes": []
   },
   {
@@ -28295,17 +28145,7 @@
     "attributes": []
   },
   {
-    "lemma": "Müh",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Müh.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Mür",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -30150,11 +29990,6 @@
     "attributes": []
   },
   {
-    "lemma": "Nö",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Nö.",
     "pos": "ProperNoun",
     "attributes": []
@@ -31480,27 +31315,12 @@
     "attributes": []
   },
   {
-    "lemma": "Okt",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Okt.",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
-    "lemma": "Onb",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Onb.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Opr",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -31535,11 +31355,6 @@
     "attributes": []
   },
   {
-    "lemma": "Ord",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Ord.",
     "pos": "ProperNoun",
     "attributes": []
@@ -31560,17 +31375,7 @@
     "attributes": []
   },
   {
-    "lemma": "Ort",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Ort.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Osm",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -34110,17 +33915,7 @@
     "attributes": []
   },
   {
-    "lemma": "Port",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Port.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Prof",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -38100,11 +37895,6 @@
     "attributes": []
   },
   {
-    "lemma": "Sb",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Sb.",
     "pos": "ProperNoun",
     "attributes": []
@@ -38115,17 +37905,7 @@
     "attributes": []
   },
   {
-    "lemma": "Sn",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Sn.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Sok",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -38136,11 +37916,6 @@
   },
   {
     "lemma": "Sr.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Srp",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -38516,11 +38291,6 @@
   },
   {
     "lemma": "TBİD",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TC",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -42786,11 +42556,6 @@
   },
   {
     "lemma": "Uz. J.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Uzm",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -48175,27 +47940,12 @@
     "attributes": []
   },
   {
-    "lemma": "age",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "age.",
     "pos": "Noun",
     "attributes": []
   },
   {
-    "lemma": "agm",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "agm.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "agy",
     "pos": "Noun",
     "attributes": []
   },
@@ -48206,11 +47956,6 @@
   },
   {
     "lemma": "am",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "anat",
     "pos": "Noun",
     "attributes": []
   },
@@ -48240,17 +47985,7 @@
     "attributes": []
   },
   {
-    "lemma": "astr",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "astr.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "astrol",
     "pos": "Noun",
     "attributes": []
   },
@@ -48300,17 +48035,7 @@
     "attributes": []
   },
   {
-    "lemma": "biy",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "biy.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "bk",
     "pos": "Noun",
     "attributes": []
   },
@@ -48321,11 +48046,6 @@
   },
   {
     "lemma": "bkz.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "bl",
     "pos": "Noun",
     "attributes": []
   },
@@ -48351,11 +48071,6 @@
   },
   {
     "lemma": "bps",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "bs",
     "pos": "Noun",
     "attributes": []
   },
@@ -48426,11 +48141,6 @@
   },
   {
     "lemma": "cos",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "coğ",
     "pos": "Noun",
     "attributes": []
   },
@@ -48525,11 +48235,6 @@
     "attributes": []
   },
   {
-    "lemma": "doğ",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "doğ.",
     "pos": "Noun",
     "attributes": []
@@ -48540,17 +48245,7 @@
     "attributes": []
   },
   {
-    "lemma": "drl",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "drl.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "dzl",
     "pos": "Noun",
     "attributes": []
   },
@@ -48600,17 +48295,7 @@
     "attributes": []
   },
   {
-    "lemma": "ed",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "ed.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "ekon",
     "pos": "Noun",
     "attributes": []
   },
@@ -48630,11 +48315,6 @@
     "attributes": []
   },
   {
-    "lemma": "fel",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "fel.",
     "pos": "Noun",
     "attributes": []
@@ -48650,17 +48330,7 @@
     "attributes": []
   },
   {
-    "lemma": "fiz",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "fiz.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "fizy",
     "pos": "Noun",
     "attributes": []
   },
@@ -48705,11 +48375,6 @@
     "attributes": []
   },
   {
-    "lemma": "geom",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "geom.",
     "pos": "Noun",
     "attributes": []
@@ -48717,11 +48382,6 @@
   {
     "lemma": "giib",
     "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "gn",
-    "pos": "Noun",
     "attributes": []
   },
   {
@@ -48775,22 +48435,12 @@
     "attributes": []
   },
   {
-    "lemma": "hek",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "hek.",
     "pos": "Noun",
     "attributes": []
   },
   {
     "lemma": "hl",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "hlk",
     "pos": "Noun",
     "attributes": []
   },
@@ -48806,11 +48456,6 @@
   },
   {
     "lemma": "hp",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "huk",
     "pos": "Noun",
     "attributes": []
   },
@@ -48851,11 +48496,6 @@
   },
   {
     "lemma": "işl.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "jeol",
     "pos": "Noun",
     "attributes": []
   },
@@ -48981,11 +48621,6 @@
   },
   {
     "lemma": "km2",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "koor",
     "pos": "Noun",
     "attributes": []
   },
@@ -49160,11 +48795,6 @@
     "attributes": []
   },
   {
-    "lemma": "mec",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "mec.",
     "pos": "Noun",
     "attributes": []
@@ -49251,11 +48881,6 @@
   },
   {
     "lemma": "m³",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "müz",
     "pos": "Noun",
     "attributes": []
   },
@@ -49360,11 +48985,6 @@
     "attributes": []
   },
   {
-    "lemma": "psikol",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "psikol.",
     "pos": "Noun",
     "attributes": []
@@ -49415,11 +49035,6 @@
     "attributes": []
   },
   {
-    "lemma": "sa",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "sa.",
     "pos": "Noun",
     "attributes": []
@@ -49432,11 +49047,6 @@
   {
     "lemma": "sdu",
     "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "sf",
-    "pos": "Noun",
     "attributes": []
   },
   {
@@ -49460,11 +49070,6 @@
     "attributes": []
   },
   {
-    "lemma": "snt",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "snt.",
     "pos": "Noun",
     "attributes": []
@@ -49476,11 +49081,6 @@
   },
   {
     "lemma": "sos.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "sp",
     "pos": "Noun",
     "attributes": []
   },
@@ -49610,11 +49210,6 @@
     "attributes": []
   },
   {
-    "lemma": "vb",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "vb.",
     "pos": "Noun",
     "attributes": []
@@ -49622,11 +49217,6 @@
   {
     "lemma": "vd.",
     "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "vs",
-    "pos": "ProperNoun",
     "attributes": []
   },
   {
@@ -50350,11 +49940,6 @@
     "attributes": []
   },
   {
-    "lemma": "Çvş",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Çvş.",
     "pos": "ProperNoun",
     "attributes": []
@@ -50820,11 +50405,6 @@
     "attributes": []
   },
   {
-    "lemma": "Öğr",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Öğr.",
     "pos": "ProperNoun",
     "attributes": []
@@ -51062,11 +50642,6 @@
   {
     "lemma": "Üçvş.",
     "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "çev",
-    "pos": "Noun",
     "attributes": []
   },
   {
@@ -52215,22 +51790,12 @@
     "attributes": []
   },
   {
-    "lemma": "İsp",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "İsp.",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
     "lemma": "İst.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "İt",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -52525,11 +52090,6 @@
     "attributes": []
   },
   {
-    "lemma": "Şb",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Şb.",
     "pos": "ProperNoun",
     "attributes": []
@@ -52571,6 +52131,31 @@
   },
   {
     "lemma": "şbu",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Tümh.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "İtal.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Arap.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "md.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "felse.",
     "pos": "ProperNoun",
     "attributes": []
   }

@@ -20,7 +20,7 @@ BREAK —
 
 # Suggestion parameters
 KEY qwertyuıopğü|asdfghjklşi|zxcvbnmöç|QWERTYUIOPĞÜ|ASDFGHJKLŞİ|ZXCVBNMÖÇ|qaz|wsx|edc|rfv|tgb|yhn|ujm|ıkö|olç|pş|ği|QAZ|WSX|EDC|RFV|TGB|YHN|UJM|IKÖ|OLÇ|PŞ|Ğİ|wa|esz|rdx|tfc|ygv|uhb|ıjn|okm|plö|ğşç|üi|WA|ESZ|RDX|TFC|YGV|UHB|IJN|OKM|PLÖ|ĞŞÇ|Üİ|qs|wd|ef|rg|th|yj|uı|ık|ol|pş|ğü|sx|dc|fv|gb|hn|jm|kö|lç|fgğıodrnhpqw|uieaütkmlyşx|jövcçzsb|FGĞIODRNHPQW|UİEAÜTKMLYŞX|JÖVCÇZSB|fuj|giö|ğev|ıac|oüç|dtz|rks|nmb|hl|py|qş|wx|FUJ|GİÖ|ĞEV|IAC|OÜÇ|DTZ|RKS|NMB|HL|PY|QŞ|WX|fi|ge|ğa|ıü|ot|dk|rm|nl|hy|pş|qx
-TRY aeinrlıdkmutsboüşzcgçhpvğfjâîûAEİRLNIDKMUTSBOÜŞZCGÇHPVĞFJÂÎÛ'’
+TRY aeinrlıdk'mutsboüşzcgçhpvğfjâîûAEİRLNIDKMUTSBOÜŞZCGÇHPVĞFJÂÎÛ’
 MAP 14
 MAP aâAÂ
 MAP uûUÛ
@@ -39,7 +39,106 @@ MAP '’‘
 MAXDIFF 5
 MAXNGRAMSUGS 8
 
-REP 3158
+REP 3257
+REP sından$ 'sından
+REP sinden$ 'sinden
+REP sundan$ 'sundan
+REP sünden$ 'sünden
+REP sında$ 'sında
+REP sinde$ 'sinde
+REP sunda$ 'sunda
+REP sünde$ 'sünde
+REP sının$ 'sının
+REP sinin$ 'sinin
+REP sunun$ 'sunun
+REP sünün$ 'sünün
+REP sına$ 'sına
+REP sine$ 'sine
+REP suna$ 'suna
+REP süne$ 'süne
+REP sını$ 'sını
+REP sini$ 'sini
+REP sunu$ 'sunu
+REP sünü$ 'sünü
+REP nın$ 'nın
+REP nin$ 'nin
+REP nun$ 'nun
+REP nün$ 'nün
+REP dan$ 'dan
+REP den$ 'den
+REP tan$ 'tan
+REP ten$ 'ten
+REP yla$ 'yla
+REP yle$ 'yle
+REP da$ 'da
+REP de$ 'de
+REP ta$ 'ta
+REP te$ 'te
+REP yı$ 'yı
+REP yi$ 'yi
+REP yu$ 'yu
+REP yü$ 'yü
+REP ya$ 'ya
+REP ye$ 'ye
+REP la$ 'la
+REP le$ 'le
+REP ın$ 'ın
+REP in$ 'in
+REP un$ 'un
+REP ün$ 'ün
+REP ı$ 'ı
+REP i$ 'i
+REP u$ 'u
+REP ü$ 'ü
+REP a$ 'a
+REP e$ 'e
+REP ıycak$ ayacak
+REP ıycam$ ayacağım
+REP ıycaz$ ayacağız
+REP ıycaksın$ ayacaksın
+REP ıycaksınız$ ayacaksınız
+REP ıycaklar$ ayacaklar
+REP iycek$ eyecek
+REP iycem$ eyeceğim
+REP iycez$ eyeceğiz
+REP iyceksin$ eyeceksin
+REP iyceksiniz$ eyeceksiniz
+REP iycekler$ eyecekler
+REP ıcak$ acak
+REP ıcam$ acağım
+REP ıcaz$ acağız
+REP icek$ ecek
+REP icem$ eceğim
+REP icez$ eceğiz
+REP ^burda burada
+REP ^nerde nerede
+REP ^orda orada
+REP ^şurda şurada
+REP mıyom$ mıyorum
+REP miyom$ miyorum
+REP muyom$ muyorum
+REP müyom$ müyorum
+REP ^TC$ T.C.
+REP ^Dr$ Dr.
+REP ^Prof$ Prof.
+REP ^Doç$ Doç.
+REP ^Alb$ Alb.
+REP ^Bnb$ Bnb.
+REP ^Korg$ Korg.
+REP ^Müh$ Müh.
+REP ^vb$ vb.
+REP ^vs$ vs.
+REP ^bkz$ bkz.
+REP Dr' Dr.
+REP Prof' Prof.
+REP Doç' Doç.
+REP Alb' Alb.
+REP Müh' Müh.
+REP Alm' Alm.
+REP Arap' Arap.
+REP Rus' Rus.
+REP Av' Av.
+REP çev' çev.
 REP bakicısıyla bakıcısıyla
 REP etkinleştirim etkinleştirdim
 REP mezhebide mezhebinde
@@ -30417,7 +30516,7 @@ SFX ⊎ k ğı'ndakiydi k
 SFX ⊎ k ğı'ndakiymiş k
 SFX ⊎ k ğı'ndakiyken k
 
-SFX ⊏ Y 168
+SFX ⊏ Y 111
 SFX ⊏ 0 'dı .
 SFX ⊏ 0 'dım .
 SFX ⊏ 0 'dın .
@@ -30446,12 +30545,10 @@ SFX ⊏ 0 'ım .
 SFX ⊏ 0 'sın .
 SFX ⊏ 0 'ız .
 SFX ⊏ 0 'sınız .
-SFX ⊏ 0 'lar .
 SFX ⊏ 0 'dır .
 SFX ⊏ 0 'tır .
 SFX ⊏ 0 'dırlar .
 SFX ⊏ 0 'tırlar .
-SFX ⊏ 0 'lardır .
 SFX ⊏ 0 'ken .
 SFX ⊏ 0 'ımdır .
 SFX ⊏ 0 'sındır .
@@ -30484,24 +30581,6 @@ SFX ⊏ 0 'ınızı .
 SFX ⊏ 0 'ınızda .
 SFX ⊏ 0 'ınızdan .
 SFX ⊏ 0 'ınızla .
-SFX ⊏ 0 'ları .
-SFX ⊏ 0 'larını .
-SFX ⊏ 0 'larına .
-SFX ⊏ 0 'larında .
-SFX ⊏ 0 'larından .
-SFX ⊏ 0 'larının .
-SFX ⊏ 0 'larıyla .
-SFX ⊏ 0 'ların .
-SFX ⊏ 0 'lara .
-SFX ⊏ 0 'larda .
-SFX ⊏ 0 'lardan .
-SFX ⊏ 0 'larla .
-SFX ⊏ 0 'lardaki .
-SFX ⊏ 0 'lardakiler .
-SFX ⊏ 0 'lardakilerden .
-SFX ⊏ 0 'lardakileri .
-SFX ⊏ 0 'larındaki .
-SFX ⊏ 0 'larındakiler .
 SFX ⊏ 0 'm .
 SFX ⊏ 0 'mın .
 SFX ⊏ 0 'ma .
@@ -30537,13 +30616,6 @@ SFX ⊏ 0 spor'da .
 SFX ⊏ 0 spor'dan .
 SFX ⊏ 0 spor'u .
 SFX ⊏ 0 spor'la .
-SFX ⊏ 0 spor'lu .
-SFX ⊏ 0 spor'lular .
-SFX ⊏ 0 spor'lunun .
-SFX ⊏ 0 spor'luların .
-SFX ⊏ 0 spor'lulara .
-SFX ⊏ 0 spor'lularda .
-SFX ⊏ 0 spor'lulardan .
 SFX ⊏ 0 oğlu [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊏ 0 oğlu'nun [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊏ 0 oğlu'na [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
@@ -30556,36 +30628,6 @@ SFX ⊏ 0 oğullarının [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊏ 0 oğullarına [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊏ 0 oğullarında [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊏ 0 oğullarından [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
-SFX ⊏ 0 ları'nın .
-SFX ⊏ 0 ları'na .
-SFX ⊏ 0 ları'nda .
-SFX ⊏ 0 ları'ndan .
-SFX ⊏ 0 ları'nı .
-SFX ⊏ 0 ları'yla .
-SFX ⊏ 0 ları'ndaki .
-SFX ⊏ 0 ları'ndakiler .
-SFX ⊏ 0 'lık .
-SFX ⊏ 0 'lıklar .
-SFX ⊏ 0 'lığı .
-SFX ⊏ 0 'lığın .
-SFX ⊏ 0 'lığa .
-SFX ⊏ 0 'lıkta .
-SFX ⊏ 0 'lıktan .
-SFX ⊏ 0 'lı .
-SFX ⊏ 0 'lılar .
-SFX ⊏ 0 'lının .
-SFX ⊏ 0 'lıya .
-SFX ⊏ 0 'lıyı .
-SFX ⊏ 0 'lıda .
-SFX ⊏ 0 'lıdan .
-SFX ⊏ 0 'lıların .
-SFX ⊏ 0 'lılara .
-SFX ⊏ 0 'lılarda .
-SFX ⊏ 0 'lılardan .
-SFX ⊏ 0 'lıları .
-SFX ⊏ 0 'sız .
-SFX ⊏ 0 'sızlar .
-SFX ⊏ 0 'ca .
 
 SFX ⊐ Y 420
 SFX ⊐ 0 'un [^aeıioöuüâîûAEIİOÖUÜÂÎÛ]
@@ -31815,7 +31857,7 @@ SFX ⊖ k ğu'ndakiydi k
 SFX ⊖ k ğu'ndakiymiş k
 SFX ⊖ k ğu'ndakiyken k
 
-SFX ⊗ Y 168
+SFX ⊗ Y 111
 SFX ⊗ 0 'du .
 SFX ⊗ 0 'dum .
 SFX ⊗ 0 'dun .
@@ -31844,12 +31886,10 @@ SFX ⊗ 0 'um .
 SFX ⊗ 0 'sun .
 SFX ⊗ 0 'uz .
 SFX ⊗ 0 'sunuz .
-SFX ⊗ 0 'lar .
 SFX ⊗ 0 'dur .
 SFX ⊗ 0 'tur .
 SFX ⊗ 0 'durlar .
 SFX ⊗ 0 'turlar .
-SFX ⊗ 0 'lardır .
 SFX ⊗ 0 'ken .
 SFX ⊗ 0 'umdur .
 SFX ⊗ 0 'sundur .
@@ -31882,24 +31922,6 @@ SFX ⊗ 0 'unuzu .
 SFX ⊗ 0 'unuzda .
 SFX ⊗ 0 'unuzdan .
 SFX ⊗ 0 'unuzla .
-SFX ⊗ 0 'ları .
-SFX ⊗ 0 'larını .
-SFX ⊗ 0 'larına .
-SFX ⊗ 0 'larında .
-SFX ⊗ 0 'larından .
-SFX ⊗ 0 'larının .
-SFX ⊗ 0 'larıyla .
-SFX ⊗ 0 'ların .
-SFX ⊗ 0 'lara .
-SFX ⊗ 0 'larda .
-SFX ⊗ 0 'lardan .
-SFX ⊗ 0 'larla .
-SFX ⊗ 0 'lardaki .
-SFX ⊗ 0 'lardakiler .
-SFX ⊗ 0 'lardakilerden .
-SFX ⊗ 0 'lardakileri .
-SFX ⊗ 0 'larındaki .
-SFX ⊗ 0 'larındakiler .
 SFX ⊗ 0 'm .
 SFX ⊗ 0 'mun .
 SFX ⊗ 0 'ma .
@@ -31935,13 +31957,6 @@ SFX ⊗ 0 spor'da .
 SFX ⊗ 0 spor'dan .
 SFX ⊗ 0 spor'u .
 SFX ⊗ 0 spor'la .
-SFX ⊗ 0 spor'lu .
-SFX ⊗ 0 spor'lular .
-SFX ⊗ 0 spor'lunun .
-SFX ⊗ 0 spor'luların .
-SFX ⊗ 0 spor'lulara .
-SFX ⊗ 0 spor'lularda .
-SFX ⊗ 0 spor'lulardan .
 SFX ⊗ 0 oğlu [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊗ 0 oğlu'nun [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊗ 0 oğlu'na [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
@@ -31954,36 +31969,6 @@ SFX ⊗ 0 oğullarının [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊗ 0 oğullarına [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊗ 0 oğullarında [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊗ 0 oğullarından [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
-SFX ⊗ 0 ları'nın .
-SFX ⊗ 0 ları'na .
-SFX ⊗ 0 ları'nda .
-SFX ⊗ 0 ları'ndan .
-SFX ⊗ 0 ları'nı .
-SFX ⊗ 0 ları'yla .
-SFX ⊗ 0 ları'ndaki .
-SFX ⊗ 0 ları'ndakiler .
-SFX ⊗ 0 'luk .
-SFX ⊗ 0 'luklar .
-SFX ⊗ 0 'luğu .
-SFX ⊗ 0 'luğun .
-SFX ⊗ 0 'luğa .
-SFX ⊗ 0 'lukta .
-SFX ⊗ 0 'luktan .
-SFX ⊗ 0 'lu .
-SFX ⊗ 0 'lular .
-SFX ⊗ 0 'lunun .
-SFX ⊗ 0 'luya .
-SFX ⊗ 0 'luyu .
-SFX ⊗ 0 'luda .
-SFX ⊗ 0 'ludan .
-SFX ⊗ 0 'luların .
-SFX ⊗ 0 'lulara .
-SFX ⊗ 0 'lularda .
-SFX ⊗ 0 'lulardan .
-SFX ⊗ 0 'luları .
-SFX ⊗ 0 'suz .
-SFX ⊗ 0 'suzlar .
-SFX ⊗ 0 'ca .
 
 SFX ⊘ Y 532
 SFX ⊘ 0 'in [^aeıioöuüâîûAEIİOÖUÜÂÎÛ]
@@ -33333,7 +33318,7 @@ SFX ⊞ k ği'ndekiydi k
 SFX ⊞ k ği'ndekiymiş k
 SFX ⊞ k ği'ndekiyken k
 
-SFX ⊟ Y 168
+SFX ⊟ Y 111
 SFX ⊟ 0 'di .
 SFX ⊟ 0 'dim .
 SFX ⊟ 0 'din .
@@ -33362,12 +33347,10 @@ SFX ⊟ 0 'im .
 SFX ⊟ 0 'sin .
 SFX ⊟ 0 'iz .
 SFX ⊟ 0 'siniz .
-SFX ⊟ 0 'ler .
 SFX ⊟ 0 'dir .
 SFX ⊟ 0 'tir .
 SFX ⊟ 0 'dirler .
 SFX ⊟ 0 'tirler .
-SFX ⊟ 0 'lerdir .
 SFX ⊟ 0 'ken .
 SFX ⊟ 0 'imdir .
 SFX ⊟ 0 'sindir .
@@ -33400,24 +33383,6 @@ SFX ⊟ 0 'inizi .
 SFX ⊟ 0 'inizde .
 SFX ⊟ 0 'inizden .
 SFX ⊟ 0 'inizle .
-SFX ⊟ 0 'leri .
-SFX ⊟ 0 'lerini .
-SFX ⊟ 0 'lerine .
-SFX ⊟ 0 'lerinde .
-SFX ⊟ 0 'lerinden .
-SFX ⊟ 0 'lerinin .
-SFX ⊟ 0 'leriyle .
-SFX ⊟ 0 'lerin .
-SFX ⊟ 0 'lere .
-SFX ⊟ 0 'lerde .
-SFX ⊟ 0 'lerden .
-SFX ⊟ 0 'lerle .
-SFX ⊟ 0 'lerdeki .
-SFX ⊟ 0 'lerdekiler .
-SFX ⊟ 0 'lerdekilerden .
-SFX ⊟ 0 'lerdekileri .
-SFX ⊟ 0 'lerindeki .
-SFX ⊟ 0 'lerindekiler .
 SFX ⊟ 0 'm .
 SFX ⊟ 0 'min .
 SFX ⊟ 0 'me .
@@ -33453,13 +33418,6 @@ SFX ⊟ 0 spor'da .
 SFX ⊟ 0 spor'dan .
 SFX ⊟ 0 spor'u .
 SFX ⊟ 0 spor'la .
-SFX ⊟ 0 spor'lu .
-SFX ⊟ 0 spor'lular .
-SFX ⊟ 0 spor'lunun .
-SFX ⊟ 0 spor'luların .
-SFX ⊟ 0 spor'lulara .
-SFX ⊟ 0 spor'lularda .
-SFX ⊟ 0 spor'lulardan .
 SFX ⊟ 0 oğlu [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊟ 0 oğlu'nun [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊟ 0 oğlu'na [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
@@ -33472,36 +33430,6 @@ SFX ⊟ 0 oğullarının [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊟ 0 oğullarına [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊟ 0 oğullarında [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊟ 0 oğullarından [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
-SFX ⊟ 0 leri'nin .
-SFX ⊟ 0 leri'ne .
-SFX ⊟ 0 leri'nde .
-SFX ⊟ 0 leri'nden .
-SFX ⊟ 0 leri'ni .
-SFX ⊟ 0 leri'yle .
-SFX ⊟ 0 leri'ndeki .
-SFX ⊟ 0 leri'ndekiler .
-SFX ⊟ 0 'lik .
-SFX ⊟ 0 'likler .
-SFX ⊟ 0 'liği .
-SFX ⊟ 0 'liğin .
-SFX ⊟ 0 'liğe .
-SFX ⊟ 0 'likte .
-SFX ⊟ 0 'likten .
-SFX ⊟ 0 'li .
-SFX ⊟ 0 'liler .
-SFX ⊟ 0 'linin .
-SFX ⊟ 0 'liye .
-SFX ⊟ 0 'liyi .
-SFX ⊟ 0 'lide .
-SFX ⊟ 0 'liden .
-SFX ⊟ 0 'lilerin .
-SFX ⊟ 0 'lilere .
-SFX ⊟ 0 'lilerde .
-SFX ⊟ 0 'lilerden .
-SFX ⊟ 0 'lileri .
-SFX ⊟ 0 'siz .
-SFX ⊟ 0 'sizler .
-SFX ⊟ 0 'ce .
 
 SFX ⊠ Y 392
 SFX ⊠ 0 'ün [^aeıioöuüâîûAEIİOÖUÜÂÎÛ]
@@ -34701,7 +34629,7 @@ SFX ⊦ k ğü'ndekiydi k
 SFX ⊦ k ğü'ndekiymiş k
 SFX ⊦ k ğü'ndekiyken k
 
-SFX ⊧ Y 168
+SFX ⊧ Y 111
 SFX ⊧ 0 'dü .
 SFX ⊧ 0 'düm .
 SFX ⊧ 0 'dün .
@@ -34730,12 +34658,10 @@ SFX ⊧ 0 'üm .
 SFX ⊧ 0 'sün .
 SFX ⊧ 0 'üz .
 SFX ⊧ 0 'sünüz .
-SFX ⊧ 0 'ler .
 SFX ⊧ 0 'dür .
 SFX ⊧ 0 'tür .
 SFX ⊧ 0 'dürler .
 SFX ⊧ 0 'türler .
-SFX ⊧ 0 'lerdir .
 SFX ⊧ 0 'ken .
 SFX ⊧ 0 'ümdür .
 SFX ⊧ 0 'sündür .
@@ -34768,24 +34694,6 @@ SFX ⊧ 0 'ünüzü .
 SFX ⊧ 0 'ünüzde .
 SFX ⊧ 0 'ünüzden .
 SFX ⊧ 0 'ünüzle .
-SFX ⊧ 0 'leri .
-SFX ⊧ 0 'lerini .
-SFX ⊧ 0 'lerine .
-SFX ⊧ 0 'lerinde .
-SFX ⊧ 0 'lerinden .
-SFX ⊧ 0 'lerinin .
-SFX ⊧ 0 'leriyle .
-SFX ⊧ 0 'lerin .
-SFX ⊧ 0 'lere .
-SFX ⊧ 0 'lerde .
-SFX ⊧ 0 'lerden .
-SFX ⊧ 0 'lerle .
-SFX ⊧ 0 'lerdeki .
-SFX ⊧ 0 'lerdekiler .
-SFX ⊧ 0 'lerdekilerden .
-SFX ⊧ 0 'lerdekileri .
-SFX ⊧ 0 'lerindeki .
-SFX ⊧ 0 'lerindekiler .
 SFX ⊧ 0 'm .
 SFX ⊧ 0 'mün .
 SFX ⊧ 0 'me .
@@ -34821,13 +34729,6 @@ SFX ⊧ 0 spor'da .
 SFX ⊧ 0 spor'dan .
 SFX ⊧ 0 spor'u .
 SFX ⊧ 0 spor'la .
-SFX ⊧ 0 spor'lu .
-SFX ⊧ 0 spor'lular .
-SFX ⊧ 0 spor'lunun .
-SFX ⊧ 0 spor'luların .
-SFX ⊧ 0 spor'lulara .
-SFX ⊧ 0 spor'lularda .
-SFX ⊧ 0 spor'lulardan .
 SFX ⊧ 0 oğlu [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊧ 0 oğlu'nun [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊧ 0 oğlu'na [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
@@ -34840,36 +34741,6 @@ SFX ⊧ 0 oğullarının [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊧ 0 oğullarına [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊧ 0 oğullarında [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊧ 0 oğullarından [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
-SFX ⊧ 0 leri'nin .
-SFX ⊧ 0 leri'ne .
-SFX ⊧ 0 leri'nde .
-SFX ⊧ 0 leri'nden .
-SFX ⊧ 0 leri'ni .
-SFX ⊧ 0 leri'yle .
-SFX ⊧ 0 leri'ndeki .
-SFX ⊧ 0 leri'ndekiler .
-SFX ⊧ 0 'lük .
-SFX ⊧ 0 'lükler .
-SFX ⊧ 0 'lüğü .
-SFX ⊧ 0 'lüğün .
-SFX ⊧ 0 'lüğe .
-SFX ⊧ 0 'lükte .
-SFX ⊧ 0 'lükten .
-SFX ⊧ 0 'lü .
-SFX ⊧ 0 'lüler .
-SFX ⊧ 0 'lünün .
-SFX ⊧ 0 'lüye .
-SFX ⊧ 0 'lüyü .
-SFX ⊧ 0 'lüde .
-SFX ⊧ 0 'lüden .
-SFX ⊧ 0 'lülerin .
-SFX ⊧ 0 'lülere .
-SFX ⊧ 0 'lülerde .
-SFX ⊧ 0 'lülerden .
-SFX ⊧ 0 'lüleri .
-SFX ⊧ 0 'süz .
-SFX ⊧ 0 'süzler .
-SFX ⊧ 0 'ce .
 
 SFX ⊨ Y 18
 SFX ⊨ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aâı]
@@ -38257,4 +38128,180 @@ SFX ⋇ 0 deymiş [.]
 SFX ⋇ 0 deyse [.]
 SFX ⋇ 0 dendir [.]
 SFX ⋇ 0 dendi [.]
+
+SFX ⋈ Y 42
+SFX ⋈ 0 'lar .
+SFX ⋈ 0 'lardır .
+SFX ⋈ 0 'ları .
+SFX ⋈ 0 'larını .
+SFX ⋈ 0 'larına .
+SFX ⋈ 0 'larında .
+SFX ⋈ 0 'larından .
+SFX ⋈ 0 'larının .
+SFX ⋈ 0 'larıyla .
+SFX ⋈ 0 'ların .
+SFX ⋈ 0 'lara .
+SFX ⋈ 0 'larda .
+SFX ⋈ 0 'lardan .
+SFX ⋈ 0 'larla .
+SFX ⋈ 0 'lardaki .
+SFX ⋈ 0 'lardakiler .
+SFX ⋈ 0 'lardakilerden .
+SFX ⋈ 0 'lardakileri .
+SFX ⋈ 0 'larındaki .
+SFX ⋈ 0 'larındakiler .
+SFX ⋈ 0 'lık .
+SFX ⋈ 0 'lıklar .
+SFX ⋈ 0 'lığı .
+SFX ⋈ 0 'lığın .
+SFX ⋈ 0 'lığa .
+SFX ⋈ 0 'lıkta .
+SFX ⋈ 0 'lıktan .
+SFX ⋈ 0 'lı .
+SFX ⋈ 0 'lılar .
+SFX ⋈ 0 'lının .
+SFX ⋈ 0 'lıya .
+SFX ⋈ 0 'lıyı .
+SFX ⋈ 0 'lıda .
+SFX ⋈ 0 'lıdan .
+SFX ⋈ 0 'lıların .
+SFX ⋈ 0 'lılara .
+SFX ⋈ 0 'lılarda .
+SFX ⋈ 0 'lılardan .
+SFX ⋈ 0 'lıları .
+SFX ⋈ 0 'sız .
+SFX ⋈ 0 'sızlar .
+SFX ⋈ 0 'ca .
+
+SFX ⋉ Y 42
+SFX ⋉ 0 'lar .
+SFX ⋉ 0 'lardır .
+SFX ⋉ 0 'ları .
+SFX ⋉ 0 'larını .
+SFX ⋉ 0 'larına .
+SFX ⋉ 0 'larında .
+SFX ⋉ 0 'larından .
+SFX ⋉ 0 'larının .
+SFX ⋉ 0 'larıyla .
+SFX ⋉ 0 'ların .
+SFX ⋉ 0 'lara .
+SFX ⋉ 0 'larda .
+SFX ⋉ 0 'lardan .
+SFX ⋉ 0 'larla .
+SFX ⋉ 0 'lardaki .
+SFX ⋉ 0 'lardakiler .
+SFX ⋉ 0 'lardakilerden .
+SFX ⋉ 0 'lardakileri .
+SFX ⋉ 0 'larındaki .
+SFX ⋉ 0 'larındakiler .
+SFX ⋉ 0 'luk .
+SFX ⋉ 0 'luklar .
+SFX ⋉ 0 'luğu .
+SFX ⋉ 0 'luğun .
+SFX ⋉ 0 'luğa .
+SFX ⋉ 0 'lukta .
+SFX ⋉ 0 'luktan .
+SFX ⋉ 0 'lu .
+SFX ⋉ 0 'lular .
+SFX ⋉ 0 'lunun .
+SFX ⋉ 0 'luya .
+SFX ⋉ 0 'luyu .
+SFX ⋉ 0 'luda .
+SFX ⋉ 0 'ludan .
+SFX ⋉ 0 'luların .
+SFX ⋉ 0 'lulara .
+SFX ⋉ 0 'lularda .
+SFX ⋉ 0 'lulardan .
+SFX ⋉ 0 'luları .
+SFX ⋉ 0 'suz .
+SFX ⋉ 0 'suzlar .
+SFX ⋉ 0 'ca .
+
+SFX ⋊ Y 42
+SFX ⋊ 0 'ler .
+SFX ⋊ 0 'lerdir .
+SFX ⋊ 0 'leri .
+SFX ⋊ 0 'lerini .
+SFX ⋊ 0 'lerine .
+SFX ⋊ 0 'lerinde .
+SFX ⋊ 0 'lerinden .
+SFX ⋊ 0 'lerinin .
+SFX ⋊ 0 'leriyle .
+SFX ⋊ 0 'lerin .
+SFX ⋊ 0 'lere .
+SFX ⋊ 0 'lerde .
+SFX ⋊ 0 'lerden .
+SFX ⋊ 0 'lerle .
+SFX ⋊ 0 'lerdeki .
+SFX ⋊ 0 'lerdekiler .
+SFX ⋊ 0 'lerdekilerden .
+SFX ⋊ 0 'lerdekileri .
+SFX ⋊ 0 'lerindeki .
+SFX ⋊ 0 'lerindekiler .
+SFX ⋊ 0 'lik .
+SFX ⋊ 0 'likler .
+SFX ⋊ 0 'liği .
+SFX ⋊ 0 'liğin .
+SFX ⋊ 0 'liğe .
+SFX ⋊ 0 'likte .
+SFX ⋊ 0 'likten .
+SFX ⋊ 0 'li .
+SFX ⋊ 0 'liler .
+SFX ⋊ 0 'linin .
+SFX ⋊ 0 'liye .
+SFX ⋊ 0 'liyi .
+SFX ⋊ 0 'lide .
+SFX ⋊ 0 'liden .
+SFX ⋊ 0 'lilerin .
+SFX ⋊ 0 'lilere .
+SFX ⋊ 0 'lilerde .
+SFX ⋊ 0 'lilerden .
+SFX ⋊ 0 'lileri .
+SFX ⋊ 0 'siz .
+SFX ⋊ 0 'sizler .
+SFX ⋊ 0 'ce .
+
+SFX ⋋ Y 42
+SFX ⋋ 0 'ler .
+SFX ⋋ 0 'lerdir .
+SFX ⋋ 0 'leri .
+SFX ⋋ 0 'lerini .
+SFX ⋋ 0 'lerine .
+SFX ⋋ 0 'lerinde .
+SFX ⋋ 0 'lerinden .
+SFX ⋋ 0 'lerinin .
+SFX ⋋ 0 'leriyle .
+SFX ⋋ 0 'lerin .
+SFX ⋋ 0 'lere .
+SFX ⋋ 0 'lerde .
+SFX ⋋ 0 'lerden .
+SFX ⋋ 0 'lerle .
+SFX ⋋ 0 'lerdeki .
+SFX ⋋ 0 'lerdekiler .
+SFX ⋋ 0 'lerdekilerden .
+SFX ⋋ 0 'lerdekileri .
+SFX ⋋ 0 'lerindeki .
+SFX ⋋ 0 'lerindekiler .
+SFX ⋋ 0 'lük .
+SFX ⋋ 0 'lükler .
+SFX ⋋ 0 'lüğü .
+SFX ⋋ 0 'lüğün .
+SFX ⋋ 0 'lüğe .
+SFX ⋋ 0 'lükte .
+SFX ⋋ 0 'lükten .
+SFX ⋋ 0 'lü .
+SFX ⋋ 0 'lüler .
+SFX ⋋ 0 'lünün .
+SFX ⋋ 0 'lüye .
+SFX ⋋ 0 'lüyü .
+SFX ⋋ 0 'lüde .
+SFX ⋋ 0 'lüden .
+SFX ⋋ 0 'lülerin .
+SFX ⋋ 0 'lülere .
+SFX ⋋ 0 'lülerde .
+SFX ⋋ 0 'lülerden .
+SFX ⋋ 0 'lüleri .
+SFX ⋋ 0 'süz .
+SFX ⋋ 0 'süzler .
+SFX ⋋ 0 'ce .
 

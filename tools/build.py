@@ -49,8 +49,46 @@ consonant_cond = "[^AEIOUaeiouÂÎÖÛÜâîöûüİı]"
 
 DEAD_FLAG_CHARS = {LONG_TO_UTF8[f] for f in ['G2', 'NX', 'Vb', 'Vf', 'VL'] if f in LONG_TO_UTF8}
 STAGE2_VERB_CHARS = {LONG_TO_UTF8[f] for f in STAGE2_VERB_FLAGS if f in LONG_TO_UTF8}
-PROPER_SUB_UTF8 = {k for k, v in UTF8_TO_LONG.items() if v.startswith("p") and len(v) == 3}
+PROPER_SUB_UTF8 = {k for k, v in UTF8_TO_LONG.items() if v[0] in ("p", "a") and len(v) == 3}
 KC_FLAG = LONG_TO_UTF8.get("KC", "")
+
+# Pure undotted clones of dotted Turkish abbreviations (excluding SI/metric units and real TDK words)
+UNDOTTED_ABBREV_PURGE = {
+    "Alb", "Alm", "Apt", "Asb", "Atğm", "Bl", "Bn", "Bnb", "Bulg", "Bçvş", "Böl", "Bşk",
+    "Cad", "Doç", "Dr", "Ecz", "Ens", "Erm", "Fak", "Gnkur", "Hv", "Hz", "Jap",
+    "Kora", "Korg", "Kuv", "Lat", "Mac", "Mah", "Md", "Mim", "Müh", "Mür", "Nö",
+    "Okt", "Onb", "Opr", "Ord", "Ort", "Osm", "Port", "Prof", "Sb", "Sn", "Sok", "Srp",
+    "Uzm", "Çvş", "Öğr", "İsp", "İt", "Şb",
+    "vb", "vs", "bk", "bkz", "age", "agm", "agy", "anat", "astr", "astrol", "biy",
+    "bl", "bs", "coğ", "doğ", "drl", "dzl", "ed", "ekon", "fel", "fiz", "fizy",
+    "geom", "gn", "hek", "hlk", "huk", "jeol", "koor", "mec", "müz", "psikol",
+    "sa", "sf", "snt", "sp", "çev", "TC",
+}
+
+NON_DERIVED_PROPER_EXCEPTIONS = {
+    "Arnavutluk", "Denizli", "Ahmetli", "Kırklareli", "Tunceli", "Kocaeli", "Rumeli",
+    "Nazilli", "Polatlı", "Şişli", "Gelibolu", "İnebolu", "Safranbolu", "Tirebolu",
+    "Bolu", "Çorlu", "Düzce", "Çatalca", "Yarımca", "Derince", "Yenice", "Çamlıca",
+    "Bozca", "Ilıca", "Sarıca", "Karaca", "Tuzluca", "Ayvalık", "Gemlik", "Susurluk",
+    "Çiftlik", "Bilecik", "Gölcük", "Karabük", "Şanlıurfa", "Karamanlı", "Kumlu",
+    "Tuzlu", "Pazarcık", "Elmalı", "Keçiborlu", "Uluborlu", "Çayeli", "Görele",
+    "Fatsa", "Ünye", "Alanya", "Antalya", "İtalya", "Fransa", "Almanya", "Bursa",
+    "Konya", "Adana", "Ankara", "Asya", "Avrupa", "Afrika", "Amerika", "Osmaniye",
+    "Mali", "Şili", "Bali", "Fiji", "Haiti", "Cibuti", "Somali", "Malavi", "Burundi",
+    "Erzincan", "Van", "Kars", "Hakkâri", "Hakkari", "Bingöl", "Iğdır",
+    "Alacahöyük", "Acemhöyük", "Arapgir", "Sivaslı", "Yerköy", "Şarkışla", "Kiğılı",
+}
+
+DERIVED_PROPER_SUFFIXES = (
+    "lılık", "lilik", "luluk", "lülük",
+    "cılık", "cilik", "culuk", "cülük",
+    "çılık", "çilik", "çuluk", "çülük",
+    "lı", "li", "lu", "lü",
+    "lık", "lik", "luk", "lük",
+    "ca", "ce", "ça", "çe",
+    "cı", "ci", "cu", "cü",
+    "çı", "çi", "çu", "çü",
+)
 
 # Case and possessive flags that MUST NEVER be attached to proper nouns without apostrophe
 COMMON_CASE_CHARS = {
@@ -170,16 +208,24 @@ EXTRA_AUTHORITY_HEADWORDS = list(_BUILD_WORDLISTS["extra_authority_headwords"])
 def load_lexicons():
     print("Loading authority sets & custom lexicons...")
     tdk_words = set()
+    tdk_raw = set()
     with open(TDK_PATH, encoding="utf-8") as f:
         for line in f:
-            w = tr_lower(line.strip().split("/")[0].split(" (")[0])
-            if w: tdk_words.add(w)
+            raw_w = line.strip().split("/")[0].split(" (")[0]
+            if raw_w:
+                tdk_raw.add(raw_w)
+                w = tr_lower(raw_w)
+                if w: tdk_words.add(w)
             
     dd_words = set()
+    dd_raw = set()
     with open(DD_PATH, encoding="utf-8") as f:
         for line in f:
-            w = tr_lower(line.strip().split("/")[0].split(" (")[0])
-            if w: dd_words.add(w)
+            raw_w = line.strip().split("/")[0].split(" (")[0]
+            if raw_w:
+                dd_raw.add(raw_w)
+                w = tr_lower(raw_w)
+                if w: dd_words.add(w)
             
     custom_abbrevs = set()
     custom_abbrevs_orig = set()
@@ -206,6 +252,7 @@ def load_lexicons():
                     
     bilim_sanat_lexicon = []
     bilim_sanat_words = set()
+    bs_lower = set()
     if BILIM_SANAT_PATH.exists():
         with open(BILIM_SANAT_PATH, encoding="utf-8") as f:
             bilim_sanat_lexicon = json.load(f)
@@ -213,9 +260,23 @@ def load_lexicons():
                 lem = item.get("lemma", "").strip()
                 if lem:
                     bilim_sanat_words.add(tr_lower(lem))
-                    
+                    if lem.islower():
+                        bs_lower.add(lem)
+
+    lower_common_authority = {w for w in (tdk_raw | dd_raw) if w.islower()} | bs_lower
+    upper_only_authority = {}
+    for w in sorted(tdk_raw | dd_raw):
+        if w and w[0].isupper() and " " not in w and "." not in w:
+            wl = tr_lower(w)
+            if wl not in lower_common_authority and wl not in upper_only_authority:
+                upper_only_authority[wl] = w
+
     print(f"  TDK: {len(tdk_words):,}, DD: {len(dd_words):,}, Bilim-Sanat: {len(bilim_sanat_words):,}, Abbrevs: {len(custom_abbrevs_orig):,}, Names: {len(custom_names_orig):,}")
-    return tdk_words, dd_words, bilim_sanat_lexicon, bilim_sanat_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig
+    return (
+        tdk_words, dd_words, bilim_sanat_lexicon, bilim_sanat_words,
+        custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig,
+        lower_common_authority, upper_only_authority,
+    )
 
 def build_hardened_aff(profile="tdk"):
     print(f"Building hardened .aff file for profile [{profile}]...")
@@ -294,7 +355,13 @@ def build_hardened_aff(profile="tdk"):
     pruned_flags = 0
     dropped_rules = 0
     clean_sfx_blocks = {}
-    
+    acro_split_prefixes = (
+        "'lar", "'ler", "'lık", "'lik", "'luk", "'lük",
+        "'lı", "'li", "'lu", "'lü", "'sız", "'siz", "'suz", "'süz",
+        "'ca", "'ce", "'ça", "'çe",
+    )
+    acro_extra_rules = {"aBC": [], "aOC": [], "aFC": [], "aUC": []}
+
     for flag, block in sfx_blocks.items():
         if flag in DEAD_FLAG_CHARS:
             pruned_flags += 1
@@ -314,6 +381,17 @@ def build_hardened_aff(profile="tdk"):
             if len(parts_r) >= 5:
                 cond = parts_r[4]
                 clean_add_r = parts_r[3].split("/")[0]
+                if flag_long in ("pBC", "pOC", "pFC", "pUC"):
+                    if clean_add_r.startswith(("ları'", "leri'", "spor'lu")):
+                        dropped_rules += 1
+                        continue
+                    if clean_add_r.startswith(acro_split_prefixes):
+                        acro_long = "a" + flag_long[1:]
+                        acro_char = LONG_TO_UTF8[acro_long]
+                        acro_rule = f"SFX {acro_char} {parts_r[2]} {parts_r[3]} {cond}\n"
+                        acro_extra_rules[acro_long].append(acro_rule)
+                        dropped_rules += 1
+                        continue
                 if cond == 'X' or clean_add_r in ('mesü', 'memüz', 'menüz', 'masu', 'mamuz', 'manuz', 'eceğüm', 'yeceğüm', 'deceğüm', 'acağum', 'yacağum'):
                     dropped_rules += 1
                     continue
@@ -470,13 +548,35 @@ def build_hardened_aff(profile="tdk"):
             kept = consolidated_vy
 
         clean_sfx_blocks[flag] = [header] + kept
-        
+
+    for acro_long, split_rules in acro_extra_rules.items():
+        acro_char = LONG_TO_UTF8[acro_long]
+        existing_rules = clean_sfx_blocks[acro_char][1:] if acro_char in clean_sfx_blocks else []
+        merged_acro = []
+        seen_acro = set()
+        for r in existing_rules + split_rules:
+            rs = r.strip()
+            if rs and rs not in seen_acro:
+                seen_acro.add(rs)
+                merged_acro.append(rs + "\n")
+        if merged_acro:
+            clean_sfx_blocks[acro_char] = [f"SFX {acro_char} Y {len(merged_acro)}\n"] + merged_acro
+
     print(f"  Pruned {pruned_flags} dead flag blocks, {dropped_rules:,} total duplicate/dead rules.")
     
     # Reassemble aff content
     aff_text = "".join(header_lines).rstrip() + "\n\n"
     for flag in sorted(clean_sfx_blocks.keys()):
         aff_text += "".join(clean_sfx_blocks[flag]) + "\n"
+
+    # Prioritize apostrophe early in TRY for better missing-apostrophe suggestion ranking
+    aff_text = re.sub(
+        r'^TRY .*$',
+        "TRY aeinrlıdk'mutsboüşzcgçhpvğfjâîûAEİRLNIDKMUTSBOÜŞZCGÇHPVĞFJÂÎÛ’",
+        aff_text,
+        count=1,
+        flags=re.MULTILINE,
+    )
         
     # Enhanced MAP Matrix
     new_map = """MAP 14
@@ -601,13 +701,24 @@ PROPER_O = remap_flag_string("pON pOL pOR pOY pOA pOI pOP pOC".replace(" ", ""))
 PROPER_F = remap_flag_string("pFN pFL pFR pFY pFA pFI pFP pFC".replace(" ", ""))
 PROPER_U = remap_flag_string("pUN pUL pUR pUY pUA pUI pUP pUC".replace(" ", ""))
 
+ACRO_B = PROPER_B + LONG_TO_UTF8["aBC"]
+ACRO_O = PROPER_O + LONG_TO_UTF8["aOC"]
+ACRO_F = PROPER_F + LONG_TO_UTF8["aFC"]
+ACRO_U = PROPER_U + LONG_TO_UTF8["aUC"]
+
+_PROPER_FRONT_CHARS = set(PROPER_F) | set(PROPER_U)
+_CI_CHAR = LONG_TO_UTF8["CI"]
+_SL_CHAR = LONG_TO_UTF8["SL"]
+_PB_CHAR = LONG_TO_UTF8["PB"]
+_PF_CHAR = LONG_TO_UTF8["PF"]
+
 UNIT_FLAG_MAP = {
-    "cm": PROPER_F, "mm": PROPER_F, "km": PROPER_F, "dm": PROPER_F, "nm": PROPER_F,
-    "ml": PROPER_F, "mL": PROPER_F, "cl": PROPER_F, "dl": PROPER_F, "hl": PROPER_F,
-    "lt": PROPER_F, "sn": PROPER_F,
-    "kg": PROPER_B, "gr": PROPER_B, "mg": PROPER_B, "dg": PROPER_B, "cg": PROPER_B,
-    "dk": PROPER_B, "yy": PROPER_B,
-    "kr": PROPER_O, "krş": PROPER_O,
+    "cm": ACRO_F, "mm": ACRO_F, "km": ACRO_F, "dm": ACRO_F, "nm": ACRO_F,
+    "ml": ACRO_F, "mL": ACRO_F, "cl": ACRO_F, "dl": ACRO_F, "hl": ACRO_F,
+    "lt": ACRO_F, "sn": ACRO_F,
+    "kg": ACRO_B, "gr": ACRO_B, "mg": ACRO_B, "dg": ACRO_B, "cg": ACRO_B,
+    "dk": ACRO_B, "yy": ACRO_B,
+    "kr": ACRO_O, "krş": ACRO_O,
 }
 
 BRAND_FLAG_MAP = {
@@ -666,32 +777,32 @@ def get_abbrev_flags(w: str) -> str:
         return HEAD_FLAG_OVERRIDES[wl]
     if w.isupper() and w.isalpha() and len(w) >= 2:
         if w[-1] in "AIÂ":
-            fl = PROPER_B
+            fl = ACRO_B
         elif w[-1] in "OUÛ":
-            fl = PROPER_O
+            fl = ACRO_O
         elif w[-1] in "EİÎ":
-            fl = PROPER_F
+            fl = ACRO_F
         elif w[-1] in "ÖÜ":
-            fl = PROPER_U
+            fl = ACRO_U
         else:
             if w[-1] == "Q":
-                fl = PROPER_U
+                fl = ACRO_U
             elif w[-1] == "W":
-                fl = PROPER_O + PROPER_F
+                fl = ACRO_O + ACRO_F
             else:
-                fl = PROPER_F
+                fl = ACRO_F
             if w[-1] in "KH" or w in ("TL", "GB", "MB", "TB", "KB", "PB"):
-                fl += PROPER_B
+                fl += ACRO_B
             for ch in reversed(w):
                 if ch in "AIÂOUÛEİÎÖÜ":
                     if ch in "AIÂ":
-                        fl += PROPER_B
+                        fl += ACRO_B
                     elif ch in "OUÛ":
-                        fl += PROPER_O
+                        fl += ACRO_O
                     elif ch in "EİÎ":
-                        fl += PROPER_F
+                        fl += ACRO_F
                     elif ch in "ÖÜ":
-                        fl += PROPER_U
+                        fl += ACRO_U
                     break
         return "".join(sorted(set(fl)))
     if w.isalpha() and len(w) >= 2:
@@ -701,23 +812,120 @@ def get_abbrev_flags(w: str) -> str:
                 lv = tr_lower(ch)
                 break
         if lv in "aıâ":
-            fl = PROPER_B
+            fl = ACRO_B
         elif lv in "ouû":
-            fl = PROPER_O
+            fl = ACRO_O
         elif lv in "eiî":
-            fl = PROPER_F
+            fl = ACRO_F
         else:
-            fl = PROPER_U
+            fl = ACRO_U
         if w[-1].isupper() and w[-1] not in "AIÂOUÛEİÎÖÜ":
-            fl += PROPER_F
+            fl += ACRO_F
             if w[-1] in "KH":
-                fl += PROPER_B
+                fl += ACRO_B
         return "".join(sorted(set(fl)))
     return ""
 
 
-def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig, bilim_sanat_lexicon=None, bilim_sanat_words=None, profile="tdk", raw_lines=None):
+def _is_derived_proper_noun(head: str, root_proper_set: set[str]) -> bool:
+    """Return True for derived proper nouns (-lI, -lIk, -cA, -cI) that take no apostrophe per TDK."""
+    if not head or not head[0].isupper() or " " in head or "." in head or head in NON_DERIVED_PROPER_EXCEPTIONS:
+        return False
+    hl = tr_lower(head)
+    if hl.endswith(("mak", "mek")):
+        return False
+    for suf in DERIVED_PROPER_SUFFIXES:
+        if hl.endswith(suf) and len(head) - len(suf) >= 3:
+            base = head[:-len(suf)]
+            if base in root_proper_set or (base + "a") in root_proper_set or (base + "e") in root_proper_set:
+                return True
+    return False
+
+
+def _derived_proper_flags(head: str, head_lower: str) -> str:
+    """Return un-apostrophed noun inflection flags + KEEPCASE for derived proper nouns."""
+    lv = "a"
+    for ch in reversed(head_lower):
+        if ch in "aeıioöuüâîû":
+            lv = ch
+            break
+    if head_lower and head_lower[-1] in "aeıioöuüâîû":
+        if lv in "aıâ":
+            fl = B3_VOWEL_FLAGS
+        elif lv in "ouû":
+            fl = B4_VOWEL_FLAGS
+        elif lv in "eiî":
+            fl = F3_VOWEL_FLAGS
+        else:
+            fl = F4_VOWEL_FLAGS
+    else:
+        has_k = head_lower.endswith("k")
+        if lv in "aıâ":
+            fl = BACK_UNVOICED_FLAGS + (LONG_TO_UTF8["V1"] if has_k else "")
+        elif lv in "ouû":
+            fl = BACK_ROUNDED_UNVOICED_FLAGS + (LONG_TO_UTF8["V2"] if has_k else "")
+        elif lv in "eiî":
+            fl = FRONT_UNVOICED_FLAGS + (LONG_TO_UTF8["V3"] if has_k else "")
+        else:
+            fl = FRONT_ROUNDED_UNVOICED_FLAGS + (LONG_TO_UTF8["V4"] if has_k else "")
+    fl_set = set(fl) - {_CI_CHAR, _SL_CHAR}
+    if KC_FLAG:
+        fl_set.add(KC_FLAG)
+    return "".join(sorted(fl_set))
+
+
+def _root_proper_flags(head: str, existing_flags: str) -> str:
+    """Return KEEPCASE + proper-noun apostrophe flags + un-apostrophed plural (PB/PF) for root proper nouns."""
+    clean_fl = "".join(c for c in existing_flags if c not in COMMON_CASE_CHARS and c not in (_CI_CHAR, _SL_CHAR))
+    if KC_FLAG and KC_FLAG not in clean_fl:
+        clean_fl = KC_FLAG + clean_fl
+    if not any(c in PROPER_SUB_UTF8 for c in clean_fl):
+        last_v = ""
+        for ch in reversed(head):
+            if ch in "aıâouûeiîöüAIÂOUÛEİÎÖÜ":
+                last_v = tr_lower(ch)
+                break
+        if last_v in "aıâ":
+            clean_fl += PROPER_B
+        elif last_v in "ouû":
+            clean_fl += PROPER_O
+        elif last_v in "eiî":
+            clean_fl += PROPER_F
+        elif last_v in "öü":
+            clean_fl += PROPER_U
+    pl_flag = _PF_CHAR if any(c in _PROPER_FRONT_CHARS for c in clean_fl) else _PB_CHAR
+    if pl_flag not in clean_fl:
+        clean_fl += pl_flag
+    return clean_fl
+
+
+def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig, bilim_sanat_lexicon=None, bilim_sanat_words=None, lower_common_authority=None, upper_only_authority=None, profile="tdk", raw_lines=None):
     print(f"Sanitizing .dic file for profile [{profile}]...")
+    lower_common_authority = lower_common_authority or set()
+    upper_only_authority = upper_only_authority or {}
+
+    abbrev_exact_set = set(custom_abbrevs_orig)
+    exempt_lower_set = (
+        {w.split("/")[0] for w in EXTRA_AUTHORITY_HEADWORDS + LEGITIMATE_MISSED_WORDS}
+        | {w for w in abbrev_exact_set if w.islower()}
+        | set(UNIT_FLAG_MAP.keys())
+    )
+    auto_pure_proper_lower = (
+        set(upper_only_authority.keys())
+        | {tr_lower(n) for n in custom_names_orig if n and n[0].isupper() and " " not in n and "." not in n}
+        | {tr_lower(a) for a in custom_abbrevs_orig if a and a.isupper() and a.isalpha() and len(a) >= 2}
+    ) - lower_common_authority - exempt_lower_set
+
+    root_proper_set = set(upper_only_authority.values()) | {
+        n for n in custom_names_orig if n and n[0].isupper() and " " not in n and "." not in n
+    } | {
+        "Türk", "Alman", "İngiliz", "Fransız", "İspanyol", "İtalyan", "Japon", "Arap", "Rus", "Çin",
+        "Fars", "Yunan", "Portekiz", "Macar", "Kore", "Hint", "Ermeni", "Gürcü", "Arnavut", "Bulgar",
+        "Sırp", "Hırvat", "İsveç", "Norveç", "Latin", "Osman", "Selçuk", "Atatürk", "Müslüman",
+        "Hristiyan", "Alevi", "Yahudi", "Ankara", "İstanbul", "İzmir", "Adana", "Antalya", "Alanya",
+        "Bursa", "Konya", "Trabzon", "Londra", "Avrupa", "Asya", "Afrika", "Amerika", "Almanya", "Türkiye",
+    }
+    missing_upper_from_purge = set()
     
     unhatted_to_purge = {tr_lower(v) for v in MANDATORY_HATTED_WORDS.values()}
     unhat_map = str.maketrans('âîûÂÎÛ', 'aiuAIU')
@@ -812,6 +1020,9 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
         head_lower = tr_lower(head)
         if head in virtual_stem_heads or " (" in head:
             continue
+        if head in UNDOTTED_ABBREV_PURGE:
+            removed_bad_stems += 1
+            continue
         
         # 1. Purge known bad stems and bogus voiced virtual stems
         if head_lower in PURGE_VIRTUAL_STEMS or head_lower in ("felaked", "stoğ"):
@@ -899,46 +1110,39 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                 removed_redundant_upper += 1
                 continue
 
-            # Architecture Enforcement: Proper Noun Inflection Contract
-            # Proper nouns (e.g. Adana, Atatürk, Türkiye, Ahmet, Ali) CANNOT take un-apostrophed common case/possessive flags!
-            # Dotted abbreviations and superscripts NEVER take apostrophe proper-noun flags per TDK rules.
+            is_derived_proper = (
+                _is_derived_proper_noun(head, root_proper_set)
+                and not is_compound_term
+                and head not in BRAND_FLAG_MAP
+                and head not in custom_abbrevs_orig
+                and not (len(head) >= 2 and head.isupper() and head.isalpha())
+            )
             is_proper = (
                 (
                     bool(proper_flags)
                     or head in custom_names_orig
                     or head_lower in custom_names
                     or head_lower in PURE_PROPER_NOUNS
+                    or head_lower in auto_pure_proper_lower
                 )
                 and not head.endswith(".")
                 and not any(c in SUPERSCRIPT_DIGITS for c in head)
             )
-            if is_proper and not is_compound_term and head not in BRAND_FLAG_MAP:
-                # Strip all un-apostrophed common case and possessive flags
-                clean_fl = "".join(c for c in flags if c not in COMMON_CASE_CHARS)
-                # Enforce KEEPCASE so lowercase typo like 'adana' is never accepted
-                if KC_FLAG and KC_FLAG not in clean_fl:
-                    clean_fl = KC_FLAG + clean_fl
-                # Enforce proper apostrophe flags if missing
-                if not any(c in PROPER_SUB_UTF8 for c in clean_fl):
-                    last_v = ""
-                    for ch in reversed(head):
-                        if ch in "aıâouûeiîöüAIÂOUÛEİÎÖÜ":
-                            last_v = tr_lower(ch)
-                            break
-                    if last_v in "aıâ":
-                        clean_fl += PROPER_B
-                    elif last_v in "ouû":
-                        clean_fl += PROPER_O
-                    elif last_v in "eiî":
-                        clean_fl += PROPER_F
-                    elif last_v in "öü":
-                        clean_fl += PROPER_U
-                flags = clean_fl
+            if is_derived_proper:
+                flags = _derived_proper_flags(head, head_lower)
+                overridden_heads.add(head)
+            elif head == "Aliler":
+                flags = (KC_FLAG or "") + remap_flag_string("A3Y2L2R2N3I2")
+                overridden_heads.add(head)
+            elif is_proper and not is_compound_term and head not in BRAND_FLAG_MAP:
+                flags = _root_proper_flags(head, flags)
         else:
             # Lowercase entry:
-            if head_lower in PURE_PROPER_NOUNS:
+            if (head_lower in PURE_PROPER_NOUNS or head_lower in auto_pure_proper_lower) and head not in UNIT_FLAG_MAP and not head.endswith("."):
                 # Pure proper nouns must NEVER exist in lowercase!
                 removed_bad_stems += 1
+                if head_lower in upper_only_authority:
+                    missing_upper_from_purge.add(upper_only_authority[head_lower])
                 continue
             if is_compound_term:
                 # Lowercase compound term (dağ, vadi, ova): gets ONLY common flags (no apostrophes!)
@@ -978,12 +1182,11 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
             flags = get_abbrev_flags(head)
         elif head in custom_abbrevs_orig and not head.islower():
             flags = "".join(sorted(set(flags + get_abbrev_flags(head))))
-        elif head_lower in HEAD_FLAG_OVERRIDES and (head.islower() or head not in COMPOUND_SET):
+        elif head_lower in HEAD_FLAG_OVERRIDES and head.islower():
             flags = HEAD_FLAG_OVERRIDES[head_lower]
-            if head.islower():
-                overridden_heads.add(head)
-                overridden_heads.add(head_lower)
-        elif head_lower in PALATAL_L_HEADS:
+            overridden_heads.add(head)
+            overridden_heads.add(head_lower)
+        elif head_lower in PALATAL_L_HEADS and (head.islower() or head not in custom_names_orig):
             flags = PALATAL_L_FLAGS
         elif head_lower.endswith((" etmek", " gitmek")) or head_lower in ("kayetmek", "kayyetmek"):
             flags = LONG_TO_UTF8["VM"]
@@ -1234,9 +1437,15 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
             lower_to_flags[h] = fl
 
     added_names = 0
-    for n in custom_names_orig:
+    names_to_inject = sorted(custom_names_orig | missing_upper_from_purge)
+    for n in names_to_inject:
         n_lower = tr_lower(n)
+        if profile == "tdk" and n in ("Elazığ", "Hakkari"):
+            continue
         if (n in unhatted_to_purge or n_lower in unhatted_to_purge) and not any(c in n for c in "âîû"):
+            if not (profile != "tdk" and n in ("Elazığ", "Hakkari")):
+                continue
+        if profile == "tdk" and n not in custom_names_orig and n_lower in dd_words_to_purge:
             continue
         if n in overridden_heads or (n.islower() and n_lower in overridden_heads):
             continue
@@ -1251,8 +1460,13 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
             elif len(n) >= 2 and n.isupper() and n.isalpha():
                 fl_n = get_abbrev_flags(n)
                 entry_n = f"{n}/{fl_n}" if fl_n else n
-            elif n_lower in HEAD_FLAG_OVERRIDES:
+            elif n.islower() and n_lower in HEAD_FLAG_OVERRIDES:
                 entry_n = f"{n}/{HEAD_FLAG_OVERRIDES[n_lower]}"
+            elif n == "Aliler":
+                fl_al = (KC_FLAG or "") + remap_flag_string("A3Y2L2R2N3I2")
+                entry_n = f"{n}/{fl_al}"
+            elif _is_derived_proper_noun(n, root_proper_set) and n not in custom_abbrevs_orig:
+                entry_n = f"{n}/{_derived_proper_flags(n, n_lower)}"
             elif n and (n[0].isupper() or any(c.isupper() for c in n)) and not any(c in n for c in "0123456789."):
                 last_vowel = ""
                 for ch in reversed(n):
@@ -1269,9 +1483,8 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                     proper_flags = remap_flag_string("CK cl pUN pUL pUR pUY pUA pUI pUP pUC".replace(" ", ""))
                 else:
                     proper_flags = ""
-                base_fl_clean = "".join(c for c in base_fl if c not in COMMON_CASE_CHARS)
-                combined_fl = "".join(sorted(set(base_fl_clean + proper_flags + (KC_FLAG or ""))))
-                entry_n = f"{n}/{combined_fl}" if combined_fl else n
+                base_fl_clean = _root_proper_flags(n, base_fl + proper_flags)
+                entry_n = f"{n}/{base_fl_clean}" if base_fl_clean else n
             else:
                 base_fl_clean = "".join(c for c in base_fl if c not in COMMON_CASE_CHARS)
                 combined_fl = "".join(sorted(set(base_fl_clean + (KC_FLAG or ""))))
@@ -1318,7 +1531,11 @@ def compile_v06(deploy_profile="universal", compile_base=False, skip_tests=False
         print("=======================================================")
         import compile_hunspell
         compile_hunspell.compile_dictionary()
-    tdk_words, dd_words, bilim_sanat_lexicon, bilim_sanat_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig = load_lexicons()
+    (
+        tdk_words, dd_words, bilim_sanat_lexicon, bilim_sanat_words,
+        custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig,
+        lower_common_authority, upper_only_authority,
+    ) = load_lexicons()
     base_lines = get_base_dic_lines(compile_base=compile_base)
     if compile_base:
         print("\nNormalizing base dictionary and affix rules through universal pipeline...")
@@ -1328,6 +1545,7 @@ def compile_v06(deploy_profile="universal", compile_base=False, skip_tests=False
         base_lines = build_sanitized_dic(
             tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig,
             bilim_sanat_lexicon=bilim_sanat_lexicon, bilim_sanat_words=bilim_sanat_words,
+            lower_common_authority=lower_common_authority, upper_only_authority=upper_only_authority,
             profile="universal", raw_lines=base_lines
         )
     
@@ -1352,6 +1570,7 @@ def compile_v06(deploy_profile="universal", compile_base=False, skip_tests=False
         dic_entries = build_sanitized_dic(
             tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig,
             bilim_sanat_lexicon=bilim_sanat_lexicon, bilim_sanat_words=bilim_sanat_words,
+            lower_common_authority=lower_common_authority, upper_only_authority=upper_only_authority,
             profile=prof, raw_lines=base_lines
         )
         dic_out = prof_dir / "tr.dic"
