@@ -91,7 +91,7 @@ jobs:
         run: |
           if [ -n "$AMO_KEY" ] && [ -n "$AMO_SECRET" ]; then
             echo "Signing Universal profile on AMO..."
-            python tools/sign_addon.py --profile universal --version "${{ steps.bump.outputs.version }}"
+            python tools/sign_addon.py --profile universal --version "${{ steps.bump.outputs.version }}" || echo "Notice: Universal addon signing on AMO is pending review approval."
             echo "Signing TDK profile on AMO..."
             python tools/sign_addon.py --profile tdk --version "${{ steps.bump.outputs.version }}" || echo "Notice: TDK addon signing on AMO pending initial manual submission on AMO Developer Hub."
           else

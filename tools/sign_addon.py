@@ -173,6 +173,9 @@ def try_fetch_signed_xpi(addon_id: str, version: str, issuer: str, secret: str, 
     file_status = file_obj.get("status", "")
     print(f"AMO API Version {version} file status: {file_status}")
 
+    if file_status == "unreviewed":
+        return False
+
     if not file_url:
         print(f"Version {version} found on AMO, but download URL is not yet populated.")
         return False
