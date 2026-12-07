@@ -38,6 +38,8 @@ tr_test.*
 # Firefox extension staging dictionaries & signing artifacts
 firefox-addon/dictionaries/
 firefox-addon-tdk/dictionaries/
+firefox-addon/LICENSE
+firefox-addon-tdk/LICENSE
 signed_dist/
 
 # Temporary/Experimental build outputs

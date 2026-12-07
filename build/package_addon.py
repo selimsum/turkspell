@@ -4,8 +4,9 @@ import shutil
 import json
 import argparse
 
-# Extensions that must be stored as UTF-8 text (read explicitly, not via OS raw copy)
+# Extensions and exact filenames that must be stored as UTF-8 text (read explicitly, not via OS raw copy)
 TEXT_EXTENSIONS = {'.json', '.txt', '.md', '.css', '.html', '.js'}
+TEXT_FILENAMES = {'LICENSE'}
 
 # File patterns to exclude from packaging
 EXCLUDED_FILENAMES = {'.DS_Store', 'Thumbs.db', 'ehthumbs.db'}
@@ -43,6 +44,11 @@ def package_profile(profile: str = "universal"):
     shutil.copy2(dic_src, os.path.join(dict_dir, "tr.dic"))
     shutil.copy2(aff_src, os.path.join(dict_dir, "tr.aff"))
 
+    license_src = os.path.join(_root_dir, "LICENSE")
+    if not os.path.exists(license_src):
+        raise FileNotFoundError(f"Root LICENSE file missing: {license_src}")
+    shutil.copy2(license_src, os.path.join(source_dir, "LICENSE"))
+
     # 2. Verify manifest.json is present
     manifest_path = os.path.join(source_dir, "manifest.json")
     if not os.path.exists(manifest_path):
@@ -74,7 +80,7 @@ def package_profile(profile: str = "universal"):
                 arcname = os.path.relpath(filepath, source_dir).replace(os.sep, "/")
 
                 ext = os.path.splitext(file)[1].lower()
-                if ext in TEXT_EXTENSIONS:
+                if file in TEXT_FILENAMES or ext in TEXT_EXTENSIONS:
                     with open(filepath, "r", encoding="utf-8") as tf:
                         content = tf.read()
                     xpi.writestr(arcname, content.encode("utf-8"))
