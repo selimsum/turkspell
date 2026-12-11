@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 TURKSPELL_DIR = Path(__file__).resolve().parent.parent
+# Optional sibling checkout of https://github.com/selimsum/turkspell-benchmarks
 BASE_DIR = TURKSPELL_DIR.parent / "turkspell-benchmarks"
 DIST_DIR = TURKSPELL_DIR / "dist"
 RAW_DIR = TURKSPELL_DIR / "raw_data"

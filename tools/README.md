@@ -17,9 +17,11 @@ Bu dizin, Turkspell Türkçe Hunspell sözlüğünün derleme, yayınlama, doğr
 
 ## 2. 🧪 Değerlendirme, Kıyaslama ve Test (Evaluation & Benchmarks)
 
+> Tam kapsamlı kıyaslama veri kümeleri, harici rakip sözlükler ve yeniden üretilebilir değerlendirme betikleri [**selimsum/turkspell-benchmarks**](https://github.com/selimsum/turkspell-benchmarks) deposunda barındırılmaktadır (`build.py`, `download_dictionaries.py` ve `mine_corpus_rejected_inflections.py` gibi araçlar varsayılan olarak kardeş `../turkspell-benchmarks` dizinini kullanır).
+
 | Betik | Açıklama |
 |---|---|
-| [`benchmark_evaluator.py`](benchmark_evaluator.py) | Mukayese, Gold V4 ve Turkspell Benchmark V2 test paketlerini bağımsız sözlük motorlarına karşı koşturur. |
+| [`benchmark_evaluator.py`](benchmark_evaluator.py) | Mukayese, Gold V4 ve Turkspell Benchmark V2 test paketlerini bağımsız sözlük motorlarına karşı koşturur ([turkspell-benchmarks](https://github.com/selimsum/turkspell-benchmarks)). |
 | [`generate_golden_verbs.py`](generate_golden_verbs.py) | Fiil morfolojisi regresyon testleri için 10.000+ formluk altın veri kümesini (`tests/golden_verbs_baseline.json`) üretir. |
 | [`validate_clean_words.py`](validate_clean_words.py) | Aday temiz sözcük listelerini TDK ve Dil Derneği otorite kaynaklarıyla karşılaştırarak gerçek yanlış pozitifleri ayırır. |
 | [`profile_affix_rules.py`](profile_affix_rules.py) | `tr.aff` ve `tr.dic` içindeki UTF-8 bayrak dağılımını ve kullanılmayan kuralları profiller. |

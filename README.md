@@ -32,13 +32,14 @@
 
 ## 📊 Kapsamlı Benchmark Sonuçları
 
-Turkspell, standartlaştırılmış **Turkspell Benchmark v3** kıyaslama testinde **%100 hassasiyet (sıfır yanlış alarm)**, **%100 recall** ve **%100 F1** oranlarıyla sektör lideri başarı sergiler.
+Turkspell, standartlaştırılmış [**Turkspell Benchmark v3**](https://github.com/selimsum/turkspell-benchmarks) kıyaslama testinde **%100 hassasiyet (sıfır yanlış alarm)**, **%100 recall** ve **%100 F1** oranlarıyla sektör lideri başarı sergiler.
 
 > [!NOTE]
 > **Metodoloji ve Kapsam**:
 > * **Doğruluk Hassasiyeti (Precision)**: Türk Dil Kurumu Yazım Kılavuzu (2026 Baskısı) ve Dil Derneği Yazım Kılavuzu söz varlıklarına dayalı temiz metinlerde meşru Türkçe sözcüklerin yanlışlıkla hata sayılmamasını doğrular.
 > * **Test İzolasyonu ve Öneri Kıyaslamaları**: Turkspell'in testleri ve derleme süreçleri bağımsız harici referanslara dayanır. Test setleri değerlendirilen modelden bağımsız tutulur.
 > * **Test Kapsamı**: 8 dengeli dil bilimsel dilim (doğal insan hataları, bileşik sözcük segmentasyonu, morfolojik çekim, düzeltme işareti, fonolojik karışıklıklar, kesme işareti, konuşma dili ve modern söz varlığı) üzerinde 100.000+ token ile değerlendirme yapılır.
+> * **Kıyaslama Deposu**: Tüm kıyaslama veri kümeleri, rakip sözlük yapılandırmaları ve tekrarlanabilir değerlendirme betikleri ayrı bir depo olan [**selimsum/turkspell-benchmarks**](https://github.com/selimsum/turkspell-benchmarks) altında barındırılmaktadır.
 
 ### 1. Turkspell Benchmark v3 — TDK Standardı (50.000 Temiz + 50.000 Hatalı Token)
 | Sözlük / Motor | Precision (%) | Recall (%) | F1 Skoru (%) | Top-1 (%) | Top-3 (%) | Top-5 (%) | MRR | Süre (sn) |
@@ -602,13 +603,14 @@ Bu proje **MIT Lisansı** altında özgür bir yazılım olarak sunulmaktadır. 
 
 ## 📊 Comprehensive Benchmark Results
 
-Turkspell delivers **100.00% Precision (zero false alarms)**, **100.00% Recall**, **100.00% F1 accuracy**, and industry-leading suggestion accuracy on the standardized **Turkspell Benchmark v3** suite.
+Turkspell delivers **100.00% Precision (zero false alarms)**, **100.00% Recall**, **100.00% F1 accuracy**, and industry-leading suggestion accuracy on the standardized [**Turkspell Benchmark v3**](https://github.com/selimsum/turkspell-benchmarks) suite.
 
 > [!NOTE]
 > **Methodological Scope & Test Isolation**:
 > * **Precision**: Validates zero false alarms on standard Turkish texts vetted against the official Turkish Language Association (TDK) Writing Guide (2026 Edition), TDK Güncel Türkçe Sözlük, and Dil Derneği vocabularies.
 > * **Evaluation Independence**: Benchmarks and suggestion tests rely on independent external ground-truth references; the dictionary under test is never used as an evaluation oracle for its own test sets.
 > * **Benchmark Scope**: Evaluates across 8 balanced linguistic slices (natural human typos, compound word segmentation, morphological agglutination, circumflex orthography, phonological confusions, apostrophe usage, colloquial spoken Turkish, and modern vocabulary) with 100,000+ tokens.
+> * **Benchmark Repository**: All benchmark datasets, competitor setups, and reproducible evaluation scripts are hosted in the separate [**selimsum/turkspell-benchmarks**](https://github.com/selimsum/turkspell-benchmarks) repository.
 
 ### 1. Turkspell Benchmark v3 — TDK Standard (50,000 Clean + 50,000 Misspelled Tokens)
 | Dictionary / Engine | Precision (%) | Recall (%) | F1 Score (%) | Top-1 (%) | Top-3 (%) | Top-5 (%) | MRR | Latency (s) |

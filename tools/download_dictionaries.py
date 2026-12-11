@@ -30,6 +30,7 @@ DICTIONARIES = {
     }
 }
 
+# Sibling checkout of https://github.com/selimsum/turkspell-benchmarks
 DEFAULT_BENCHMARK_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "turkspell-benchmarks", "external_dictionaries")
 BASE_DIR = os.environ.get(
     "EXTERNAL_DICTS_DIR",
