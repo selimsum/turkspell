@@ -43,6 +43,21 @@ vllm_image = (
     })
 )
 
+qwen4_image = (
+    modal.Image.from_registry("vllm/vllm-openai:qwen4")
+    .entrypoint([])
+    .run_commands(
+        "PY=$(command -v python3 || ls /opt/venv/bin/python3 /usr/bin/python3* 2>/dev/null | head -n 1) && "
+        "ln -sf \"$PY\" /usr/local/bin/python && "
+        "ln -sf \"$PY\" /usr/bin/python && "
+        "python -c 'import sys, vllm; print(sys.executable, sys.version, vllm.__version__)'"
+    )
+    .env({
+        "HF_HOME": "/cache/huggingface",
+        "HF_XET_HIGH_PERFORMANCE": "1",
+    })
+)
+
 SYSTEM_PROMPT = """You are an expert Turkish morphological analyzer and lexicographer (TDK & Dil Derneği standards).
 Analyze each input Turkish word and return a JSON array of objects with the following fields:
 
@@ -115,9 +130,65 @@ GROUND_TRUTH = {
     "yalnış":                    {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "yanlış"},
     "google":                    {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None]},
     "instagram":                 {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None]},
+    # --- Expanded 50 hard Turkish cases (Full-75) ---
+    # Phonological attributes: Voicing, NoVoicing, InverseHarmony, LastVowelDrop, Doubling, Combos, CompoundP3sg
+    "kanadını":                  {"lemma": "kanat",              "pos": "Noun",               "attrs": ["Voicing"],        "depth": [0]},
+    "renginden":                 {"lemma": "renk",               "pos": "Noun",               "attrs": ["Voicing"],        "depth": [0]},
+    "kâğıdı":                    {"lemma": "kâğıt",              "pos": "Noun",               "attrs": ["Voicing"],        "depth": [0]},
+    "çocuğumuz":                 {"lemma": "çocuk",              "pos": "Noun",               "attrs": ["Voicing"],        "depth": [0]},
+    "ağacında":                  {"lemma": "ağaç",               "pos": "Noun",               "attrs": ["Voicing"],        "depth": [0]},
+    "hukukunu":                  {"lemma": "hukuk",              "pos": "Noun",               "attrs": ["NoVoicing"],      "depth": [0]},
+    "sepetinde":                 {"lemma": "sepet",              "pos": "Noun",               "attrs": ["NoVoicing"],      "depth": [0]},
+    "evrakını":                  {"lemma": "evrak",              "pos": "Noun",               "attrs": ["NoVoicing"],      "depth": [0]},
+    "devletimiz":                {"lemma": "devlet",             "pos": "Noun",               "attrs": ["NoVoicing"],      "depth": [0]},
+    "merakından":                {"lemma": "merak",              "pos": "Noun",               "attrs": ["NoVoicing"],      "depth": [0]},
+    "saatinde":                  {"lemma": "saat",               "pos": "Noun",               "attrs": [["InverseHarmony"], ["InverseHarmony", "NoVoicing"]], "depth": [0]},
+    "petrolünü":                 {"lemma": "petrol",             "pos": "Noun",               "attrs": ["InverseHarmony"], "depth": [0]},
+    "kalbinden":                 {"lemma": "kalp",               "pos": "Noun",               "attrs": ["Voicing", "InverseHarmony"], "depth": [0]},
+    "hayalini":                  {"lemma": "hayal",              "pos": "Noun",               "attrs": ["InverseHarmony"], "depth": [0]},
+    "sembolüdür":                {"lemma": "sembol",             "pos": "Noun",               "attrs": ["InverseHarmony"], "depth": [0]},
+    "şehrinde":                  {"lemma": "şehir",              "pos": "Noun",               "attrs": ["LastVowelDrop"],  "depth": [0]},
+    "beynini":                   {"lemma": "beyin",              "pos": "Noun",               "attrs": ["LastVowelDrop"],  "depth": [0]},
+    "affına":                    {"lemma": "af",                 "pos": "Noun",               "attrs": ["Doubling"],       "depth": [0]},
+    "tıbbın":                    {"lemma": "tıp",                "pos": "Noun",               "attrs": ["Voicing", "Doubling"], "depth": [0]},
+    "hissini":                   {"lemma": "his",                "pos": "Noun",               "attrs": ["Doubling"],       "depth": [0]},
+    "denizaltında":              {"lemma": "denizaltı",          "pos": "Noun",               "attrs": ["CompoundP3sg"],   "depth": [0]},
+    "buzdolabından":             {"lemma": "buzdolabı",          "pos": "Noun",               "attrs": ["CompoundP3sg"],   "depth": [0]},
+    "anaokuluna":                {"lemma": "anaokulu",           "pos": "Noun",               "attrs": ["CompoundP3sg"],   "depth": [0]},
+    "ayakkabısını":              {"lemma": "ayakkabı",           "pos": "Noun",               "attrs": ["CompoundP3sg"],   "depth": [0]},
+    # Circumflex-bearing valid stems
+    "rüzgârda":                  {"lemma": "rüzgâr",             "pos": "Noun",               "attrs": [],                 "depth": [0]},
+    "hikâyesi":                  {"lemma": "hikâye",             "pos": "Noun",               "attrs": [],                 "depth": [0]},
+    "dâhilerin":                 {"lemma": "dâhi",               "pos": ["Noun", "Adjective"],"attrs": [],                 "depth": [0]},
+    # Productive & Deep Derivations
+    "görünmezlikleri":           {"lemma": "görünmezlik",        "pos": "Noun",               "attrs": ["Voicing"],        "depth": [2, 3]},
+    "uygulanabilirliği":         {"lemma": "uygulanabilirlik",   "pos": "Noun",               "attrs": ["Voicing"],        "depth": [2, 3]},
+    "ölçülemezlik":              {"lemma": "ölçülemezlik",       "pos": "Noun",               "attrs": ["Voicing"],        "depth": [2, 3]},
+    "bilinçlendirilmesi":        {"lemma": ["bilinçlendirilme", "bilinçlendirmek", "bilinçlendirilmek"], "pos": ["Noun", "Verb"], "attrs": [], "depth": [2, 3]},
+    "evrenselleşmesi":           {"lemma": ["evrenselleşme", "evrenselleşmek"], "pos": ["Noun", "Verb"], "attrs": [], "depth": [2, 3]},
+    "çekingenliklerinden":       {"lemma": "çekingenlik",        "pos": "Noun",               "attrs": ["Voicing"],        "depth": [2, 3]},
+    "dayanıklılığı":             {"lemma": "dayanıklılık",       "pos": "Noun",               "attrs": ["Voicing"],        "depth": [2, 3]},
+    "karşılaştırılabilir":       {"lemma": ["karşılaştırılabilir", "karşılaştırılabilmek", "karşılaştırmak"], "pos": ["Adjective", "Verb"], "attrs": [], "depth": [2, 3]},
+    # Typos, Merged Compounds, Proper Nouns & Foreign
+    "herkez":                    {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "herkes"},
+    "yanlız":                    {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "yalnız"},
+    "şöför":                     {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "şoför"},
+    "antreman":                  {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "antrenman"},
+    "gardrop":                   {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "gardırop"},
+    "mahkum":                    {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "mahkûm"},
+    "sukut":                     {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "sükût"},
+    "mütevazi":                  {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "mütevazı"},
+    "terketti":                  {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "terk etti"},
+    "farketti":                  {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "fark etti"},
+    "herşey":                    {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "her şey"},
+    "birşey":                    {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None], "correction": "bir şey"},
+    "ankara":                    {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None]},
+    "whatsapp":                  {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None]},
+    "kubernetes":                {"lemma": None,                 "pos": None,                 "attrs": None,               "depth": [None]},
 }
 
 TEST_WORDS = list(GROUND_TRUTH.keys())
+ORIGINAL_25_TRUTH = {k: GROUND_TRUTH[k] for k in TEST_WORDS[:25]}
 
 
 def turkish_lower(s):
@@ -161,6 +232,8 @@ def score_results(results: list[dict], ground_truth: dict) -> dict:
     correct_pos = 0
     correct_attrs = 0
     correct_depth = 0
+    correct_corr = 0
+    total_corr = 0
     total = len(ground_truth)
     details = []
 
@@ -168,6 +241,10 @@ def score_results(results: list[dict], ground_truth: dict) -> dict:
 
     for word, gt in ground_truth.items():
         res = by_word.get(turkish_lower(word))
+        has_corr = gt.get("correction") is not None
+        if has_corr:
+            total_corr += 1
+
         if res is None:
             details.append(f"  [MISS] {word} (missing from output)")
             continue
@@ -193,6 +270,14 @@ def score_results(results: list[dict], ground_truth: dict) -> dict:
         pred_depth = res.get("derivation_depth")
         depth_ok = pred_depth in gt["depth"]
 
+        corr_ok = True
+        if has_corr:
+            pred_corr = turkish_lower(res.get("correction"))
+            exp_corr = turkish_lower(gt["correction"])
+            corr_ok = pred_corr == exp_corr
+            if corr_ok:
+                correct_corr += 1
+
         if lemma_ok:
             correct_lemma += 1
         if pos_ok:
@@ -202,7 +287,7 @@ def score_results(results: list[dict], ground_truth: dict) -> dict:
         if depth_ok:
             correct_depth += 1
 
-        status = "PASS" if (lemma_ok and pos_ok and attrs_ok) else "FAIL"
+        status = "PASS" if (lemma_ok and pos_ok and attrs_ok and corr_ok) else "FAIL"
         detail = f"  [{status}] {word:<26}"
         if not lemma_ok:
             detail += f" | lemma: '{res.get('lemma')}' (exp {gt['lemma']})"
@@ -212,6 +297,8 @@ def score_results(results: list[dict], ground_truth: dict) -> dict:
             detail += f" | attrs: {res.get('attributes')} (exp {gt['attrs']})"
         if not depth_ok:
             detail += f" | depth: {pred_depth} (exp {gt['depth']})"
+        if has_corr and not corr_ok:
+            detail += f" | corr: '{res.get('correction')}' (exp '{gt['correction']}')"
         details.append(detail)
 
     return {
@@ -220,25 +307,23 @@ def score_results(results: list[dict], ground_truth: dict) -> dict:
         "pos_acc": correct_pos / total * 100 if total > 0 else 0,
         "attrs_acc": correct_attrs / total * 100 if total > 0 else 0,
         "depth_acc": correct_depth / total * 100 if total > 0 else 0,
+        "corr_acc": correct_corr / total_corr * 100 if total_corr > 0 else 0,
+        "corr_correct": correct_corr,
+        "corr_total": total_corr,
         "perfect": sum(1 for d in details if "[PASS]" in d),
         "details": details,
     }
 
 
-@app.function(
-    image=vllm_image,
-    gpu="H100",
-    timeout=1800,
-    volumes={"/cache": cache_volume},
-)
-def run_vllm_model_test(model_id: str) -> dict:
-    """Runs high-speed FP8 / MoE inference on Modal H100 GPU using vLLM."""
+def _run_vllm_inference(model_id: str, batches: list[list[str]], is_qwen4: bool = False) -> dict:
+    """Shared vLLM batched inference helper for Qwen3.6 and Qwen4 evaluation."""
     import torch
     from vllm import LLM, SamplingParams
 
     gpu_name = torch.cuda.get_device_name(0)
     vram = torch.cuda.get_device_properties(0).total_memory / (1024**3)
-    print(f"[*] Loading {model_id} with vLLM on {gpu_name} ({vram:.0f} GB VRAM)...")
+    total_words = sum(len(b) for b in batches)
+    print(f"[*] Loading {model_id} with vLLM on {gpu_name} ({vram:.0f} GB VRAM) for {total_words} words ({len(batches)} batches)...")
 
     load_start = time.time()
     llm_kwargs = {
@@ -248,18 +333,39 @@ def run_vllm_model_test(model_id: str) -> dict:
         "trust_remote_code": True,
         "enforce_eager": True,
     }
-    if "Qwen3.5" in model_id or "Qwen3.6" in model_id:
+    if is_qwen4:
+        llm_kwargs["language_model_only"] = True
+        llm_kwargs["enable_prefix_caching"] = True
+    elif "Qwen3.5" in model_id or "Qwen3.6" in model_id:
         llm_kwargs["language_model_only"] = True
 
-    llm = LLM(**llm_kwargs)
+    while True:
+        try:
+            llm = LLM(**llm_kwargs)
+            break
+        except TypeError as exc:
+            err = str(exc)
+            dropped = False
+            for opt in ("language_model_only", "enable_prefix_caching"):
+                if opt in llm_kwargs and opt in err:
+                    print(f"  [WARN] Retrying LLM init without unsupported kwarg '{opt}'")
+                    llm_kwargs.pop(opt)
+                    dropped = True
+                    break
+            if not dropped:
+                raise
+
     load_time = time.time() - load_start
     print(f"  [{model_id}] Loaded in {load_time:.1f}s")
 
-    messages = [
-        {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": FEW_SHOT_USER},
-        {"role": "assistant", "content": FEW_SHOT_ASSISTANT},
-        {"role": "user", "content": f"Input: {json.dumps(TEST_WORDS, ensure_ascii=False)}"},
+    all_conversations = [
+        [
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": FEW_SHOT_USER},
+            {"role": "assistant", "content": FEW_SHOT_ASSISTANT},
+            {"role": "user", "content": f"Input: {json.dumps(batch, ensure_ascii=False)}"},
+        ]
+        for batch in batches
     ]
 
     sampling_params = SamplingParams(
@@ -270,20 +376,30 @@ def run_vllm_model_test(model_id: str) -> dict:
     gen_start = time.time()
     try:
         outputs = llm.chat(
-            messages=[messages],
+            messages=all_conversations,
             sampling_params=sampling_params,
             chat_template_kwargs={"enable_thinking": False},
         )
     except TypeError:
         outputs = llm.chat(
-            messages=[messages],
+            messages=all_conversations,
             sampling_params=sampling_params,
         )
     gen_time = time.time() - gen_start
 
-    resp = outputs[0].outputs[0].text
-    parsed = extract_json_array(resp)
-    print(f"  [{model_id}] Generated in {gen_time:.2f}s ({len(parsed) if parsed else 0} items)")
+    parsed_all = []
+    raw_outputs = []
+    for batch_idx, out in enumerate(outputs, 1):
+        resp = out.outputs[0].text
+        raw_outputs.append(resp[:1500])
+        parsed = extract_json_array(resp)
+        if parsed and isinstance(parsed, list):
+            parsed_all.extend(item for item in parsed if isinstance(item, dict) and item.get("word"))
+        else:
+            print(f"  [{model_id}] Warning: Batch {batch_idx} could not be parsed as JSON.")
+
+    wps = round(total_words / gen_time, 2) if gen_time > 0 else 0.0
+    print(f"  [{model_id}] Generated in {gen_time:.2f}s ({len(parsed_all)}/{total_words} items, {wps} words/s)")
 
     return {
         "model_id": model_id,
@@ -291,38 +407,55 @@ def run_vllm_model_test(model_id: str) -> dict:
         "vram_gb": round(vram, 1),
         "load_time_s": round(load_time, 1),
         "gen_time_s": round(gen_time, 2),
-        "raw_output": resp[:2500],
-        "parsed": parsed if parsed else [],
+        "words_per_sec": wps,
+        "raw_outputs": raw_outputs,
+        "parsed": parsed_all,
     }
+
+
+@app.function(
+    image=vllm_image,
+    gpu="H100",
+    cpu=4.0,
+    memory=32768,
+    timeout=1800,
+    volumes={"/cache": cache_volume},
+)
+def run_vllm_model_test(model_id: str, batches: list[list[str]]) -> dict:
+    """Runs high-speed FP8 / MoE inference on Modal H100 GPU using vLLM."""
+    return _run_vllm_inference(model_id, batches, is_qwen4=False)
+
+
+@app.function(
+    image=qwen4_image,
+    gpu="H100",
+    cpu=4.0,
+    memory=65536,
+    timeout=1800,
+    volumes={"/cache": cache_volume},
+)
+def run_qwen4_model_test(model_id: str, batches: list[list[str]]) -> dict:
+    """Runs Qwen4 FP8 inference on Modal H100 (64 GiB host RAM for PLE offload)."""
+    return _run_vllm_inference(model_id, batches, is_qwen4=True)
 
 
 @app.local_entrypoint()
 def main():
-    models = [
-        "Qwen/Qwen3.6-35B-A3B-FP8",
-        "Qwen/Qwen3.5-27B-FP8",
+    batches = [TEST_WORDS[i : i + 25] for i in range(0, len(TEST_WORDS), 25)]
+
+    print("=" * 96)
+    print(f"TURKSPELL MODAL GPU MODEL COMPARISON ({len(TEST_WORDS)} Hard Words across {len(batches)} Batches)")
+    print("=" * 96)
+
+    handles = [
+        ("Qwen/Qwen3.6-35B-A3B-FP8", run_vllm_model_test.spawn("Qwen/Qwen3.6-35B-A3B-FP8", batches)),
+        ("Qwen/Qwen4-35B-A3B-FP8", run_qwen4_model_test.spawn("Qwen/Qwen4-35B-A3B-FP8", batches)),
     ]
-
-    print("=" * 84)
-    print(f"TURKSPELL MODAL GPU MODEL COMPARISON ({len(TEST_WORDS)} Challenging Words)")
-    print("=" * 84)
-
-    handles = []
-    for model_id in models:
-        print(f"  Launching on H100: {model_id}")
-        handles.append((model_id, run_vllm_model_test.spawn(model_id)))
+    for model_id, _ in handles:
+        print(f"  Launched on H100: {model_id}")
 
     all_results = []
-    # Preserve previously captured Qwen3.8-2.4T-A95B result if present
     output_path = Path("raw_data/model_comparison_results.json")
-    if output_path.exists():
-        try:
-            prev = json.loads(output_path.read_text(encoding="utf-8"))
-            for item in prev:
-                if item.get("model_id") == "Qwen/Qwen3.8-2.4T-A95B" and item.get("parsed"):
-                    all_results.append(item)
-        except Exception:
-            pass
 
     for model_id, handle in handles:
         try:
@@ -331,47 +464,52 @@ def main():
         except Exception as e:
             print(f"  [ERROR] {model_id} failed: {e}")
 
-    print("\n" + "=" * 84)
+    print("\n" + "=" * 96)
     print("DETAILED EVALUATION RESULTS")
-    print("=" * 84)
+    print("=" * 96)
 
-    summary_rows = []
+    summary_rows_25 = []
+    summary_rows_75 = []
     for result in all_results:
         model_short = result["model_id"].split("/")[-1]
         parsed = result.get("parsed", [])
-        scores = score_results(parsed, GROUND_TRUTH)
+        scores_25 = score_results(parsed, ORIGINAL_25_TRUTH)
+        scores_75 = score_results(parsed, GROUND_TRUTH)
 
-        print(f"\n--- {model_short} ({result['gen_time_s']}s) ---")
-        print(f"  Lemma Accuracy:     {scores['lemma_acc']:.1f}%")
-        print(f"  POS Accuracy:       {scores['pos_acc']:.1f}%")
-        print(f"  Attribute Accuracy: {scores['attrs_acc']:.1f}%")
-        print(f"  Depth Accuracy:     {scores['depth_acc']:.1f}%")
-        print(f"  Perfect Matches:    {scores['perfect']}/{scores['total']}")
-        for d in scores["details"]:
+        print(f"\n--- {model_short} (load {result['load_time_s']}s | gen {result['gen_time_s']}s | {result.get('words_per_sec', 0)} w/s) ---")
+        print(f"  [Orig-25] Lemma {scores_25['lemma_acc']:.1f}% | POS {scores_25['pos_acc']:.1f}% | Attrs {scores_25['attrs_acc']:.1f}% | Depth {scores_25['depth_acc']:.1f}% | Corr {scores_25['corr_acc']:.1f}% | Perfect {scores_25['perfect']}/{scores_25['total']}")
+        print(f"  [Full-75] Lemma {scores_75['lemma_acc']:.1f}% | POS {scores_75['pos_acc']:.1f}% | Attrs {scores_75['attrs_acc']:.1f}% | Depth {scores_75['depth_acc']:.1f}% | Corr {scores_75['corr_acc']:.1f}% ({scores_75['corr_correct']}/{scores_75['corr_total']}) | Perfect {scores_75['perfect']}/{scores_75['total']}")
+        for d in scores_75["details"]:
             if "[FAIL]" in d or "[MISS]" in d:
                 print(d)
 
-        summary_rows.append({
-            "model": model_short,
-            "lemma": f"{scores['lemma_acc']:.1f}%",
-            "pos": f"{scores['pos_acc']:.1f}%",
-            "attrs": f"{scores['attrs_acc']:.1f}%",
-            "depth": f"{scores['depth_acc']:.1f}%",
-            "perfect": f"{scores['perfect']}/{scores['total']}",
-            "gen_time": f"{result['gen_time_s']}s",
-        })
+        for target_list, sc in [(summary_rows_25, scores_25), (summary_rows_75, scores_75)]:
+            target_list.append({
+                "model": model_short,
+                "lemma": f"{sc['lemma_acc']:.1f}%",
+                "pos": f"{sc['pos_acc']:.1f}%",
+                "attrs": f"{sc['attrs_acc']:.1f}%",
+                "depth": f"{sc['depth_acc']:.1f}%",
+                "corr": f"{sc['corr_acc']:.1f}%",
+                "perfect": f"{sc['perfect']}/{sc['total']}",
+                "load_s": f"{result['load_time_s']}s",
+                "gen_s": f"{result['gen_time_s']}s",
+                "wps": f"{result.get('words_per_sec', 0)}/s",
+            })
 
-    print("\n" + "=" * 84)
-    print("SUMMARY TABLE")
-    print("=" * 84)
-    print(f"{'Model':<28} {'Lemma':>7} {'POS':>7} {'Attrs':>7} {'Depth':>7} {'Perfect':>9} {'Latency':>9}")
-    print("-" * 84)
-    for row in summary_rows:
-        print(
-            f"{row['model']:<28} {row['lemma']:>7} {row['pos']:>7} "
-            f"{row['attrs']:>7} {row['depth']:>7} {row['perfect']:>9} {row['gen_time']:>9}"
-        )
-    print("=" * 84)
+    for label, rows in [("SUMMARY TABLE — ORIG-25", summary_rows_25), ("SUMMARY TABLE — FULL-75", summary_rows_75)]:
+        print("\n" + "=" * 96)
+        print(label)
+        print("=" * 96)
+        print(f"{'Model':<24} {'Lemma':>7} {'POS':>7} {'Attrs':>7} {'Depth':>7} {'Corr':>7} {'Perfect':>9} {'Load':>7} {'Gen':>7} {'Rate':>7}")
+        print("-" * 96)
+        for row in rows:
+            print(
+                f"{row['model']:<24} {row['lemma']:>7} {row['pos']:>7} "
+                f"{row['attrs']:>7} {row['depth']:>7} {row['corr']:>7} "
+                f"{row['perfect']:>9} {row['load_s']:>7} {row['gen_s']:>7} {row['wps']:>7}"
+            )
+    print("=" * 96)
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:

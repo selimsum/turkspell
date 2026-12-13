@@ -16,6 +16,7 @@ DD_PATH = TURKSPELL_DIR / "raw_data" / "dil_dernegi_words.txt"
 CUSTOM_ABBREV_PATH = TURKSPELL_DIR / "lexicons" / "custom_abbreviations.json"
 CUSTOM_NAMES_PATH = TURKSPELL_DIR / "lexicons" / "custom_names.json"
 BILIM_SANAT_PATH = TURKSPELL_DIR / "lexicons" / "bilim_sanat_lexicon.json"
+MODERN_LEXICON_PATH = TURKSPELL_DIR / "lexicons" / "modern_turkish_lexicon.json"
 
 AFF_SRC = TURKSPELL_DIR / "tr.aff"
 DIC_SRC = TURKSPELL_DIR / "tr.dic"
@@ -150,6 +151,7 @@ _ING_FRONT_FLAGS = remap_flag_string("F1 A3 Y2 L2 R2 N3 I2 Q2 PF PU P3 P7 PP PW 
 _D2_CHAR = LONG_TO_UTF8["D2"]
 _CK_CHAR = LONG_TO_UTF8["CK"]
 _SPECIAL_EXTRA_CHARS = {LONG_TO_UTF8[f] for f in ("NE", "KC", "NS") if f in LONG_TO_UTF8}
+NS_FLAG = LONG_TO_UTF8.get("NS", "")
 _DERIV_STRIP_ON_DOTTED = {
     LONG_TO_UTF8[f]
     for f in ("LI", "LF", "LK", "LFK", "CI", "LCI", "SZ", "LSZ", "DL", "DT", "DE", "CK", "SL", "VC", "vc")
@@ -162,9 +164,24 @@ DOTTED_ABBREV_FLAGS = {
 }
 
 HEAD_FLAG_OVERRIDES = dict(_BUILD_WORDLISTS["base_head_flag_overrides"])
+PROPER_HARMONY_OVERRIDES = dict(_BUILD_WORDLISTS.get("proper_harmony_overrides", {}))
+ABBREV_HARMONY_OVERRIDES = dict(_BUILD_WORDLISTS.get("abbrev_harmony_overrides", {}))
 BACK_NOVOICING_STEMS = list(_BUILD_WORDLISTS["back_novoicing_stems"])
 BACK_ROUNDED_NOVOICING_STEMS = list(_BUILD_WORDLISTS["back_rounded_novoicing_stems"])
 FRONT_NOVOICING_STEMS = list(_BUILD_WORDLISTS["front_novoicing_stems"])
+
+for _w in BACK_NOVOICING_STEMS:
+    HEAD_FLAG_OVERRIDES.setdefault(_w, BACK_UNVOICED_FLAGS)
+for _w in BACK_ROUNDED_NOVOICING_STEMS:
+    HEAD_FLAG_OVERRIDES.setdefault(_w, BACK_ROUNDED_UNVOICED_FLAGS)
+for _w in FRONT_NOVOICING_STEMS:
+    if _w not in HEAD_FLAG_OVERRIDES:
+        _lv_nv = "e"
+        for _ch_nv in reversed(_w):
+            if _ch_nv in "aeıioöuüâîû":
+                _lv_nv = _ch_nv
+                break
+        HEAD_FLAG_OVERRIDES[_w] = FRONT_ROUNDED_UNVOICED_FLAGS if _lv_nv in "öü" else FRONT_UNVOICED_FLAGS
 DUAL_VOICING_BACK_ROUNDED = list(_BUILD_WORDLISTS["dual_voicing_back_rounded"])
 DUAL_VOICING_BACK_UNROUNDED = list(_BUILD_WORDLISTS["dual_voicing_back_unrounded"])
 DUAL_VOICING_G_BACK_ROUNDED = list(_BUILD_WORDLISTS["dual_voicing_g_back_rounded"])
@@ -204,6 +221,53 @@ if _COMPLETED_POS_PATH.exists():
             elif _pos in ("Interjection", "Conjunction"):
                 HEAD_FLAG_OVERRIDES[_lem] = ""
 
+# Load Step 5 curated modern Turkish lexicon morphological overrides
+if MODERN_LEXICON_PATH.exists():
+    with open(MODERN_LEXICON_PATH, encoding="utf-8") as _mf:
+        for _item in json.load(_mf):
+            _lem = tr_lower(_item.get("lemma", "").strip())
+            _pos = _item.get("pos", "Noun")
+            _attrs = _item.get("attributes", [])
+            if not _lem or _pos == "Verb":
+                continue
+            if "InverseHarmony" in _attrs:
+                if _lem.endswith(("ol", "ul")):
+                    PALATAL_L_HEADS.add(_lem)
+                elif _lem.endswith(("al", "at")):
+                    HEAD_FLAG_OVERRIDES[_lem] = FRONT_UNVOICED_FLAGS
+            elif "NoVoicing" in _attrs and _lem not in HEAD_FLAG_OVERRIDES:
+                _lv_nv = "a"
+                for _ch_nv in reversed(_lem):
+                    if _ch_nv in "aeıioöuüâîû":
+                        _lv_nv = _ch_nv
+                        break
+                if _lv_nv in "aıâ":
+                    HEAD_FLAG_OVERRIDES[_lem] = BACK_UNVOICED_FLAGS
+                elif _lv_nv in "ouû":
+                    HEAD_FLAG_OVERRIDES[_lem] = BACK_ROUNDED_UNVOICED_FLAGS
+                elif _lv_nv in "eiî":
+                    HEAD_FLAG_OVERRIDES[_lem] = FRONT_UNVOICED_FLAGS
+                else:
+                    HEAD_FLAG_OVERRIDES[_lem] = FRONT_ROUNDED_UNVOICED_FLAGS
+                if _lem[-1] in _voicing_table:
+                    PURGE_VIRTUAL_STEMS.add(_lem[:-1] + _voicing_table[_lem[-1]])
+
+# Step 6 Phase 6B: Restrict uninflectable function words, adverbs, determiners, and inflected pronouns
+_UNINFLECTABLE_FUNCTION_WORDS = (
+    "ancak", "henüz", "hâlâ", "sadece", "yalnızca", "tamamen", "kısmen",
+    "mutlaka", "galiba", "neredeyse", "oldukça", "gayet", "her", "niçin",
+    "oysa", "meğer", "daha", "onu", "bunu", "şunu", "hatta",
+    "yoksa", "zaten", "şayet", "eğer", "madem", "mademki", "halbuki",
+    "sanki", "keşke", "bari", "lakin", "fakat", "çünkü", "zira", "yahut",
+    "veyahut", "bile", "acaba", "hani",
+)
+for _fw in _UNINFLECTABLE_FUNCTION_WORDS:
+    HEAD_FLAG_OVERRIDES[_fw] = ""
+for _dem_w in ("bu", "şu"):
+    HEAD_FLAG_OVERRIDES[_dem_w] = LONG_TO_UTF8["CL"]
+for _man_w in ("böyle", "şöyle", "öyle"):
+    HEAD_FLAG_OVERRIDES[_man_w] = LONG_TO_UTF8["cl"] + LONG_TO_UTF8["PU"]
+
 EXTRA_AUTHORITY_HEADWORDS = list(_BUILD_WORDLISTS["extra_authority_headwords"])
 
 def load_lexicons():
@@ -230,6 +294,7 @@ def load_lexicons():
             
     custom_abbrevs = set()
     custom_abbrevs_orig = set()
+    nosuggest_heads = set()
     if CUSTOM_ABBREV_PATH.exists():
         with open(CUSTOM_ABBREV_PATH, encoding="utf-8") as f:
             for item in json.load(f):
@@ -239,6 +304,8 @@ def load_lexicons():
                     custom_abbrevs_orig.add(lem)
                     if lem.islower():
                         custom_abbrevs.add(lem)
+                    if "NoSuggest" in item.get("attributes", []):
+                        nosuggest_heads.add(lem)
                     
     custom_names = set()
     custom_names_orig = set()
@@ -250,7 +317,29 @@ def load_lexicons():
                     custom_names_orig.add(lem)
                     if lem.islower():
                         custom_names.add(lem)
-                    
+                    if "NoSuggest" in item.get("attributes", []):
+                        nosuggest_heads.add(lem)
+    globals()["NOSUGGEST_EXACT_HEADS"] = nosuggest_heads
+
+    modern_lexicon = []
+    modern_words_all = set()
+    modern_words_tdk = set()
+    modern_lower = set()
+    if MODERN_LEXICON_PATH.exists():
+        with open(MODERN_LEXICON_PATH, encoding="utf-8") as f:
+            modern_lexicon = json.load(f)
+            for item in modern_lexicon:
+                lem = tr_lower(item.get("lemma", "").strip())
+                if not lem:
+                    continue
+                modern_words_all.add(lem)
+                if item.get("tdk_compatible", True):
+                    modern_words_tdk.add(lem)
+                if item.get("nosuggest") or "NoSuggest" in item.get("attributes", []):
+                    nosuggest_heads.add(lem)
+                if lem.islower():
+                    modern_lower.add(lem)
+
     bilim_sanat_lexicon = []
     bilim_sanat_words = set()
     bs_lower = set()
@@ -264,7 +353,7 @@ def load_lexicons():
                     if lem.islower():
                         bs_lower.add(lem)
 
-    lower_common_authority = {w for w in (tdk_raw | dd_raw) if w.islower()} | bs_lower
+    lower_common_authority = {w for w in (tdk_raw | dd_raw) if w.islower()} | bs_lower | modern_lower
     upper_only_authority = {}
     for w in sorted(tdk_raw | dd_raw):
         if w and w[0].isupper() and " " not in w and "." not in w:
@@ -272,9 +361,10 @@ def load_lexicons():
             if wl not in lower_common_authority and wl not in upper_only_authority:
                 upper_only_authority[wl] = w
 
-    print(f"  TDK: {len(tdk_words):,}, DD: {len(dd_words):,}, Bilim-Sanat: {len(bilim_sanat_words):,}, Abbrevs: {len(custom_abbrevs_orig):,}, Names: {len(custom_names_orig):,}")
+    print(f"  TDK: {len(tdk_words):,}, DD: {len(dd_words):,}, Bilim-Sanat: {len(bilim_sanat_words):,}, Modern: {len(modern_words_all):,}, Abbrevs: {len(custom_abbrevs_orig):,}, Names: {len(custom_names_orig):,}")
     return (
         tdk_words, dd_words, bilim_sanat_lexicon, bilim_sanat_words,
+        modern_lexicon, modern_words_all, modern_words_tdk,
         custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig,
         lower_common_authority, upper_only_authority,
     )
@@ -308,14 +398,20 @@ def build_hardened_aff(profile="tdk"):
                 if clean_add.endswith("ğ") and "X" not in flags:
                     parts[3] = f"{clean_add}/X{flags}"
                     line = " ".join(parts) + "\n"
-                # Overgeneration hardening: prevent chained derivations on derived suffixes
+                # Overgeneration hardening: prevent chained derivations on derived suffixes & 2-hop NEEDAFFIX -ğ leaks
                 _lk_flags = {LONG_TO_UTF8[f] for f in ("LK", "LFK") if f in LONG_TO_UTF8}
-                _bad_on_lik = {LONG_TO_UTF8[f] for f in ("DT", "DL", "DE", "CI", "LCI", "LK", "LFK") if f in LONG_TO_UTF8}
+                _ci_flags = {LONG_TO_UTF8[f] for f in ("CI", "LCI") if f in LONG_TO_UTF8}
+                _li_sz_flags = {LONG_TO_UTF8[f] for f in ("LI", "LF", "SZ", "LSZ") if f in LONG_TO_UTF8}
+                _strip_on_lk = {LONG_TO_UTF8[f] for f in ("DT", "DL", "DE", "CI", "LCI", "LK", "LFK", "LI", "LF", "SZ", "LSZ") if f in LONG_TO_UTF8}
+                _strip_on_ci = {LONG_TO_UTF8[f] for f in ("CI", "LCI", "LI", "LF", "SZ", "LSZ", "LK", "LFK", "SL", "CK", "DL", "DT", "DE") if f in LONG_TO_UTF8}
+                _strip_on_li_sz = {LONG_TO_UTF8[f] for f in ("CI", "LCI", "LI", "LF", "SZ", "LSZ", "LK", "LFK", "SL", "CK") if f in LONG_TO_UTF8}
                 _all_deriv_flags = {LONG_TO_UTF8[f] for f in ("LI", "LF", "SZ", "LSZ", "CK", "SL", "DT", "DL", "DE", "CI", "LCI", "LK", "LFK") if f in LONG_TO_UTF8}
                 if curr_flag in _lk_flags or clean_add.endswith(("lık", "lik", "luk", "lük")):
-                    flags = "".join(c for c in flags if c not in _bad_on_lik)
-                    parts[3] = f"{clean_add}/{flags}"
-                    line = " ".join(parts) + "\n"
+                    flags = "".join(c for c in flags if c not in _strip_on_lk)
+                elif curr_flag in _ci_flags:
+                    flags = "".join(c for c in flags if c not in _strip_on_ci)
+                elif curr_flag in _li_sz_flags:
+                    flags = "".join(c for c in flags if c not in _strip_on_li_sz)
                 if clean_add.endswith((
                     "cılık", "cilik", "culuk", "cülük",
                     "çılık", "çilik", "çuluk", "çülük",
@@ -324,8 +420,8 @@ def build_hardened_aff(profile="tdk"):
                     "sallık", "sellik"
                 )):
                     flags = "".join(c for c in flags if c not in _all_deriv_flags)
-                    parts[3] = f"{clean_add}/{flags}"
-                    line = " ".join(parts) + "\n"
+                parts[3] = f"{clean_add}/{flags}" if flags else clean_add
+                line = " ".join(parts) + "\n"
             if curr_flag not in STAGE2_VERB_CHARS and len(parts) >= 5:
                 clean_add = parts[3].split("/")[0]
                 if parts[2] in ("mak", "mek"):
@@ -570,30 +666,26 @@ def build_hardened_aff(profile="tdk"):
     for flag in sorted(clean_sfx_blocks.keys()):
         aff_text += "".join(clean_sfx_blocks[flag]) + "\n"
 
-    # Prioritize apostrophe early in TRY for better missing-apostrophe suggestion ranking
+    # FineWeb-2 1.12B-token frequency-ordered TRY string (includes y/Y)
     aff_text = re.sub(
         r'^TRY .*$',
-        "TRY aeinrlıdk'mutsboüşzcgçhpvğfjâîûAEİRLNIDKMUTSBOÜŞZCGÇHPVĞFJÂÎÛ’",
+        "TRY aeinrlıkdtmsyuobüzşgvhcçğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ",
         aff_text,
         count=1,
         flags=re.MULTILINE,
     )
         
-    # Enhanced MAP Matrix
-    new_map = """MAP 14
+    # Focused Diacritics & Apostrophe MAP Matrix (10 groups)
+    new_map = """MAP 10
 MAP aâAÂ
 MAP uûUÛ
 MAP uüUÜ
 MAP iîİÎ
 MAP ıiIİ
 MAP oöOÖ
-MAP eêEÊ
 MAP cçCÇ
 MAP gğGĞ
 MAP sşSŞ
-MAP dtDT
-MAP bpBP
-MAP vwyVWY
 MAP '’‘"""
     aff_text = re.sub(r'MAP \d+\n(?:MAP [^\n]+\n)+', new_map + '\n', aff_text, count=1)
     
@@ -741,7 +833,7 @@ def _resolve_dotted_or_superscript_flags(head: str, head_lower: str, flags: str)
             return True, DOTTED_ABBREV_FLAGS[head]
         if head_lower in DOTTED_ABBREV_FLAGS and head.islower():
             return True, DOTTED_ABBREV_FLAGS[head_lower]
-        kc = KC_FLAG if head[0].isupper() else ""
+        kc = KC_FLAG if head.endswith(".") else ""
         if " " in head or len(head) <= 2:
             return True, kc
         cleaned = "".join(
@@ -767,7 +859,21 @@ def _resolve_dotted_or_superscript_flags(head: str, head_lower: str, flags: str)
 
 
 def get_abbrev_flags(w: str) -> str:
-    if not w or len(w) <= 1 or w.endswith(".") or any(c in w for c in ". '/") or any(c in SUPERSCRIPT_DIGITS for c in w):
+    if not w or w.endswith(".") or any(c in w for c in ". '/") or any(c in SUPERSCRIPT_DIGITS for c in w):
+        return ""
+    if len(w) == 1:
+        if w.isupper() and w.isalpha():
+            if w in "AI":
+                fl = ACRO_B
+            elif w in "OU":
+                fl = ACRO_O
+            elif w in "ÖÜ":
+                fl = ACRO_U
+            elif w in "KH":
+                fl = ACRO_F + ACRO_B
+            else:
+                fl = ACRO_F
+            return "".join(sorted(set((KC_FLAG or "") + fl)))
         return ""
     if w in UNIT_FLAG_MAP:
         return UNIT_FLAG_MAP[w]
@@ -776,6 +882,11 @@ def get_abbrev_flags(w: str) -> str:
     wl = tr_lower(w)
     if wl in ("usb", "hdmi", "hdmı"):
         return HEAD_FLAG_OVERRIDES[wl]
+    if w in ABBREV_HARMONY_OVERRIDES:
+        _acro_map = {"B": ACRO_B, "O": ACRO_O, "F": ACRO_F, "U": ACRO_U}
+        fl = "".join(_acro_map[ch] for ch in ABBREV_HARMONY_OVERRIDES[w] if ch in _acro_map)
+        if fl:
+            return "".join(sorted(set(fl)))
     if w.isupper() and w.isalpha() and len(w) >= 2:
         if w[-1] in "AIÂ":
             fl = ACRO_B
@@ -877,10 +988,18 @@ def _derived_proper_flags(head: str, head_lower: str) -> str:
 
 def _root_proper_flags(head: str, existing_flags: str) -> str:
     """Return KEEPCASE + proper-noun apostrophe flags + un-apostrophed plural (PB/PF) for root proper nouns."""
-    clean_fl = "".join(c for c in existing_flags if c not in COMMON_CASE_CHARS and c not in (_CI_CHAR, _SL_CHAR))
+    _proper_map = {"B": PROPER_B, "O": PROPER_O, "F": PROPER_F, "U": PROPER_U}
+    ovr_let = PROPER_HARMONY_OVERRIDES.get(head)
+    clean_fl = "".join(
+        c for c in existing_flags
+        if c not in COMMON_CASE_CHARS and c not in (_CI_CHAR, _SL_CHAR)
+        and (not ovr_let or c not in PROPER_SUB_UTF8)
+    )
     if KC_FLAG and KC_FLAG not in clean_fl:
         clean_fl = KC_FLAG + clean_fl
-    if not any(c in PROPER_SUB_UTF8 for c in clean_fl):
+    if ovr_let in _proper_map:
+        clean_fl += _proper_map[ovr_let]
+    elif not any(c in PROPER_SUB_UTF8 for c in clean_fl):
         last_v = ""
         for ch in reversed(head):
             if ch in "aıâouûeiîöüAIÂOUÛEİÎÖÜ":
@@ -900,10 +1019,12 @@ def _root_proper_flags(head: str, existing_flags: str) -> str:
     return clean_fl
 
 
-def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig, bilim_sanat_lexicon=None, bilim_sanat_words=None, lower_common_authority=None, upper_only_authority=None, profile="tdk", raw_lines=None):
+def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig, bilim_sanat_lexicon=None, bilim_sanat_words=None, modern_lexicon=None, modern_words_all=None, modern_words_tdk=None, lower_common_authority=None, upper_only_authority=None, profile="tdk", raw_lines=None):
     print(f"Sanitizing .dic file for profile [{profile}]...")
     lower_common_authority = lower_common_authority or set()
     upper_only_authority = upper_only_authority or {}
+    modern_words_all = modern_words_all or set()
+    modern_words_tdk = modern_words_tdk or set()
 
     abbrev_exact_set = set(custom_abbrevs_orig)
     exempt_lower_set = (
@@ -947,17 +1068,25 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                     unhatted_to_purge.add(tr_lower(u))
     print(f"  Unhatted clones targeted for purge: {len(unhatted_to_purge)}")
 
-    authority_all = tdk_words | dd_words
+    active_modern_words = modern_words_all if profile == "universal" else modern_words_tdk
+    universal_only_modern = set()
+    if profile != "universal":
+        _raw_u_only = (modern_words_all - modern_words_tdk) - tdk_words - dd_words
+        universal_only_modern = set(_raw_u_only)
+        for _uw in _raw_u_only:
+            if _uw and _uw[-1] in _voicing_table:
+                universal_only_modern.add(_uw[:-1] + _voicing_table[_uw[-1]])
+    authority_all = tdk_words | dd_words | active_modern_words
     if profile in ("universal", "bilim-sanat", "tdk") and bilim_sanat_words:
         authority_all = authority_all | bilim_sanat_words
     dd_words_to_purge = set()
     bilim_sanat_only_to_purge = set()
     if profile == "tdk":
-        all_ref = tdk_words | (bilim_sanat_words if bilim_sanat_words else set())
+        all_ref = tdk_words | active_modern_words | (bilim_sanat_words if bilim_sanat_words else set())
         dd_words_to_purge = (dd_words - all_ref) - custom_names - custom_abbrevs - {tr_lower(c) for c in COMPOUND_SET}
         print(f"  Dil Derneği-only words targeted for purge: {len(dd_words_to_purge)}")
     elif profile == "dd":
-        all_ref = dd_words
+        all_ref = dd_words | active_modern_words
         if bilim_sanat_words:
             _legit_heads = {tr_lower(w.split("/")[0]) for w in LEGITIMATE_MISSED_WORDS + EXTRA_AUTHORITY_HEADWORDS}
             _bs_only = (bilim_sanat_words - dd_words - tdk_words) - custom_names - custom_abbrevs - {tr_lower(c) for c in COMPOUND_SET} - _legit_heads
@@ -1046,7 +1175,9 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
             removed_bad_stems += 1
             continue
 
-        # 1b. In TDK profile, purge words unique to Dil Derneği
+        # 1b. In TDK profile, purge words unique to Dil Derneği; purge universal-only modern terms from TDK/DD
+        if profile != "universal" and head_lower in universal_only_modern:
+            continue
         if profile == "tdk" and head_lower in dd_words_to_purge:
             removed_dd_words += 1
             continue
@@ -1058,8 +1189,8 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
             removed_unhatted_dups += 1
             continue
             
-        # 3. Whitelist check (protects all custom abbreviations, custom names, compound terms, TDK/DD)
-        is_whitelisted = head_lower in whitelist or head in custom_abbrevs_orig or head in custom_names_orig or (head_lower in authority_all if profile != "tdk" else head_lower in tdk_words)
+        # 3. Whitelist check (protects all custom abbreviations, custom names, compound terms, TDK/DD, modern lexicon)
+        is_whitelisted = head_lower in whitelist or head in custom_abbrevs_orig or head in custom_names_orig or (head_lower in authority_all if profile != "tdk" else head_lower in (tdk_words | active_modern_words))
         
         if not is_whitelisted:
             # 1-3 letter permutation noise not in whitelist
@@ -1139,7 +1270,7 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                 flags = _root_proper_flags(head, flags)
         else:
             # Lowercase entry:
-            if (head_lower in PURE_PROPER_NOUNS or head_lower in auto_pure_proper_lower) and head not in UNIT_FLAG_MAP and not head.endswith("."):
+            if (head_lower in PURE_PROPER_NOUNS or head_lower in auto_pure_proper_lower) and head not in UNIT_FLAG_MAP and not head.endswith(".") and "X" not in flags:
                 # Pure proper nouns must NEVER exist in lowercase!
                 removed_bad_stems += 1
                 if head_lower in upper_only_authority:
@@ -1179,7 +1310,7 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
         elif head in BRAND_FLAG_MAP:
             flags = BRAND_FLAG_MAP[head]
             overridden_heads.add(head)
-        elif len(head) >= 2 and head.isupper() and head.isalpha():
+        elif head.isupper() and head.isalpha():
             flags = get_abbrev_flags(head)
         elif head in custom_abbrevs_orig and not head.islower():
             flags = "".join(sorted(set(flags + get_abbrev_flags(head))))
@@ -1291,7 +1422,7 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                     seen_head_words.add(head_unhatted)
                     clean_entries.append(f"{head_unhatted}/{flags}" if flags else head_unhatted)
                 
-        if len(head) == 1:
+        if len(head) == 1 and not (head.isupper() and head.isalpha()):
             flags = ""
         elif head_lower.endswith(("p", "ç", "t", "k")) and head not in overridden_heads:
             if any(c in _B12_CHARS for c in flags) and _VC_CHAR not in flags:
@@ -1319,7 +1450,26 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                 flags = "".join(c for c in flags if c not in _strip_double_flags)
         elif head_lower.endswith(("lıklı", "likli", "luklu", "lüklü")):
             flags = "".join(c for c in flags if c not in _strip_lik_flags)
+        elif len(head_lower) >= 5 and head_lower.endswith(("sız", "siz", "suz", "süz")):
+            _strip_on_siz_head = {LONG_TO_UTF8[f] for f in ("CI", "LCI", "LI", "LF", "SZ", "LSZ", "SL") if f in LONG_TO_UTF8}
+            flags = "".join(c for c in flags if c not in _strip_on_siz_head)
             
+        if NS_FLAG and head in globals().get("NOSUGGEST_EXACT_HEADS", set()) and NS_FLAG not in flags:
+            flags += NS_FLAG
+        _BOUND_X_VOWEL_ONLY_STEMS = {
+            "fakr", "mahv", "nakz", "hıfz", "rızk", "ritm", "cebrinefs", "kifafınefs",
+            "çakırkeyf", "yoğ", "yarlığ", "ıklığ", "tuyuğ", "ms", "ns", "cr", "sm",
+        }
+        _BAD_ON_BOUND_X = {
+            LONG_TO_UTF8[f]
+            for f in (
+                "CI", "LCI", "CK", "CL", "cl", "DE", "DL", "DT",
+                "LI", "LF", "LK", "LFK", "SZ", "LSZ", "SL", "PB", "PF", "L1", "L2", "R1", "R2",
+            )
+            if f in LONG_TO_UTF8
+        }
+        if "X" in flags and head_lower in _BOUND_X_VOWEL_ONLY_STEMS:
+            flags = "".join(c for c in flags if c not in _BAD_ON_BOUND_X)
         entry_key = (head, flags)
         if entry_key in seen_heads:
             continue
@@ -1416,6 +1566,56 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
             added_terimler += 1
         print(f"  Injected: {added_terimler:,} Bilim ve Sanat Terimleri lemmas into profile [{profile}].")
 
+    # 5c. Safety injection pass for Step 5 curated modern Turkish lexicon
+    added_modern = 0
+    if modern_lexicon:
+        for m_item in modern_lexicon:
+            if profile != "universal" and not m_item.get("tdk_compatible", True):
+                continue
+            w = tr_lower(m_item.get("lemma", "").strip())
+            if not w or w in unhatted_to_purge or w in seen_head_words:
+                continue
+            attrs = m_item.get("attributes", [])
+            pos = m_item.get("pos", "Noun")
+            if w in HEAD_FLAG_OVERRIDES:
+                fl = HEAD_FLAG_OVERRIDES[w]
+            elif w in PALATAL_L_HEADS or ("InverseHarmony" in attrs and w.endswith(("ol", "ul"))):
+                fl = PALATAL_L_FLAGS
+            elif "InverseHarmony" in attrs:
+                fl = FRONT_UNVOICED_FLAGS
+            elif "CompoundP3sg" in attrs and w[-1] in COMPOUND_P3SG_FLAGS:
+                fl = COMPOUND_P3SG_FLAGS[w[-1]]
+            elif pos == "Verb" and w.endswith(("mak", "mek")):
+                fl = ""
+            else:
+                _lv = "a"
+                for _ch in reversed(w):
+                    if _ch in "aeıioöuüâîû":
+                        _lv = _ch
+                        break
+                if w[-1] in "aeıioöuüâîû":
+                    if _lv in "aıâ": fl = B3_VOWEL_FLAGS
+                    elif _lv in "ouû": fl = B4_VOWEL_FLAGS
+                    elif _lv in "eiî": fl = F3_VOWEL_FLAGS
+                    else: fl = F4_VOWEL_FLAGS
+                else:
+                    has_voicing = ("Voicing" in attrs or len(w) > 0 and w[-1] == "k") and ("NoVoicing" not in attrs)
+                    if _lv in "aıâ":
+                        fl = BACK_UNVOICED_FLAGS + (LONG_TO_UTF8["V1"] if has_voicing else "")
+                    elif _lv in "ouû":
+                        fl = BACK_ROUNDED_UNVOICED_FLAGS + (LONG_TO_UTF8["V2"] if has_voicing else "")
+                    elif _lv in "eiî":
+                        fl = FRONT_UNVOICED_FLAGS + (LONG_TO_UTF8["V3"] if has_voicing else "")
+                    else:
+                        fl = FRONT_ROUNDED_UNVOICED_FLAGS + (LONG_TO_UTF8["V4"] if has_voicing else "")
+            if NS_FLAG and (m_item.get("nosuggest") or "NoSuggest" in attrs) and NS_FLAG not in fl:
+                fl += NS_FLAG
+            clean_entries.append(f"{w}/{fl}" if fl else w)
+            seen_head_words.add(w)
+            added_modern += 1
+    if added_modern:
+        print(f"  Injected: {added_modern:,} missing modern Turkish lexicon lemmas into profile [{profile}].")
+
     # 6. Inject all missing custom abbreviations and names from lexicons
     added_abbrevs = 0
     for a in custom_abbrevs_orig:
@@ -1428,6 +1628,8 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                 fl_a = get_abbrev_flags(a)
                 if not fl_a and a_lower in HEAD_FLAG_OVERRIDES:
                     fl_a = HEAD_FLAG_OVERRIDES[a_lower]
+            if NS_FLAG and a in globals().get("NOSUGGEST_EXACT_HEADS", set()) and NS_FLAG not in fl_a:
+                fl_a += NS_FLAG
             clean_entries.append(f"{a}/{fl_a}" if fl_a else a)
             seen_head_words.add(a)
             added_abbrevs += 1
@@ -1469,32 +1671,74 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
             elif _is_derived_proper_noun(n, root_proper_set) and n not in custom_abbrevs_orig:
                 entry_n = f"{n}/{_derived_proper_flags(n, n_lower)}"
             elif n and (n[0].isupper() or any(c.isupper() for c in n)) and not any(c in n for c in "0123456789."):
-                last_vowel = ""
-                for ch in reversed(n):
-                    if ch in "aıâouûeiîöüAIÂOUÛEİÎÖÜ":
-                        last_vowel = tr_lower(ch)
-                        break
-                if last_vowel in "aıâ":
+                _p_ovr = PROPER_HARMONY_OVERRIDES.get(n)
+                if _p_ovr == "B":
                     proper_flags = remap_flag_string("CK CL pBN pBL pBR pBY pBA pBI pBP pBC".replace(" ", ""))
-                elif last_vowel in "ouû":
+                elif _p_ovr == "O":
                     proper_flags = remap_flag_string("CK CL pON pOL pOR pOY pOA pOI pOP pOC".replace(" ", ""))
-                elif last_vowel in "eiî":
+                elif _p_ovr == "F":
                     proper_flags = remap_flag_string("CK cl pFN pFL pFR pFY pFA pFI pFP pFC".replace(" ", ""))
-                elif last_vowel in "öü":
+                elif _p_ovr == "U":
                     proper_flags = remap_flag_string("CK cl pUN pUL pUR pUY pUA pUI pUP pUC".replace(" ", ""))
                 else:
-                    proper_flags = ""
+                    last_vowel = ""
+                    for ch in reversed(n):
+                        if ch in "aıâouûeiîöüAIÂOUÛEİÎÖÜ":
+                            last_vowel = tr_lower(ch)
+                            break
+                    if last_vowel in "aıâ":
+                        proper_flags = remap_flag_string("CK CL pBN pBL pBR pBY pBA pBI pBP pBC".replace(" ", ""))
+                    elif last_vowel in "ouû":
+                        proper_flags = remap_flag_string("CK CL pON pOL pOR pOY pOA pOI pOP pOC".replace(" ", ""))
+                    elif last_vowel in "eiî":
+                        proper_flags = remap_flag_string("CK cl pFN pFL pFR pFY pFA pFI pFP pFC".replace(" ", ""))
+                    elif last_vowel in "öü":
+                        proper_flags = remap_flag_string("CK cl pUN pUL pUR pUY pUA pUI pUP pUC".replace(" ", ""))
+                    else:
+                        proper_flags = ""
                 base_fl_clean = _root_proper_flags(n, base_fl + proper_flags)
                 entry_n = f"{n}/{base_fl_clean}" if base_fl_clean else n
             else:
                 base_fl_clean = "".join(c for c in base_fl if c not in COMMON_CASE_CHARS)
                 combined_fl = "".join(sorted(set(base_fl_clean + (KC_FLAG or ""))))
                 entry_n = f"{n}/{combined_fl}" if combined_fl else n
+            if NS_FLAG and n in globals().get("NOSUGGEST_EXACT_HEADS", set()):
+                if "/" in entry_n:
+                    if NS_FLAG not in entry_n.split("/", 1)[1]:
+                        entry_n += NS_FLAG
+                else:
+                    entry_n = f"{entry_n}/{NS_FLAG}"
             clean_entries.append(entry_n)
             seen_head_words.add(n)
             added_names += 1
+
+    # 6b. Ensure capitalized compound proper headwords (e.g. Bölgesi, İlçesi, Bayramı) accept proper apostrophes
+    added_compound_caps = 0
+    for _term in COMPOUND_PROPER_TERMS:
+        if not _term or not _term.isalpha():
+            continue
+        _cap = tr_title(_term)
+        if _cap in seen_head_words:
+            continue
+        _lv = ""
+        for _ch in reversed(_term):
+            if _ch in "aıâouûeiîöü":
+                _lv = _ch
+                break
+        if _lv in "aıâ":
+            _pfl = PROPER_B
+        elif _lv in "ouû":
+            _pfl = PROPER_O
+        elif _lv in "öü":
+            _pfl = PROPER_U
+        else:
+            _pfl = PROPER_F
+        _c_fl = (KC_FLAG or "") + (NS_FLAG or "") + _pfl
+        clean_entries.append(f"{_cap}/{_c_fl}")
+        seen_head_words.add(_cap)
+        added_compound_caps += 1
             
-    print(f"  Injected: {added_legit} legitimate missed words, {added_abbrevs} missing abbrevs, {added_names} missing names.")
+    print(f"  Injected: {added_legit} legitimate missed words, {added_abbrevs} missing abbrevs, {added_names} missing names, {added_compound_caps} compound proper heads.")
     
     # 7. Deduplicate multi-line heads in .dic
     merged_heads = {}
@@ -1534,6 +1778,7 @@ def compile_v06(deploy_profile="universal", compile_base=False, skip_tests=False
         compile_hunspell.compile_dictionary()
     (
         tdk_words, dd_words, bilim_sanat_lexicon, bilim_sanat_words,
+        modern_lexicon, modern_words_all, modern_words_tdk,
         custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig,
         lower_common_authority, upper_only_authority,
     ) = load_lexicons()
@@ -1546,6 +1791,7 @@ def compile_v06(deploy_profile="universal", compile_base=False, skip_tests=False
         base_lines = build_sanitized_dic(
             tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig,
             bilim_sanat_lexicon=bilim_sanat_lexicon, bilim_sanat_words=bilim_sanat_words,
+            modern_lexicon=modern_lexicon, modern_words_all=modern_words_all, modern_words_tdk=modern_words_tdk,
             lower_common_authority=lower_common_authority, upper_only_authority=upper_only_authority,
             profile="universal", raw_lines=base_lines
         )
@@ -1571,6 +1817,7 @@ def compile_v06(deploy_profile="universal", compile_base=False, skip_tests=False
         dic_entries = build_sanitized_dic(
             tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig,
             bilim_sanat_lexicon=bilim_sanat_lexicon, bilim_sanat_words=bilim_sanat_words,
+            modern_lexicon=modern_lexicon, modern_words_all=modern_words_all, modern_words_tdk=modern_words_tdk,
             lower_common_authority=lower_common_authority, upper_only_authority=upper_only_authority,
             profile=prof, raw_lines=base_lines
         )

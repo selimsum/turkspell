@@ -2344,15 +2344,8 @@ def generate_header() -> str:
     q_diag2 = "qs|wd|ef|rg|th|yj|uı|ık|ol|pş|ğü"
     q_diag3 = "sx|dc|fv|gb|hn|jm|kö|lç"
 
-    f_horiz = "fgğıodrnhpqw|uieaütkmlyşx|jövcçzsb"
-    f_horiz_upper = "FGĞIODRNHPQW|UİEAÜTKMLYŞX|JÖVCÇZSB"
-    f_vert = "fuj|giö|ğev|ıac|oüç|dtz|rks|nmb|hl|py|qş|wx"
-    f_vert_upper = "FUJ|GİÖ|ĞEV|IAC|OÜÇ|DTZ|RKS|NMB|HL|PY|QŞ|WX"
-    f_diag = "fi|ge|ğa|ıü|ot|dk|rm|nl|hy|pş|qx"
-
     key_param = "|".join([
         q_horiz, q_horiz_upper, q_vert, q_vert_upper, q_diag1, q_diag1_upper, q_diag2, q_diag3,
-        f_horiz, f_horiz_upper, f_vert, f_vert_upper, f_diag
     ])
 
     map_groups = [
@@ -2362,13 +2355,9 @@ def generate_header() -> str:
         "iîİÎ",
         "ıiIİ",
         "oöOÖ",
-        "eêEÊ",
         "cçCÇ",
         "gğGĞ",
         "sşSŞ",
-        "dtDT",
-        "bpBP",
-        "vwyVWY",
         "'’‘",
     ]
     map_lines = [f"MAP {len(map_groups)}"]
@@ -2398,9 +2387,9 @@ BREAK —
 
 # Suggestion parameters
 KEY {key_param}
-TRY aeinrlıdk'mutsboüşzcgçhpvğfjâîûAEİRLNIDKMUTSBOÜŞZCGÇHPVĞFJÂÎÛ’
+TRY aeinrlıkdtmsyuobüzşgvhcçğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ
 {map_block}
-MAXDIFF 5
+MAXDIFF 10
 MAXNGRAMSUGS 8
 
 {rep_block}

@@ -47180,11 +47180,6 @@
     "attributes": []
   },
   {
-    "lemma": "YY",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YYA",
     "pos": "ProperNoun",
     "attributes": []
@@ -52156,6 +52151,2747 @@
   },
   {
     "lemma": "felse.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "FETÖ",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "YPG",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "URL",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "DEAŞ",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "SEO",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "NFT",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "FED",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "VİOP",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "USD",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "SMS",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "EYT",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "ETF",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "GPU",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "HES",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "SEC",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "KAP",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "CFD",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "BİST",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "GYO",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "ETH",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "TÜSİAD",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "FTX",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "SUV",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "TEOG",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "VAR",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "DBP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TOMA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ABC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FOX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SÖGİAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ISS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EUR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TİB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DAÜ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KOAH",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HMK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SPD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KAYSO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CBDC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DLC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TSO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FDA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MIT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KOSB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İİK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SMA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NVIDIA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CİMER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DAO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DOGE",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ASUS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BKM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EKAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "IKEA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "IMDB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKEL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İKSV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DEHB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "OVP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜGVA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ANKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "LÖSEV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "POS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "USDT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BOP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ANF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GKRY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HPV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İŞİD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CDU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NBC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ERP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TANAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İZBAN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜRGEV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "COO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKOM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TOFAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "YZ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UFC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DEDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DASK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MACD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HPG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HAMAS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜYAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TAYAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CES",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ESPN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CDC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BNB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TAV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TRY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UYAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "RES",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SEDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GES",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DİTİB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AYT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UNRWA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CBS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SEAT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FARC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ATSO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CDS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "USDC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BİMER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BTSO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CME",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İSPARK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NSAID",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NPC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NLP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İLKHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "OKB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TCY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KADEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CSS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EOS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KGF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CSKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DTK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İSU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "IDC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TARSİM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ING",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "OKX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KİPTAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "VERBİS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MASKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BSMV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DİHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "IRNA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "OLED",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GDPR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETBİS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UMH",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "IRS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CDN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SASKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PAOK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "LAÜ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İZAYDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ESP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DEVA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TİTCK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GATOB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TUSKON",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DEİK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AMG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PMI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "OSTİM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "POMEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CMS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SOCAR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ARM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TMT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TESEV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ESET",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ASALA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İLKSAN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FDP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FAVÖK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜMKAYDER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GYODER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İMF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HAARP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FİFA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AMATEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "IŞID",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ASIC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEKEL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İMSAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEGV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKSA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UTC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BCH",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GSLB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ŞİÖ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AMC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TENAA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FOMC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "WAFA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SATSO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EDHO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MAN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AVAX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜMSİAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MEDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ADR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PISA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "YÖREX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TCL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BUSKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HADEP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CFTC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TURKOVAC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DSLR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EMDR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TİS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EMC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "IGTV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DİSİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ŞENEL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SETA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEMSA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İSMEK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETÜ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜRKONFED",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "QSD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UMKE",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "YARSAV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KYÖD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KASKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FETO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EMEP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BEDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TYP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKTS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "USDTRY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜVTÜRK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEMAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NHS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EMEA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EURUSD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FTP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MWC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CCD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MDF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KONDA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EKPSS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DİKO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KGK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SBK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TUİK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DAF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GEKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MESKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ALTSO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ENKS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ASKF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MEBBİS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PİRHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AMP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SIM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BİP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CFR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETTK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TMZ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CYY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CBOE",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AGİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PPK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TESKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CSC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ISP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TUI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CMC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SYDV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GAÜN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EMITT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FOMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PEROP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ADP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ÇATES",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BASF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SİP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TLD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BİLSEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AHBAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "YEKDEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKKM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SARS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KAGİDER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ADX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UCLA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ESC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FATF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SMMM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AİDS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KW",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TİHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ASAT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKTAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PET",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SMDK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DAHOT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SEGBİS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TURDER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "YEDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ELAM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜSEB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BAKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GESTAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜRMOB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PMS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DAB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DARPA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MMU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İŞGEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PASOK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AIPAC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FSM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CAGR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TLC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HBB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FTC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "RMMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MENA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BASKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UETD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GÜBRETAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NXT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NASDAQ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HAGB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PMYO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KADES",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ŞÖNİM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TİAK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ANHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AGÜ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "OTP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "OGS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İHAM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "USG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NCAA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KOEP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ISAF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UNIFIL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜGİAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ADC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HAYTAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DLL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MAZLUMDER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SONAR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PARİBU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BSC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EPİAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DEHAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEPAV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CBC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MMORPG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SEGA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ATS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DOKAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BSH",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DATÜB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AVEA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TİSKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EXXEN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PEGIDA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SPF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İSTAB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SBKP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SMMMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BGB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İZFAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PESCO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UML",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PYBS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SOLOTÜRK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜBİSAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SNP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KTSO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ACM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "THODEX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MUÇEV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TARKEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "VASKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FEMA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜRSAV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BUSD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ADHD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NPT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CCTV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ROI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKİB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FIAT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EDF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ABTTF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜRKPA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Z",
     "pos": "ProperNoun",
     "attributes": []
   }

@@ -439,6 +439,28 @@ def compile_dictionary():
         custom_entries.append(n)
     print(f"Loaded {len(names_list)} custom names.")
 
+    # Load curated modern Turkish lexicon (Step 5) so verbs get full VB.. paradigms
+    # and voicing/inverse-harmony stems get proper virtual stems cleanly.
+    modern_path = lexicon_file('modern_turkish_lexicon.json', required=False)
+    if modern_path and os.path.exists(modern_path):
+        with open(modern_path, 'r', encoding='utf-8') as f:
+            modern_list = json.load(f)
+        _existing_lc = {_tlc(e.get('lemma', '')) for e in lexicon} | {_tlc(e.get('lemma', '')) for e in custom_entries}
+        _modern_added = 0
+        for m in modern_list:
+            lemma = m.get('lemma', '')
+            lemma_lc = _tlc(lemma)
+            if not lemma_lc or lemma_lc in ENGLISH_WORDS or lemma_lc in FALSE_NEGATIVE_STEMS or lemma_lc in _existing_lc:
+                continue
+            custom_entries.append({
+                'lemma': lemma,
+                'pos': m.get('pos', 'Noun'),
+                'attributes': list(m.get('attributes', [])),
+            })
+            _existing_lc.add(lemma_lc)
+            _modern_added += 1
+        print(f"Loaded {_modern_added} curated modern Turkish entries.")
+
     lexicon.extend(custom_entries)
 
     # Add every TDK|DD word not already covered by Zemberek or custom_entries.
@@ -810,7 +832,7 @@ def compile_dictionary():
             # the multi-syllable heuristic is skipped for them; only stems with
             # an explicit Voicing attribute (kalp -> kalbi, harp -> harbi,
             # vaat -> vaadi) voice.
-            if 'Voicing' in attrs or 'VoicingOpt' in attrs or 'VoicingSelf' in attrs or (not inverse_harmony and num_vowels >= 2) or lemma in ['asteroit', 'eşlik', 'karbondioksit']:
+            if 'Voicing' in attrs or 'VoicingOpt' in attrs or 'VoicingSelf' in attrs or (not inverse_harmony and num_vowels >= 2) or lemma in ['asteroit', 'steroit', 'eşlik', 'karbondioksit']:
                 # Exclude explicitly marked NoVoicing and a few manual exceptions
                 if ('NoVoicing' not in attrs or lemma in ['eşlik', 'karbondioksit']) and lemma not in ['dikkat', 'sepet', 'paket', 'bilet', 'kaset', 'anket', 'davet', 'menfaat', 'kübit', 'kuark', 'transkript', 'tilavet']:
                     voicing = True

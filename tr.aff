@@ -19,27 +19,23 @@ BREAK —
 
 
 # Suggestion parameters
-KEY qwertyuıopğü|asdfghjklşi|zxcvbnmöç|QWERTYUIOPĞÜ|ASDFGHJKLŞİ|ZXCVBNMÖÇ|qaz|wsx|edc|rfv|tgb|yhn|ujm|ıkö|olç|pş|ği|QAZ|WSX|EDC|RFV|TGB|YHN|UJM|IKÖ|OLÇ|PŞ|Ğİ|wa|esz|rdx|tfc|ygv|uhb|ıjn|okm|plö|ğşç|üi|WA|ESZ|RDX|TFC|YGV|UHB|IJN|OKM|PLÖ|ĞŞÇ|Üİ|qs|wd|ef|rg|th|yj|uı|ık|ol|pş|ğü|sx|dc|fv|gb|hn|jm|kö|lç|fgğıodrnhpqw|uieaütkmlyşx|jövcçzsb|FGĞIODRNHPQW|UİEAÜTKMLYŞX|JÖVCÇZSB|fuj|giö|ğev|ıac|oüç|dtz|rks|nmb|hl|py|qş|wx|FUJ|GİÖ|ĞEV|IAC|OÜÇ|DTZ|RKS|NMB|HL|PY|QŞ|WX|fi|ge|ğa|ıü|ot|dk|rm|nl|hy|pş|qx
-TRY aeinrlıdk'mutsboüşzcgçhpvğfjâîûAEİRLNIDKMUTSBOÜŞZCGÇHPVĞFJÂÎÛ’
-MAP 14
+KEY qwertyuıopğü|asdfghjklşi|zxcvbnmöç|QWERTYUIOPĞÜ|ASDFGHJKLŞİ|ZXCVBNMÖÇ|qaz|wsx|edc|rfv|tgb|yhn|ujm|ıkö|olç|pş|ği|QAZ|WSX|EDC|RFV|TGB|YHN|UJM|IKÖ|OLÇ|PŞ|Ğİ|wa|esz|rdx|tfc|ygv|uhb|ıjn|okm|plö|ğşç|üi|WA|ESZ|RDX|TFC|YGV|UHB|IJN|OKM|PLÖ|ĞŞÇ|Üİ|qs|wd|ef|rg|th|yj|uı|ık|ol|pş|ğü|sx|dc|fv|gb|hn|jm|kö|lç
+TRY aeinrlıkdtmsyuobüzşgvhcçğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ
+MAP 10
 MAP aâAÂ
 MAP uûUÛ
 MAP uüUÜ
 MAP iîİÎ
 MAP ıiIİ
 MAP oöOÖ
-MAP eêEÊ
 MAP cçCÇ
 MAP gğGĞ
 MAP sşSŞ
-MAP dtDT
-MAP bpBP
-MAP vwyVWY
 MAP '’‘
-MAXDIFF 5
+MAXDIFF 10
 MAXNGRAMSUGS 8
 
-REP 3104
+REP 3568
 REP sından$ 'sından
 REP sinden$ 'sinden
 REP sundan$ 'sundan
@@ -136,6 +132,7 @@ REP Alb' Alb.
 REP Müh' Müh.
 REP Alm' Alm.
 REP Arap' Arap.
+REP ^Rus'ça$ Rusça
 REP Rus' Rus.
 REP Av' Av.
 REP çev' çev.
@@ -1352,6 +1349,469 @@ REP m³'ten m³ten
 REP km²'ye km²ye
 REP km²'de km²de
 REP 6⁴'ten 6⁴ten
+REP 'ca$ ca
+REP 'ce$ ce
+REP 'ça$ ça
+REP 'çe$ çe
+REP 'lı$ lı
+REP 'li$ li
+REP 'lu$ lu
+REP 'lü$ lü
+REP 'sız$ sız
+REP 'siz$ siz
+REP 'suz$ suz
+REP 'süz$ süz
+REP 'lık$ lık
+REP 'lik$ lik
+REP 'luk$ luk
+REP 'lük$ lük
+REP 'lar$ lar
+REP 'ler$ ler
+REP mis$ mış
+REP mus$ muş
+REP mıs$ mış
+REP acagini$ acağını
+REP ecegini$ eceğini
+REP acagim$ acağım
+REP ecegim$ eceğim
+REP acagiz$ acağız
+REP ecegiz$ eceğiz
+REP irsiniz$ ırsınız
+REP asini$ asını
+REP lari$ ları
+REP larin$ ların
+REP larina$ larına
+REP larni$ larını
+REP ici$ ıcı
+REP sini$ sını
+REP sinda$ sında
+REP sindan$ sından
+REP sinin$ sının
+REP ligi$ liği
+REP lugu$ luğu
+REP cilik$ çilik
+REP agini$ ağını
+REP egini$ eğini
+REP igini$ iğini
+REP ugunu$ uğunu
+REP mayacagini$ mayacağını
+REP meyecegini$ meyeceğini
+REP inda$ ında
+REP ini$ ını
+REP igi$ ığı
+REP ina$ ına
+REP gim$ ğim
+REP inin$ ının
+REP indan$ ından
+REP iyorum$ ıyorum
+REP ilir$ ılır
+REP isi$ ısı
+REP imi$ ımı
+REP igim$ ığım
+REP iniz$ ınız
+REP iyor$ ıyor
+REP ili$ ılı
+REP isma$ ışma
+REP ilmis$ ılmış
+REP slari$ şları
+REP ger$ ğer
+REP sim$ şım
+REP igini$ ığını
+REP giniz$ ğiniz
+REP gini$ ğini
+REP ima$ ıma
+REP ildi$ ıldı
+REP ilari$ ıları
+REP gini$ ğını
+REP gin$ ğin
+REP stir$ ştir
+REP iyle$ ıyla
+REP clari$ çları
+REP imda$ ımda
+REP iginiz$ ığınız
+REP inti$ ıntı
+REP gim$ ğım
+REP isi$ ışı
+REP isti$ ıştı
+REP gunu$ ğunu
+REP oyle$ öyle
+REP imci$ ımcı
+REP gum$ ğum
+REP irim$ ırım
+REP sina$ şına
+REP gun$ ğun
+REP izi$ ızı
+REP indaki$ ındaki
+REP san$ şan
+REP ida$ ıda
+REP smak$ şmak
+REP idir$ ıdır
+REP sti$ şti
+REP iklari$ ıkları
+REP sme$ şme
+REP gina$ ğına
+REP inlari$ ınları
+REP giz$ ğız
+REP igimiz$ ığımız
+REP ildigi$ ıldığı
+REP sin$ şın
+REP ilik$ ılık
+REP unku$ ünkü
+REP slarin$ şların
+REP istim$ ıştım
+REP hizli hızlı
+REP onbeş on_beş
+REP yardim yardım
+REP yılsonu yıl_sonu
+REP turkce Türkçe
+REP yarim yarım
+REP gunu günü
+REP değişkliği değişikliği
+REP kaseye kâseye
+REP bagli bağlı
+REP yilinda yılında
+REP disinda dışında
+REP yaklasik yaklaşık
+REP acik açık
+REP bisey bir_şey
+REP basina başına
+REP dıye diye
+REP kasigi kaşığı
+REP cikti çıktı
+REP disi dişi
+REP dusunuyorum düşünüyorum
+REP kirmizi kırmızı
+REP gordum gördüm
+REP alin alın
+REP yasli yaşlı
+REP gunluk günlük
+REP yarin yarın
+REP agir ağır
+REP ustune üstüne
+REP saglikli sağlıklı
+REP yillik yıllık
+REP balik balık
+REP satis satış
+REP yılsonuna yıl_sonuna
+REP bardagi bardağı
+REP onbir on_bir
+REP hayirli hayırlı
+REP goruntulu görüntülü
+REP kismi kısmi
+REP yildiz yıldız
+REP agri ağrı
+REP acaip acayip
+REP cikar çıkar
+REP ^ıkı$ iki
+REP yari yarı
+REP basin basın
+REP karsisinda karşısında
+REP sinif sınıf
+REP kizim kızım
+REP türkce Türkçe
+REP dolayisiyla dolayısıyla
+REP yasindayim yaşındayım
+REP adami adamı
+REP dunyanin dünyanın
+REP alisveris alışveriş
+REP kizin kızın
+REP asagidaki aşağıdaki
+REP sarki şarkı
+REP arkadasi arkadaşı
+REP izmirden İzmir'den
+REP dolasıyla dolayısıyla
+REP tşkler teşekkürler
+REP istatiksel istatistiksel
+REP yazilim yazılım
+REP yuzunden yüzünden
+REP olarakda olarak_da
+REP anlami anlamı
+REP arastirma araştırma
+REP disari dışarı
+REP dusuk düşük
+REP turkiyede Türkiye'de
+REP tarafndan tarafından
+REP ustunde üstünde
+REP asagi aşağı
+REP sekılde şekilde
+REP hergun her_gün
+REP noldu ne_oldu
+REP yapilmasi yapılması
+REP alinir alınır
+REP onunde önünde
+REP farki farkı
+REP ciplak çıplak
+REP sayi sayı
+REP kadinlarin kadınların
+REP bızım bizim
+REP bidaha bir_daha
+REP yirmidört yirmi_dört
+REP basliyor başlıyor
+REP islemi işlemi
+REP acisindan açısından
+REP nakitinizi nakdinizi
+REP eşşek eşek
+REP yapıyo yapıyor
+REP basini başını
+REP afedersiniz affedersiniz
+REP ^içn$ için
+REP yillardir yıllardır
+REP sikinti sıkıntı
+REP yagi yağı
+REP makinasını makinesini
+REP sımdı şimdi
+REP ençok en_çok
+REP agzina ağzına
+REP duzgun düzgün
+REP kultur kültür
+REP calisiyor çalışıyor
+REP urunler ürünler
+REP beşyüz beş_yüz
+REP asagida aşağıda
+REP yagli yağlı
+REP istiyen isteyen
+REP karsilik karşılık
+REP ^guc$ güç
+REP çalisan çalışan
+REP bakimindan bakımından
+REP onune önüne
+REP genelikle genellikle
+REP calisiyorum çalışıyorum
+REP hakli haklı
+REP juri jüri
+REP türleride türleri_de
+REP acikcasi açıkçası
+REP bırı biri
+REP kapiyi kapıyı
+REP goruntu görüntü
+REP birşekilde bir_şekilde
+REP sifir sıfır
+REP goruyorum görüyorum
+REP corba çorba
+REP durust dürüst
+REP vidio video
+REP ^bın$ bin
+REP gunun günün
+REP dier diğer
+REP firinda fırında
+REP hâla hâlâ
+REP agrisi ağrısı
+REP yirmibeş yirmi_beş
+REP cikmis çıkmış
+REP çikti çıktı
+REP ozgur özgür
+REP gorunuyor görünüyor
+REP urunleri ürünleri
+REP birbuçuk bir_buçuk
+REP arasnda arasında
+REP bakis bakış
+REP fetusun fetüsün
+REP cocuklari çocukları
+REP yilin yılın
+REP cikip çıkıp
+REP kismini kısmını
+REP yasadigi yaşadığı
+REP ozur özür
+REP aciklama açıklama
+REP ikiyüz iki_yüz
+REP kaynagi kaynağı
+REP şahısa şahsa
+REP yaşıyan yaşayan
+REP baslamisti başlamıştı
+REP baslamis başlamış
+REP soyluyor söylüyor
+REP bagimsiz bağımsız
+REP çıkıyo çıkıyor
+REP tarfından tarafından
+REP dugun düğün
+REP kizlari kızları
+REP sağnak sağanak
+REP sagligi sağlığı
+REP mantikli mantıklı
+REP olrak olarak
+REP gucu gücü
+REP alindi alındı
+REP suanda şu_anda
+REP baglanti bağlantı
+REP birakip bırakıp
+REP hakknda hakkında
+REP yüzbin yüz_bin
+REP olmıyan olmayan
+REP olacagi olacağı
+REP yokki yok_ki
+REP yapiliyor yapılıyor
+REP imkansiz imkânsız
+REP yasadigim yaşadığım
+REP yasina yaşına
+REP cocuklarin çocukların
+REP dusundum düşündüm
+REP ulasti ulaştı
+REP kizlarin kızların
+REP basarilar başarılar
+REP olmasıda olması_da
+REP gunduz gündüz
+REP kurubaklagiller kuru_baklagiller
+REP onüç on_üç
+REP üsküdardan Üsküdar'dan
+REP hazirlik hazırlık
+REP baslik başlık
+REP firsati fırsatı
+REP karistirin karıştırın
+REP ortami ortamı
+REP onemlı önemli
+REP ^duz$ düz
+REP alinmasi alınması
+REP agirlik ağırlık
+REP kisminda kısmında
+REP gozum gözüm
+REP disina dışına
+REP tipki tıpkı
+REP kisacasi kısacası
+REP gordugum gördüğüm
+REP yasadim yaşadım
+REP arkadasimin arkadaşımın
+REP kaseyi kâseyi
+REP yaziyi yazıyı
+REP cunki çünkü
+REP bayildim bayıldım
+REP vidyo video
+REP kullanilmasi kullanılması
+REP amacli amaçlı
+REP tanismak tanışmak
+REP çalismalari çalışmaları
+REP tavıra tavra
+REP biraktim bıraktım
+REP bısey bir_şey
+REP ucuncu üçüncü
+REP arkadaslarim arkadaşlarım
+REP beşbin beş_bin
+REP katiliyorum katılıyorum
+REP agaci ağacı
+REP yardimiyla yardımıyla
+REP gogus göğüs
+REP calistim çalıştım
+REP karsiligi karşılığı
+REP tanitim tanıtım
+REP karsilikli karşılıklı
+REP çalismalar çalışmalar
+REP kullanisli kullanışlı
+REP askim aşkım
+REP birakti bıraktı
+REP virusu virüsü
+REP yarisalim yarışalım
+REP soyluyorum söylüyorum
+REP aciklamasi açıklaması
+REP hastaliga hastalığa
+REP yazıyo yazıyor
+REP fiyatıda fiyatı_da
+REP ayrintili ayrıntılı
+REP karsiliginda karşılığında
+REP kizlik kızlık
+REP haksiz haksız
+REP sagliyor sağlıyor
+REP esliginde eşliğinde
+REP danismanlik danışmanlık
+REP sozu sözü
+REP asagiya aşağıya
+REP biryere bir_yere
+REP basladigi başladığı
+REP sansi şansı
+REP hiçbi hiçbir
+REP gunumuzde günümüzde
+REP gelisimi gelişimi
+REP davranis davranış
+REP sureklı sürekli
+REP yuzune yüzüne
+REP sinifi sınıfı
+REP kısmıda kısmı_da
+REP acilan açılan
+REP oyucunlardan oyunculardan
+REP sozluk sözlük
+REP sizide sizi_de
+REP gozu gözü
+REP sartlari şartları
+REP taneside tanesi_de
+REP okadarda o_kadar_da
+REP zamn zaman
+REP uzerıne üzerine
+REP dunyasi dünyası
+REP cikis çıkış
+REP beyfendi beyefendi
+REP gelcek gelecek
+REP bırsey bir_şey
+REP biseyler bir_şeyler
+REP gibide gibi_de
+REP cikardi çıkardı
+REP karisimi karışımı
+REP tesekurler teşekkürler
+REP yuzlu yüzlü
+REP kadikoyden Kadıköy'den
+REP dusunun düşünün
+REP cikarip çıkarıp
+REP sınırötesi sınır_ötesi
+REP kullanılabilinir kullanılabilir
+REP isigi ışığı
+REP içiin için
+REP isci işçi
+REP disarida dışarıda
+REP biryerde bir_yerde
+REP alinmis alınmış
+REP sinavi sınavı
+REP calisir çalışır
+REP gırıs giriş
+REP almistir almıştır
+REP baslangic başlangıç
+REP gumus gümüş
+REP yodum$ yordum
+REP yodun$ yordun
+REP yodu$ yordu
+REP yoduk$ yorduk
+REP yolar$ yorlar
+REP v.b vb.
+REP v.s vs.
+REP a.g.e a.g.e.
+REP A.g.e a.g.e.
+REP a.g.m a.g.m.
+REP v.d v.d.
+REP t.c T.C.
+REP TL.dir TL'dir
+REP T.c T.C.
+REP tubitak TÜBİTAK
+REP t.b.m.m TBMM
+REP t.d.k TDK
+REP t.ü.b.i.t.a.k TÜBİTAK
+REP t.r.t TRT
+REP m.e.b MEB
+REP d.s.i DSİ
+REP t.h.y THY
+REP a.b AB
+REP a.b.d ABD
+REP n.a.t.o NATO
+REP u.n.e.s.c.o UNESCO
+REP a.s.e.l.s.a.n ASELSAN
+REP a.f.a.d AFAD
+REP r.t.ü.k RTÜK
+REP y.ö.k YÖK
+REP ö.s.y.m ÖSYM
+REP t.s.e TSE
+REP k.o.s.g.e.b KOSGEB
+REP d.p.t DPT
+REP b.m BM
+REP s.g.k SGK
+REP m.i.t MİT
+REP t.s.k TSK
+REP i.m.f IMF
+REP vb' vb.
+REP yy' yy.
+REP sf' sf.
+REP İng' İng.
+REP Fr' Fr.
+REP md' md.
+REP mad' mad.
+REP Yzb' Yzb.
+REP Prof.'un Prof.un
+REP ^imf$ IMF
+REP NATOnun NATO'nun
 REP yanliz yalnız
 REP deil değil
 REP diil değil
@@ -6169,62 +6629,62 @@ SFX ∋ 0 yle .
 SFX ∋ 0 nce .
 
 SFX ∌ Y 60
-SFX ∌ 0 cı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aâı]
-SFX ∌ 0 cı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aıâ][bcdgğjlmnrvyz]
-SFX ∌ 0 cı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
+SFX ∌ 0 cı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎ [aâı]
+SFX ∌ 0 cı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎ [aıâ][bcdgğjlmnrvyz]
+SFX ∌ 0 cı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎ [aıâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ∌ 0 cılık/∧≋∡≉∺∎ [aâı]
 SFX ∌ 0 cılık/∧≋∡≉∺∎ [aıâ][bcdgğjlmnrvyz]
 SFX ∌ 0 cılık/∧≋∡≉∺∎ [aıâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ∌ 0 cılığ/∀≣∫≂∲∶∼∽≕XX [aâı]
 SFX ∌ 0 cılığ/∀≣∫≂∲∶∼∽≕XX [aıâ][bcdgğjlmnrvyz]
 SFX ∌ 0 cılığ/∀≣∫≂∲∶∼∽≕XX [aıâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
-SFX ∌ 0 cu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû]
-SFX ∌ 0 cu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû][bcdgğjlmnrvyz]
-SFX ∌ 0 cu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû][bcdgğjlmnrvyz]
+SFX ∌ 0 cu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎ [ouû]
+SFX ∌ 0 cu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎ [ouû][bcdgğjlmnrvyz]
+SFX ∌ 0 cu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎ [ouû][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ∌ 0 culuk/∧≋∡≉∺∎ [ouû]
 SFX ∌ 0 culuk/∧≋∡≉∺∎ [ouû][bcdgğjlmnrvyz]
 SFX ∌ 0 culuk/∧≋∡≉∺∎ [ouû][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ∌ 0 culuğ/∁≣∬≃∳∷∾≁≕XX [ouû]
 SFX ∌ 0 culuğ/∁≣∬≃∳∷∾≁≕XX [ouû][bcdgğjlmnrvyz]
 SFX ∌ 0 culuğ/∁≣∬≃∳∷∾≁≕XX [ouû][^aeıioöuüâîû][bcdgğjlmnrvyz]
-SFX ∌ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiâî]
-SFX ∌ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiîâ][bcdgğjlmnrvyz]
-SFX ∌ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiîâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
+SFX ∌ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [eiâî]
+SFX ∌ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [eiîâ][bcdgğjlmnrvyz]
+SFX ∌ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [eiîâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ∌ 0 cilik/∨≌∢≊∻≩ [eiâî]
 SFX ∌ 0 cilik/∨≌∢≊∻≩ [eiîâ][bcdgğjlmnrvyz]
 SFX ∌ 0 cilik/∨≌∢≊∻≩ [eiîâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ∌ 0 ciliğ/∂≤∭≄∴∸∿≆≽XX [eiâî]
 SFX ∌ 0 ciliğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][bcdgğjlmnrvyz]
 SFX ∌ 0 ciliğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
-SFX ∌ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öûü]
-SFX ∌ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öüû][bcdgğjlmnrvyz]
-SFX ∌ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öüû][^aeıioöuüâîû][bcdgğjlmnrvyz]
+SFX ∌ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [öûü]
+SFX ∌ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [öüû][bcdgğjlmnrvyz]
+SFX ∌ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [öüû][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ∌ 0 cülük/∨≌∢≊∻≩ [öûü]
 SFX ∌ 0 cülük/∨≌∢≊∻≩ [öüû][bcdgğjlmnrvyz]
 SFX ∌ 0 cülük/∨≌∢≊∻≩ [öüû][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ∌ 0 cülüğ/∃≤∮≅∵∹≀≈≽XX [öûü]
 SFX ∌ 0 cülüğ/∃≤∮≅∵∹≀≈≽XX [öüû][bcdgğjlmnrvyz]
 SFX ∌ 0 cülüğ/∃≤∮≅∵∹≀≈≽XX [öüû][^aeıioöuüâîû][bcdgğjlmnrvyz]
-SFX ∌ 0 çı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aıâ][çfhkpsşt]
-SFX ∌ 0 çı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû][çfhkpsşt]
+SFX ∌ 0 çı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎ [aıâ][çfhkpsşt]
+SFX ∌ 0 çı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎ [aıâ][^aeıioöuüâîû][çfhkpsşt]
 SFX ∌ 0 çılık/∧≋∡≉∺∎ [aıâ][çfhkpsşt]
 SFX ∌ 0 çılık/∧≋∡≉∺∎ [aıâ][^aeıioöuüâîû][çfhkpsşt]
 SFX ∌ 0 çılığ/∀≣∫≂∲∶∼∽≕XX [aıâ][çfhkpsşt]
 SFX ∌ 0 çılığ/∀≣∫≂∲∶∼∽≕XX [aıâ][^aeıioöuüâîû][çfhkpsşt]
-SFX ∌ 0 çu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû][çfhkpsşt]
-SFX ∌ 0 çu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû][çfhkpsşt]
+SFX ∌ 0 çu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎ [ouû][çfhkpsşt]
+SFX ∌ 0 çu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎ [ouû][^aeıioöuüâîû][çfhkpsşt]
 SFX ∌ 0 çuluk/∧≋∡≉∺∎ [ouû][çfhkpsşt]
 SFX ∌ 0 çuluk/∧≋∡≉∺∎ [ouû][^aeıioöuüâîû][çfhkpsşt]
 SFX ∌ 0 çuluğ/∁≣∬≃∳∷∾≁≕XX [ouû][çfhkpsşt]
 SFX ∌ 0 çuluğ/∁≣∬≃∳∷∾≁≕XX [ouû][^aeıioöuüâîû][çfhkpsşt]
-SFX ∌ 0 çi/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiîâ][çfhkpsşt]
-SFX ∌ 0 çi/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiîâ][^aeıioöuüâîû][çfhkpsşt]
+SFX ∌ 0 çi/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [eiîâ][çfhkpsşt]
+SFX ∌ 0 çi/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [eiîâ][^aeıioöuüâîû][çfhkpsşt]
 SFX ∌ 0 çilik/∨≌∢≊∻≩ [eiîâ][çfhkpsşt]
 SFX ∌ 0 çilik/∨≌∢≊∻≩ [eiîâ][^aeıioöuüâîû][çfhkpsşt]
 SFX ∌ 0 çiliğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][çfhkpsşt]
 SFX ∌ 0 çiliğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][^aeıioöuüâîû][çfhkpsşt]
-SFX ∌ 0 çü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öüû][çfhkpsşt]
-SFX ∌ 0 çü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öüû][^aeıioöuüâîû][çfhkpsşt]
+SFX ∌ 0 çü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [öüû][çfhkpsşt]
+SFX ∌ 0 çü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [öüû][^aeıioöuüâîû][çfhkpsşt]
 SFX ∌ 0 çülük/∨≌∢≊∻≩ [öüû][çfhkpsşt]
 SFX ∌ 0 çülük/∨≌∢≊∻≩ [öüû][^aeıioöuüâîû][çfhkpsşt]
 SFX ∌ 0 çülüğ/∃≤∮≅∵∹≀≈≽XX [öüû][çfhkpsşt]
@@ -7403,36 +7863,36 @@ SFX ∨ 0 tekiymiş [fhkpstçş]
 SFX ∨ 0 tekiyken [fhkpstçş]
 
 SFX ∩ Y 36
-SFX ∩ 0 lı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aâı]
-SFX ∩ 0 lı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû]
-SFX ∩ 0 lı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ∩ 0 lı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∗∘∖ [aâı]
+SFX ∩ 0 lı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∗∘∖ [aıâ][^aeıioöuüâîû]
+SFX ∩ 0 lı/≥⊆∧≋≬≪≉∺≂∲∶∼∽∎∗∘∖ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∩ 0 lılık/∧≋∡≉∺∎ [aâı]
 SFX ∩ 0 lılık/∧≋∡≉∺∎ [aıâ][^aeıioöuüâîû]
 SFX ∩ 0 lılık/∧≋∡≉∺∎ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∩ 0 lılığ/∀≣∫≂∲∶∼∽≕XX [aâı]
 SFX ∩ 0 lılığ/∀≣∫≂∲∶∼∽≕XX [aıâ][^aeıioöuüâîû]
 SFX ∩ 0 lılığ/∀≣∫≂∲∶∼∽≕XX [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ∩ 0 lu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû]
-SFX ∩ 0 lu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû]
-SFX ∩ 0 lu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ∩ 0 lu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∗∘∖ [ouû]
+SFX ∩ 0 lu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∗∘∖ [ouû][^aeıioöuüâîû]
+SFX ∩ 0 lu/≦⊆∧≋≭≪≉∺≃∳∷∾≁∎∗∘∖ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∩ 0 luluk/∧≋∡≉∺∎ [ouû]
 SFX ∩ 0 luluk/∧≋∡≉∺∎ [ouû][^aeıioöuüâîû]
 SFX ∩ 0 luluk/∧≋∡≉∺∎ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∩ 0 luluğ/∁≣∬≃∳∷∾≁≕XX [ouû]
 SFX ∩ 0 luluğ/∁≣∬≃∳∷∾≁≕XX [ouû][^aeıioöuüâîû]
 SFX ∩ 0 luluğ/∁≣∬≃∳∷∾≁≕XX [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ∩ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiâî]
-SFX ∩ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiîâ][^aeıioöuüâîû]
-SFX ∩ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ∩ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∗∘∖ [eiâî]
+SFX ∩ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∗∘∖ [eiîâ][^aeıioöuüâîû]
+SFX ∩ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∗∘∖ [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∩ 0 lilik/∨≌∢≊∻≩ [eiâî]
 SFX ∩ 0 lilik/∨≌∢≊∻≩ [eiîâ][^aeıioöuüâîû]
 SFX ∩ 0 lilik/∨≌∢≊∻≩ [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∩ 0 liliğ/∂≤∭≄∴∸∿≆≽XX [eiâî]
 SFX ∩ 0 liliğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][^aeıioöuüâîû]
 SFX ∩ 0 liliğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ∩ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öûü]
-SFX ∩ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öüû][^aeıioöuüâîû]
-SFX ∩ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ∩ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∗∘∖ [öûü]
+SFX ∩ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∗∘∖ [öüû][^aeıioöuüâîû]
+SFX ∩ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∗∘∖ [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∩ 0 lülük/∨≌∢≊∻≩ [öûü]
 SFX ∩ 0 lülük/∨≌∢≊∻≩ [öüû][^aeıioöuüâîû]
 SFX ∩ 0 lülük/∨≌∢≊∻≩ [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
@@ -7441,27 +7901,27 @@ SFX ∩ 0 lülüğ/∃≤∮≅∵∹≀≈≽XX [öüû][^aeıioöuüâîû]
 SFX ∩ 0 lülüğ/∃≤∮≅∵∹≀≈≽XX [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
 
 SFX ∪ Y 24
-SFX ∪ 0 lık/∧≋∡≉∺∎∩≎ [aâı]
-SFX ∪ 0 lık/∧≋∡≉∺∎∩≎ [aıâ][^aeıioöuüâîû]
-SFX ∪ 0 lık/∧≋∡≉∺∎∩≎ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ∪ 0 lık/∧≋∡≉∺∎ [aâı]
+SFX ∪ 0 lık/∧≋∡≉∺∎ [aıâ][^aeıioöuüâîû]
+SFX ∪ 0 lık/∧≋∡≉∺∎ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∪ 0 lığ/∀≣∫≂∲∶∼∽≕XX [aâı]
 SFX ∪ 0 lığ/∀≣∫≂∲∶∼∽≕XX [aıâ][^aeıioöuüâîû]
 SFX ∪ 0 lığ/∀≣∫≂∲∶∼∽≕XX [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ∪ 0 luk/∧≋∡≉∺∎∩≎ [ouû]
-SFX ∪ 0 luk/∧≋∡≉∺∎∩≎ [ouû][^aeıioöuüâîû]
-SFX ∪ 0 luk/∧≋∡≉∺∎∩≎ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ∪ 0 luk/∧≋∡≉∺∎ [ouû]
+SFX ∪ 0 luk/∧≋∡≉∺∎ [ouû][^aeıioöuüâîû]
+SFX ∪ 0 luk/∧≋∡≉∺∎ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∪ 0 luğ/∁≣∬≃∳∷∾≁≕XX [ouû]
 SFX ∪ 0 luğ/∁≣∬≃∳∷∾≁≕XX [ouû][^aeıioöuüâîû]
 SFX ∪ 0 luğ/∁≣∬≃∳∷∾≁≕XX [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ∪ 0 lik/∨≌∢≊∻≩∩≎ [eiâî]
-SFX ∪ 0 lik/∨≌∢≊∻≩∩≎ [eiîâ][^aeıioöuüâîû]
-SFX ∪ 0 lik/∨≌∢≊∻≩∩≎ [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ∪ 0 lik/∨≌∢≊∻≩ [eiâî]
+SFX ∪ 0 lik/∨≌∢≊∻≩ [eiîâ][^aeıioöuüâîû]
+SFX ∪ 0 lik/∨≌∢≊∻≩ [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∪ 0 liğ/∂≤∭≄∴∸∿≆≽XX [eiâî]
 SFX ∪ 0 liğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][^aeıioöuüâîû]
 SFX ∪ 0 liğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ∪ 0 lük/∨≌∢≊∻≩∩≎ [öûü]
-SFX ∪ 0 lük/∨≌∢≊∻≩∩≎ [öüû][^aeıioöuüâîû]
-SFX ∪ 0 lük/∨≌∢≊∻≩∩≎ [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ∪ 0 lük/∨≌∢≊∻≩ [öûü]
+SFX ∪ 0 lük/∨≌∢≊∻≩ [öüû][^aeıioöuüâîû]
+SFX ∪ 0 lük/∨≌∢≊∻≩ [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ∪ 0 lüğ/∃≤∮≅∵∹≀≈≽XX [öûü]
 SFX ∪ 0 lüğ/∃≤∮≅∵∹≀≈≽XX [öüû][^aeıioöuüâîû]
 SFX ∪ 0 lüğ/∃≤∮≅∵∹≀≈≽XX [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
@@ -11418,36 +11878,36 @@ SFX ≍ 0 selliğ/∂≤∭≄∴∸∿≆≽XX [eiöüîâû][^aeıioöuüâî�
 SFX ≍ 0 selliğ/∂≤∭≄∴∸∿≆≽XX [eiöüîâû][^aeıioöuüâîû][^aeıioöuüâîû]
 
 SFX ≎ Y 36
-SFX ≎ 0 sız/∀≣∧≋∫∡≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aâı]
-SFX ≎ 0 sız/∀≣∧≋∫∡≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû]
-SFX ≎ 0 sız/∀≣∧≋∫∡≉∺≂∲∶∼∽∎∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ≎ 0 sız/∀≣∧≋∫∡≉∺≂∲∶∼∽∎∗∘∖ [aâı]
+SFX ≎ 0 sız/∀≣∧≋∫∡≉∺≂∲∶∼∽∎∗∘∖ [aıâ][^aeıioöuüâîû]
+SFX ≎ 0 sız/∀≣∧≋∫∡≉∺≂∲∶∼∽∎∗∘∖ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ≎ 0 sızlık/∧≋∡≉∺∎ [aâı]
 SFX ≎ 0 sızlık/∧≋∡≉∺∎ [aıâ][^aeıioöuüâîû]
 SFX ≎ 0 sızlık/∧≋∡≉∺∎ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ≎ 0 sızlığ/∀≣∫≂∲∶∼∽≕XX [aâı]
 SFX ≎ 0 sızlığ/∀≣∫≂∲∶∼∽≕XX [aıâ][^aeıioöuüâîû]
 SFX ≎ 0 sızlığ/∀≣∫≂∲∶∼∽≕XX [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ≎ 0 suz/∁≣∧≋∬∡≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû]
-SFX ≎ 0 suz/∁≣∧≋∬∡≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû]
-SFX ≎ 0 suz/∁≣∧≋∬∡≉∺≃∳∷∾≁∎∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ≎ 0 suz/∁≣∧≋∬∡≉∺≃∳∷∾≁∎∗∘∖ [ouû]
+SFX ≎ 0 suz/∁≣∧≋∬∡≉∺≃∳∷∾≁∎∗∘∖ [ouû][^aeıioöuüâîû]
+SFX ≎ 0 suz/∁≣∧≋∬∡≉∺≃∳∷∾≁∎∗∘∖ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ≎ 0 suzluk/∧≋∡≉∺∎ [ouû]
 SFX ≎ 0 suzluk/∧≋∡≉∺∎ [ouû][^aeıioöuüâîû]
 SFX ≎ 0 suzluk/∧≋∡≉∺∎ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ≎ 0 suzluğ/∁≣∬≃∳∷∾≁≕XX [ouû]
 SFX ≎ 0 suzluğ/∁≣∬≃∳∷∾≁≕XX [ouû][^aeıioöuüâîû]
 SFX ≎ 0 suzluğ/∁≣∬≃∳∷∾≁≕XX [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ≎ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiâî]
-SFX ≎ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiîâ][^aeıioöuüâîû]
-SFX ≎ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ≎ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∗∘∖ [eiâî]
+SFX ≎ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∗∘∖ [eiîâ][^aeıioöuüâîû]
+SFX ≎ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∗∘∖ [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ≎ 0 sizlik/∨≌∢≊∻≩ [eiâî]
 SFX ≎ 0 sizlik/∨≌∢≊∻≩ [eiîâ][^aeıioöuüâîû]
 SFX ≎ 0 sizlik/∨≌∢≊∻≩ [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ≎ 0 sizliğ/∂≤∭≄∴∸∿≆≽XX [eiâî]
 SFX ≎ 0 sizliğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][^aeıioöuüâîû]
 SFX ≎ 0 sizliğ/∂≤∭≄∴∸∿≆≽XX [eiîâ][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ≎ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öûü]
-SFX ≎ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öüû][^aeıioöuüâîû]
-SFX ≎ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ≎ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∗∘∖ [öûü]
+SFX ≎ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∗∘∖ [öüû][^aeıioöuüâîû]
+SFX ≎ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∗∘∖ [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ≎ 0 süzlük/∨≌∢≊∻≩ [öûü]
 SFX ≎ 0 süzlük/∨≌∢≊∻≩ [öüû][^aeıioöuüâîû]
 SFX ≎ 0 süzlük/∨≌∢≊∻≩ [öüû][^aeıioöuüâîû][^aeıioöuüâîû]
@@ -34590,18 +35050,18 @@ SFX ⊧ 0 oğullarında [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 SFX ⊧ 0 oğullarından [^AEIOUaeiouÂÎÖÛÜâîöûüİı]
 
 SFX ⊨ Y 18
-SFX ⊨ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aâı]
-SFX ⊨ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû]
-SFX ⊨ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ⊨ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∗∘∖ [aâı]
+SFX ⊨ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∗∘∖ [aıâ][^aeıioöuüâîû]
+SFX ⊨ 0 li/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∗∘∖ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ⊨ 0 lilik/∨≌∢≊∻≩ [aâı]
 SFX ⊨ 0 lilik/∨≌∢≊∻≩ [aıâ][^aeıioöuüâîû]
 SFX ⊨ 0 lilik/∨≌∢≊∻≩ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ⊨ 0 liliğ/∂≤∭≄∴∸∿≆≽XX [aâı]
 SFX ⊨ 0 liliğ/∂≤∭≄∴∸∿≆≽XX [aıâ][^aeıioöuüâîû]
 SFX ⊨ 0 liliğ/∂≤∭≄∴∸∿≆≽XX [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ⊨ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû]
-SFX ⊨ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû]
-SFX ⊨ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ⊨ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∗∘∖ [ouû]
+SFX ⊨ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∗∘∖ [ouû][^aeıioöuüâîû]
+SFX ⊨ 0 lü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∗∘∖ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ⊨ 0 lülük/∨≌∢≊∻≩ [ouû]
 SFX ⊨ 0 lülük/∨≌∢≊∻≩ [ouû][^aeıioöuüâîû]
 SFX ⊨ 0 lülük/∨≌∢≊∻≩ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
@@ -34610,18 +35070,18 @@ SFX ⊨ 0 lülüğ/∃≤∮≅∵∹≀≈≽XX [ouû][^aeıioöuüâîû]
 SFX ⊨ 0 lülüğ/∃≤∮≅∵∹≀≈≽XX [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 
 SFX ⊩ Y 18
-SFX ⊩ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aâı]
-SFX ⊩ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû]
-SFX ⊩ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ⊩ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∗∘∖ [aâı]
+SFX ⊩ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∗∘∖ [aıâ][^aeıioöuüâîû]
+SFX ⊩ 0 siz/∂≤∨≌∭∢≊∻≄∴∸∿≆≩∗∘∖ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ⊩ 0 sizlik/∨≌∢≊∻≩ [aâı]
 SFX ⊩ 0 sizlik/∨≌∢≊∻≩ [aıâ][^aeıioöuüâîû]
 SFX ⊩ 0 sizlik/∨≌∢≊∻≩ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ⊩ 0 sizliğ/∂≤∭≄∴∸∿≆≽XX [aâı]
 SFX ⊩ 0 sizliğ/∂≤∭≄∴∸∿≆≽XX [aıâ][^aeıioöuüâîû]
 SFX ⊩ 0 sizliğ/∂≤∭≄∴∸∿≆≽XX [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ⊩ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû]
-SFX ⊩ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû]
-SFX ⊩ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ⊩ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∗∘∖ [ouû]
+SFX ⊩ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∗∘∖ [ouû][^aeıioöuüâîû]
+SFX ⊩ 0 süz/∃≤∨≌∮∢≊∻≅∵∹≀≈≩∗∘∖ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ⊩ 0 süzlük/∨≌∢≊∻≩ [ouû]
 SFX ⊩ 0 süzlük/∨≌∢≊∻≩ [ouû][^aeıioöuüâîû]
 SFX ⊩ 0 süzlük/∨≌∢≊∻≩ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
@@ -34630,46 +35090,46 @@ SFX ⊩ 0 süzlüğ/∃≤∮≅∵∹≀≈≽XX [ouû][^aeıioöuüâîû]
 SFX ⊩ 0 süzlüğ/∃≤∮≅∵∹≀≈≽XX [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 
 SFX ⊪ Y 12
-SFX ⊪ 0 lik/∨≌∢≊∻≩⊨⊩ [aâı]
-SFX ⊪ 0 lik/∨≌∢≊∻≩⊨⊩ [aıâ][^aeıioöuüâîû]
-SFX ⊪ 0 lik/∨≌∢≊∻≩⊨⊩ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ⊪ 0 lik/∨≌∢≊∻≩ [aâı]
+SFX ⊪ 0 lik/∨≌∢≊∻≩ [aıâ][^aeıioöuüâîû]
+SFX ⊪ 0 lik/∨≌∢≊∻≩ [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ⊪ 0 liğ/∂≤∭≄∴∸∿≆≽XX [aâı]
 SFX ⊪ 0 liğ/∂≤∭≄∴∸∿≆≽XX [aıâ][^aeıioöuüâîû]
 SFX ⊪ 0 liğ/∂≤∭≄∴∸∿≆≽XX [aıâ][^aeıioöuüâîû][^aeıioöuüâîû]
-SFX ⊪ 0 lük/∨≌∢≊∻≩⊨⊩ [ouû]
-SFX ⊪ 0 lük/∨≌∢≊∻≩⊨⊩ [ouû][^aeıioöuüâîû]
-SFX ⊪ 0 lük/∨≌∢≊∻≩⊨⊩ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
+SFX ⊪ 0 lük/∨≌∢≊∻≩ [ouû]
+SFX ⊪ 0 lük/∨≌∢≊∻≩ [ouû][^aeıioöuüâîû]
+SFX ⊪ 0 lük/∨≌∢≊∻≩ [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 SFX ⊪ 0 lüğ/∃≤∮≅∵∹≀≈≽XX [ouû]
 SFX ⊪ 0 lüğ/∃≤∮≅∵∹≀≈≽XX [ouû][^aeıioöuüâîû]
 SFX ⊪ 0 lüğ/∃≤∮≅∵∹≀≈≽XX [ouû][^aeıioöuüâîû][^aeıioöuüâîû]
 
 SFX ⊫ Y 30
-SFX ⊫ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aâı]
-SFX ⊫ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aıâ][bcdgğjlmnrvyz]
-SFX ⊫ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
+SFX ⊫ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [aâı]
+SFX ⊫ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [aıâ][bcdgğjlmnrvyz]
+SFX ⊫ 0 ci/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [aıâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ⊫ 0 cilik/∨≌∢≊∻≩ [aâı]
 SFX ⊫ 0 cilik/∨≌∢≊∻≩ [aıâ][bcdgğjlmnrvyz]
 SFX ⊫ 0 cilik/∨≌∢≊∻≩ [aıâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ⊫ 0 ciliğ/∂≤∭≄∴∸∿≆≽XX [aâı]
 SFX ⊫ 0 ciliğ/∂≤∭≄∴∸∿≆≽XX [aıâ][bcdgğjlmnrvyz]
 SFX ⊫ 0 ciliğ/∂≤∭≄∴∸∿≆≽XX [aıâ][^aeıioöuüâîû][bcdgğjlmnrvyz]
-SFX ⊫ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû]
-SFX ⊫ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû][bcdgğjlmnrvyz]
-SFX ⊫ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû][bcdgğjlmnrvyz]
+SFX ⊫ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [ouû]
+SFX ⊫ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [ouû][bcdgğjlmnrvyz]
+SFX ⊫ 0 cü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [ouû][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ⊫ 0 cülük/∨≌∢≊∻≩ [ouû]
 SFX ⊫ 0 cülük/∨≌∢≊∻≩ [ouû][bcdgğjlmnrvyz]
 SFX ⊫ 0 cülük/∨≌∢≊∻≩ [ouû][^aeıioöuüâîû][bcdgğjlmnrvyz]
 SFX ⊫ 0 cülüğ/∃≤∮≅∵∹≀≈≽XX [ouû]
 SFX ⊫ 0 cülüğ/∃≤∮≅∵∹≀≈≽XX [ouû][bcdgğjlmnrvyz]
 SFX ⊫ 0 cülüğ/∃≤∮≅∵∹≀≈≽XX [ouû][^aeıioöuüâîû][bcdgğjlmnrvyz]
-SFX ⊫ 0 çi/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aıâ][çfhkpsşt]
-SFX ⊫ 0 çi/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩∩∪≎∌∍≍∗∘∖ [aıâ][^aeıioöuüâîû][çfhkpsşt]
+SFX ⊫ 0 çi/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [aıâ][çfhkpsşt]
+SFX ⊫ 0 çi/≧⊇∨≌≮≫≊∻≄∴∸∿≆≩ [aıâ][^aeıioöuüâîû][çfhkpsşt]
 SFX ⊫ 0 çilik/∨≌∢≊∻≩ [aıâ][çfhkpsşt]
 SFX ⊫ 0 çilik/∨≌∢≊∻≩ [aıâ][^aeıioöuüâîû][çfhkpsşt]
 SFX ⊫ 0 çiliğ/∂≤∭≄∴∸∿≆≽XX [aıâ][çfhkpsşt]
 SFX ⊫ 0 çiliğ/∂≤∭≄∴∸∿≆≽XX [aıâ][^aeıioöuüâîû][çfhkpsşt]
-SFX ⊫ 0 çü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû][çfhkpsşt]
-SFX ⊫ 0 çü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩∩∪≎∌∍≍∗∘∖ [ouû][^aeıioöuüâîû][çfhkpsşt]
+SFX ⊫ 0 çü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [ouû][çfhkpsşt]
+SFX ⊫ 0 çü/≨⊇∨≌≯≫≊∻≅∵∹≀≈≩ [ouû][^aeıioöuüâîû][çfhkpsşt]
 SFX ⊫ 0 çülük/∨≌∢≊∻≩ [ouû][çfhkpsşt]
 SFX ⊫ 0 çülük/∨≌∢≊∻≩ [ouû][^aeıioöuüâîû][çfhkpsşt]
 SFX ⊫ 0 çülüğ/∃≤∮≅∵∹≀≈≽XX [ouû][çfhkpsşt]
