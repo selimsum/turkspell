@@ -2350,10 +2350,8 @@ def generate_header() -> str:
 
     map_groups = [
         "aâAÂ",
-        "uûUÛ",
-        "uüUÜ",
-        "iîİÎ",
-        "ıiIİ",
+        "uüûUÜÛ",
+        "iıîİIÎ",
         "oöOÖ",
         "cçCÇ",
         "gğGĞ",

@@ -546,5 +546,28 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_step12_disjoint_map_and_generalized_reps(self):
+        """Step 12: disjoint MAP 8 (uüû / iıî) + generalized multi-diacritic REP patterns rank Top-1."""
+        test_pairs = [
+            ("guclendirmek", "güçlendirmek", 1),
+            ("cozulmesi", "çözülmesi", 1),
+            ("olcude", "ölçüde", 1),
+            ("orgutleri", "örgütleri", 1),
+            ("yurutulen", "yürütülen", 1),
+            ("yaptiklarini", "yaptıklarını", 1),
+            ("haklarimizi", "haklarımızı", 1),
+            ("kapatilmasi", "kapatılması", 1),
+            ("insanlarimizin", "insanlarımızın", 1),
+            ("ucuncu", "üçüncü", 1),
+            ("duzenlenmesi", "düzenlenmesi", 1),
+            ("gunluk", "günlük", 1),
+            ("dusman", "düşman", 1),
+            ("hukumet", "hükümet", 1),
+            ("odulleri", "ödülleri", 1),
+            ("pekala", "pekâlâ", 1),
+            ("kabe", "Kâbe", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
 if __name__ == "__main__":
     unittest.main()

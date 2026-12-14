@@ -675,13 +675,11 @@ def build_hardened_aff(profile="tdk"):
         flags=re.MULTILINE,
     )
         
-    # Focused Diacritics & Apostrophe MAP Matrix (10 groups)
-    new_map = """MAP 10
+    # Focused Disjoint Diacritics & Apostrophe MAP Matrix (8 groups)
+    new_map = """MAP 8
 MAP aâAÂ
-MAP uûUÛ
-MAP uüUÜ
-MAP iîİÎ
-MAP ıiIİ
+MAP uüûUÜÛ
+MAP iıîİIÎ
 MAP oöOÖ
 MAP cçCÇ
 MAP gğGĞ
