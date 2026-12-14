@@ -969,6 +969,49 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         _, rej = check_words(valid_words)
         self.assertEqual(rej, [], f"Valid proper noun, derived proper, or dotted abbreviation forms rejected: {rej}")
 
+    def test_step9_morphological_audit_fixes(self):
+        """Step 9: verifies 3-char X voiced stems, -ng non-voicing, ProperNoun non-voicing/dual-twin safety, InverseHarmony propagation, and NoVoicing/vowel-drop fixes."""
+        valid_words = [
+            # Short 3-char voiced X stems
+            "güce", "gücü", "gücün", "gücümüz", "tacı", "taca", "tacımız", "andı", "andımız",
+            # Consonant+g (-ng) never voices to ğ
+            "bumerangı", "bumeranglar", "mitingi", "holdingi", "şezlongu",
+            # ProperNoun twins + derived -lık/-lük + lowercase common counterparts
+            "serveti", "saadeti", "diyaneti", "dürüstü",
+            "umudu", "kanadı", "Umut'u", "Kanat'ı",
+            "Türklüğü", "Müslümanlığı", "Hristiyanlığı",
+            "Burak'ı", "Sinop'u", "Karabük'ü",
+            # InverseHarmony propagation & reclassified loanwords
+            "golfü", "golfler", "golfte", "şefaati", "şefaatler", "refakati", "refakatler",
+            "sefahati", "sefahatler", "liyakati", "feragati", "kıraati", "sarahati",
+            "kanaati", "kanaatler", "iştiraki", "iştirakler", "itaati", "itaatler",
+            "kabahati", "kabahatler", "hali", "haller", "halde", "halli",
+            "radikaller", "globaller", "totaller",
+            # Tier-1 NoVoicing & anafikir vowel-drop + zıt control
+            "birkaçı", "birkaçımız", "hayalperesti", "müttefiki", "turpu", "hibriti",
+            "kompoziti", "tarotu", "manatı", "despotu", "sukutu", "anafikri", "zıddı",
+            # Capitalized Zemberek common TDK words must still voice normally
+            "paralimpiği", "paralimpiğe", "paralimpiğimiz",
+        ]
+        if not is_tdk_profile():
+            valid_words.append("isotu")
+        _, rej = check_words(valid_words)
+        self.assertEqual(rej, [], f"Step 9 valid morphological forms rejected: {rej}")
+
+        invalid_words = [
+            "güçü", "güçün", "güçe",
+            "bumerangler", "bumeranğı", "mitinği", "holdinği", "pudinği", "reytinği", "şezlonğu",
+            "servedi", "saadedi", "diyanedi", "dürüsdü", "beradı", "hayradı", "ismedi",
+            "ahmedi", "mehmedi", "burağı", "zonguldağı", "sinobu", "karabüğü",
+            "umutu", "umuta", "kanatı",
+            "golflar", "golfu", "şefaatlar", "refakatlar", "sefahatlar", "kanaatlar",
+            "iştiraklar", "itaatlar", "kabahatlar", "hallar", "radikallar", "globallar", "totallar",
+            "birkacı", "hayalperesdi", "müttefiği", "turbu", "hibridi", "kompozidi", "tarodu", "isodu",
+            "zıttı", "zıttına",
+        ]
+        acc_inv, _ = check_words(invalid_words)
+        self.assertEqual(acc_inv, [], f"Step 9 overgenerated forms leaked: {acc_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()

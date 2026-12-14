@@ -1193,8 +1193,8 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
         is_whitelisted = head_lower in whitelist or head in custom_abbrevs_orig or head in custom_names_orig or (head_lower in authority_all if profile != "tdk" else head_lower in (tdk_words | active_modern_words))
         
         if not is_whitelisted:
-            # 1-3 letter permutation noise not in whitelist
-            if len(head) <= 3 and head.isalpha():
+            # 1-3 letter permutation noise not in whitelist (preserve X NEEDAFFIX virtual stems like güc/X, tac/X, and/X)
+            if len(head) <= 3 and head.isalpha() and "X" not in flags:
                 removed_permutations += 1
                 continue
             # Chopped OCR fragments
