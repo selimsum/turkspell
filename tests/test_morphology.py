@@ -1050,6 +1050,76 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         acc_inv, _ = check_words(invalid_words)
         self.assertEqual(acc_inv, [], f"Step 10 overgenerated forms leaked: {acc_inv}")
 
+    def test_step11_lexicon_entities_and_reps(self):
+        """Step 11: verifies scientific/modern lemmas with Bilge InverseHarmony/NoVoicing, strict TDK separation, proper nouns, and Top-1 REPs."""
+        valid_words = [
+            # Scientific/medical/technical TDK lemmas + Bilge-verified InverseHarmony & NoVoicing
+            "nöroplastisite", "nöroplastisitenin", "önceliklendirme",
+            "entegral", "entegrale", "entegrali",
+            "peroneal", "peroneale", "peroneali",
+            "halefiyet", "halefiyeti", "halefiyetin",
+            "kohort", "kohortu", "kohortun",
+            "kuark", "kuarkı", "kuarkın",
+            "akrilat", "akrilatı",
+            "resetledi", "marjinalleştirdi", "kimliklendirdi",
+            # Audited Turkish & foreign proper nouns with apostrophe suffixes
+            "Lütfü", "Lütfü'nün", "Hayriye", "Hayriye'ye", "Ilısu", "Ilısu'da",
+            "Atacama", "Atacama'da", "Kurosawa", "Kurosawa'nın",
+        ]
+        if not is_tdk_profile():
+            valid_words.extend([
+                "sitcom", "sitcomlar", "siberpunk", "siberpunku", "podcast", "podcasti", "podcaste",
+            ])
+        _, rej = check_words(valid_words)
+        self.assertEqual(rej, [], f"Step 11 valid forms rejected: {rej}")
+
+        invalid_words = [
+            # Overgeneration guards on InverseHarmony & NoVoicing
+            "entegrala", "peroneala", "halefiyedi", "halefiyede", "kohordu", "kuarğı", "akriladı",
+            "siberpunkı", "siberpunğu",
+            # Lowercase proper nouns must stay rejected
+            "lütfü", "hayriye", "ılısu", "kurosawa",
+            # Unhatted / edit-1 typos must remain rejected
+            "mekan", "zeka", "şikayet", "hikaye", "ilizyon", "hijenik",
+        ]
+        if is_tdk_profile():
+            invalid_words.extend(["sitcom", "siberpunk", "podcast"])
+        acc_inv, _ = check_words(invalid_words)
+        self.assertEqual(acc_inv, [], f"Step 11 illegal/leaked forms accepted: {acc_inv}")
+
+        # Top-1 REP suggestions via hunspell -a
+        rep_expected = {
+            "pekala": "pekâlâ",
+            "kabe": "Kâbe",
+            "arefe": "arife",
+            "liyakata": "liyakate",
+            "müttefiği": "müttefiki",
+            "kısmende": "kısmen de",
+            "gayette": "gayet de",
+            "diyarbakir": "Diyarbakır",
+            "erezyon": "erozyon",
+        }
+        p = subprocess.run(
+            [HUNSPELL_BIN, "-d", DICT_PATH, "-a"],
+            input="\n".join(rep_expected.keys()) + "\n",
+            text=True,
+            capture_output=True,
+            encoding="utf-8",
+        )
+        self.assertEqual(p.returncode, 0, p.stderr)
+        got = {}
+        for line in p.stdout.splitlines():
+            if line.startswith("&"):
+                head, suggs = line.split(":", 1)
+                tok = head.split()[1]
+                got[tok] = [s.strip() for s in suggs.split(",") if s.strip()]
+        for bad, expected in rep_expected.items():
+            sugg_list = got.get(bad, [])
+            self.assertTrue(
+                sugg_list and sugg_list[0] == expected,
+                f"Expected Top-1 '{expected}' for '{bad}', got {sugg_list[:5]}",
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

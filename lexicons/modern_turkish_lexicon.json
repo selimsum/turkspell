@@ -4029,5 +4029,4247 @@
     "tdk_compatible": false,
     "nosuggest": true,
     "freq": 229
+  },
+  {
+    "lemma": "nöroplastisite",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 162
+  },
+  {
+    "lemma": "önceliklendirme",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 100
+  },
+  {
+    "lemma": "homoloji",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 76
+  },
+  {
+    "lemma": "homeostaz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 50
+  },
+  {
+    "lemma": "biyobelirteç",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 85
+  },
+  {
+    "lemma": "endüktans",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 138
+  },
+  {
+    "lemma": "metakrilat",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 103
+  },
+  {
+    "lemma": "ekserji",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 87
+  },
+  {
+    "lemma": "takson",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 82
+  },
+  {
+    "lemma": "gradyan",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 226
+  },
+  {
+    "lemma": "lokus",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 66
+  },
+  {
+    "lemma": "komünyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 70
+  },
+  {
+    "lemma": "metinlerarasılık",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 63
+  },
+  {
+    "lemma": "motiv",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 54
+  },
+  {
+    "lemma": "turboşarj",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 156
+  },
+  {
+    "lemma": "anjiyogenez",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 51
+  },
+  {
+    "lemma": "komorbidite",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 64
+  },
+  {
+    "lemma": "triyaj",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 198
+  },
+  {
+    "lemma": "kategorizasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 121
+  },
+  {
+    "lemma": "reaktivite",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 57
+  },
+  {
+    "lemma": "öfori",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 212
+  },
+  {
+    "lemma": "telomer",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 215
+  },
+  {
+    "lemma": "halefiyet",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 208
+  },
+  {
+    "lemma": "tahminleme",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 202
+  },
+  {
+    "lemma": "entalpi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 116
+  },
+  {
+    "lemma": "bozon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 54
+  },
+  {
+    "lemma": "ligand",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 125
+  },
+  {
+    "lemma": "tokenizasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 204
+  },
+  {
+    "lemma": "kolestaz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 137
+  },
+  {
+    "lemma": "fonogram",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 110
+  },
+  {
+    "lemma": "etkilenim",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 79
+  },
+  {
+    "lemma": "afinite",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 107
+  },
+  {
+    "lemma": "kohort",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 192
+  },
+  {
+    "lemma": "dislipidemi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 125
+  },
+  {
+    "lemma": "oligüri",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 56
+  },
+  {
+    "lemma": "entonasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 62
+  },
+  {
+    "lemma": "piroliz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 202
+  },
+  {
+    "lemma": "şelat",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 57
+  },
+  {
+    "lemma": "hiponatremi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 123
+  },
+  {
+    "lemma": "özyeterlik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 143
+  },
+  {
+    "lemma": "telomeraz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 120
+  },
+  {
+    "lemma": "stigma",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 164
+  },
+  {
+    "lemma": "östrus",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 83
+  },
+  {
+    "lemma": "diastema",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 53
+  },
+  {
+    "lemma": "ağırlıklandırma",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 133
+  },
+  {
+    "lemma": "parestezi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 166
+  },
+  {
+    "lemma": "senyoraj",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 204
+  },
+  {
+    "lemma": "nevüs",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 208
+  },
+  {
+    "lemma": "artefakt",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 50
+  },
+  {
+    "lemma": "piktogram",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 63
+  },
+  {
+    "lemma": "kriptokrasi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 62
+  },
+  {
+    "lemma": "asfiksi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 100
+  },
+  {
+    "lemma": "fosforilasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 130
+  },
+  {
+    "lemma": "hemoliz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 244
+  },
+  {
+    "lemma": "inversiyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 126
+  },
+  {
+    "lemma": "distorsiyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 208
+  },
+  {
+    "lemma": "osteotomi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 80
+  },
+  {
+    "lemma": "heteroseksizm",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 57
+  },
+  {
+    "lemma": "lizozim",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 56
+  },
+  {
+    "lemma": "dramatizasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 138
+  },
+  {
+    "lemma": "kontraktür",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 129
+  },
+  {
+    "lemma": "hemiparezi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 81
+  },
+  {
+    "lemma": "elitizm",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 59
+  },
+  {
+    "lemma": "episteme",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 62
+  },
+  {
+    "lemma": "debridman",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 56
+  },
+  {
+    "lemma": "plazmid",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 172
+  },
+  {
+    "lemma": "biyoetanol",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 122
+  },
+  {
+    "lemma": "trombüs",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 210
+  },
+  {
+    "lemma": "nörit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 74
+  },
+  {
+    "lemma": "zooplankton",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 75
+  },
+  {
+    "lemma": "sulkus",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 68
+  },
+  {
+    "lemma": "kolanjit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 98
+  },
+  {
+    "lemma": "distres",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 102
+  },
+  {
+    "lemma": "meatus",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 71
+  },
+  {
+    "lemma": "neoplazi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 143
+  },
+  {
+    "lemma": "diskinezi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 86
+  },
+  {
+    "lemma": "bimetal",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 93
+  },
+  {
+    "lemma": "nefron",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 144
+  },
+  {
+    "lemma": "mannitol",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 197
+  },
+  {
+    "lemma": "glifosat",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 193
+  },
+  {
+    "lemma": "sistosel",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 80
+  },
+  {
+    "lemma": "dermatofit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 67
+  },
+  {
+    "lemma": "nefropati",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 197
+  },
+  {
+    "lemma": "amperaj",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 110
+  },
+  {
+    "lemma": "irritabilite",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 120
+  },
+  {
+    "lemma": "adventisya",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 70
+  },
+  {
+    "lemma": "patriyarka",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 62
+  },
+  {
+    "lemma": "eklampsi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 176
+  },
+  {
+    "lemma": "dendrit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 75
+  },
+  {
+    "lemma": "eksozom",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 55
+  },
+  {
+    "lemma": "effluvium",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 60
+  },
+  {
+    "lemma": "keratoz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 170
+  },
+  {
+    "lemma": "tetani",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 105
+  },
+  {
+    "lemma": "periost",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 74
+  },
+  {
+    "lemma": "enterokolit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 54
+  },
+  {
+    "lemma": "granülom",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 86
+  },
+  {
+    "lemma": "sepiyolit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 143
+  },
+  {
+    "lemma": "kitosan",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 114
+  },
+  {
+    "lemma": "hominid",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 84
+  },
+  {
+    "lemma": "protozoon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 52
+  },
+  {
+    "lemma": "antosiyanin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 345
+  },
+  {
+    "lemma": "flebektomi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 124
+  },
+  {
+    "lemma": "sitrülin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 68
+  },
+  {
+    "lemma": "aparatif",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 109
+  },
+  {
+    "lemma": "hemoptizi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 164
+  },
+  {
+    "lemma": "özofajit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 130
+  },
+  {
+    "lemma": "rafinasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 151
+  },
+  {
+    "lemma": "reformizm",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 142
+  },
+  {
+    "lemma": "osteofit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 73
+  },
+  {
+    "lemma": "nematod",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 198
+  },
+  {
+    "lemma": "lenfadenopati",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 158
+  },
+  {
+    "lemma": "kuplaj",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 62
+  },
+  {
+    "lemma": "linguistik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 184
+  },
+  {
+    "lemma": "timpani",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 81
+  },
+  {
+    "lemma": "adenokarsinom",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 156
+  },
+  {
+    "lemma": "bronkospazm",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 177
+  },
+  {
+    "lemma": "spermatogenez",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 84
+  },
+  {
+    "lemma": "saponin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 152
+  },
+  {
+    "lemma": "nebülizör",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 51
+  },
+  {
+    "lemma": "oksijenasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 54
+  },
+  {
+    "lemma": "hidrazin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 130
+  },
+  {
+    "lemma": "bronkoskop",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 54
+  },
+  {
+    "lemma": "konjesyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 185
+  },
+  {
+    "lemma": "triklosan",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 105
+  },
+  {
+    "lemma": "parapleji",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 87
+  },
+  {
+    "lemma": "teobromin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 77
+  },
+  {
+    "lemma": "ihzarat",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 85
+  },
+  {
+    "lemma": "gluon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 55
+  },
+  {
+    "lemma": "meveddet",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 52
+  },
+  {
+    "lemma": "laparotomi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 73
+  },
+  {
+    "lemma": "nefrektomi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 202
+  },
+  {
+    "lemma": "hegemon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 213
+  },
+  {
+    "lemma": "apigenin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 80
+  },
+  {
+    "lemma": "organofosfat",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 52
+  },
+  {
+    "lemma": "transferrin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 114
+  },
+  {
+    "lemma": "ileus",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 79
+  },
+  {
+    "lemma": "paratiroidektomi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 63
+  },
+  {
+    "lemma": "timol",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 137
+  },
+  {
+    "lemma": "dehidrojenaz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 59
+  },
+  {
+    "lemma": "adenosin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 82
+  },
+  {
+    "lemma": "liberalizasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 151
+  },
+  {
+    "lemma": "gigaton",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 50
+  },
+  {
+    "lemma": "trakeotomi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 57
+  },
+  {
+    "lemma": "konjonktiva",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 192
+  },
+  {
+    "lemma": "aromataz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 136
+  },
+  {
+    "lemma": "fontanel",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 77
+  },
+  {
+    "lemma": "fosfolipid",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 90
+  },
+  {
+    "lemma": "seksist",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 143
+  },
+  {
+    "lemma": "tiroidektomi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 142
+  },
+  {
+    "lemma": "propofol",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 119
+  },
+  {
+    "lemma": "tozlayıcı",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 131
+  },
+  {
+    "lemma": "epikondilit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 121
+  },
+  {
+    "lemma": "poliüri",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 98
+  },
+  {
+    "lemma": "osteomiyelit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 116
+  },
+  {
+    "lemma": "polipektomi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 61
+  },
+  {
+    "lemma": "östradiol",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 119
+  },
+  {
+    "lemma": "rödövans",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 63
+  },
+  {
+    "lemma": "aerob",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 91
+  },
+  {
+    "lemma": "anksiyolitik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 125
+  },
+  {
+    "lemma": "teheccüt",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 95
+  },
+  {
+    "lemma": "konvülsiyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 138
+  },
+  {
+    "lemma": "treonin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 60
+  },
+  {
+    "lemma": "hipokalsemi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 151
+  },
+  {
+    "lemma": "finisaj",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 101
+  },
+  {
+    "lemma": "dehidrogenaz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 169
+  },
+  {
+    "lemma": "piroteknik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 134
+  },
+  {
+    "lemma": "floem",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 74
+  },
+  {
+    "lemma": "abdomen",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 184
+  },
+  {
+    "lemma": "krokan",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 182
+  },
+  {
+    "lemma": "akrilat",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 57
+  },
+  {
+    "lemma": "vezikoüreteral",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 100
+  },
+  {
+    "lemma": "intrakraniyal",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 169
+  },
+  {
+    "lemma": "organomineral",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "inositol",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "kloramfenikol",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "biyomimetik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "manifold",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "patogenez",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "faktöriyel",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "mikrobiyom",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "elastisite",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hemostaz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "graviton",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "depersonalizasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "presbiyopi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "praksis",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hermeneutik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "tendinit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "minimizasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "kromatografi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "antroposen",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "osilatör",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "infertilite",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hiperemi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 191
+  },
+  {
+    "lemma": "apostil",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "polisomnografi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "normalizasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "kemosentez",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "nörofizyoloji",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "patofizyoloji",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "mortalite",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "glikoliz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "substrat",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "trimester",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "sinaps",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "prolapsus",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "psikoeğitim",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "biyopsikososyal",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hiperhidroz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "konservasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "apiterapi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "histamin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "emeritus",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "agonist",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "sekresyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "nörobiyoloji",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "algoloji",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hiperkolesterolemi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 149
+  },
+  {
+    "lemma": "hiperprolaktinemi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "ambliyopi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "prognoz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "amiloidoz",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "brakiterapi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "apendiks",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "ekslibris",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "viskoelastik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "kromoterapi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "priapizm",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "tiroidit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "klorokin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "transdüser",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "ribozom",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "biyosistem",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "lentigo",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "transponder",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "martingal",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "silvikültür",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "trombofili",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "osteomalazi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "solvent",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "demuraj",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "ziggurat",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "anoreksi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "folikülit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "deltoid",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "melanj",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "polikristal",
+    "pos": "Noun",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "fibroblast",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "melanom",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "diorama",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "atrezi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 147
+  },
+  {
+    "lemma": "iyontoforez",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "kurkumin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "elastomer",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "teofilin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 145
+  },
+  {
+    "lemma": "prion",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "antikolinerjik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "gabapentin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "fosfolipit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "siyanobakteri",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "ürojinekoloji",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "tonsillektomi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "tramadol",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "antineoplastik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "rizom",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "avrasyacılık",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "retinoid",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "stiletto",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "siprofloksasin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "rüptür",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "prostaglandin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "malignite",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "melanosit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "fibroadenom",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "arbutin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "kataforez",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "pralin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "dominasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "trambüs",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "impetigo",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "enkoder",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "prospekt",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "izokinetik",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "inisiyasyon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "mikoplazma",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "komedon",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "skleroderma",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "tamoksifen",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "pregabalin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "blokör",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "miyoglobin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "klinisyen",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "laringoskopi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hemipleji",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "klerans",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "parkomat",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "blastokist",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 195
+  },
+  {
+    "lemma": "blastosist",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 152
+  },
+  {
+    "lemma": "evanjelist",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "prediyabet",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 100
+  },
+  {
+    "lemma": "korporatist",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 74
+  },
+  {
+    "lemma": "kuark",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "oblast",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hipnoterapist",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "optoelektronik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 169
+  },
+  {
+    "lemma": "entegral",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 72
+  },
+  {
+    "lemma": "antropomorfik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 159
+  },
+  {
+    "lemma": "antropometrik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 204
+  },
+  {
+    "lemma": "ergojenik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 69
+  },
+  {
+    "lemma": "gravida",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 67
+  },
+  {
+    "lemma": "interdisipliner",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 198
+  },
+  {
+    "lemma": "nörofizyolojik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 131
+  },
+  {
+    "lemma": "patofizyolojik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 67
+  },
+  {
+    "lemma": "akifer",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 109
+  },
+  {
+    "lemma": "performatif",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 159
+  },
+  {
+    "lemma": "oklüzal",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 86
+  },
+  {
+    "lemma": "psikoterapötik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 118
+  },
+  {
+    "lemma": "disfonksiyonel",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 121
+  },
+  {
+    "lemma": "kolinerjik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 164
+  },
+  {
+    "lemma": "psikografik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 84
+  },
+  {
+    "lemma": "sediman",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 62
+  },
+  {
+    "lemma": "biyofarmasötik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 101
+  },
+  {
+    "lemma": "nöropsikiyatrik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 175
+  },
+  {
+    "lemma": "antiterör",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 100
+  },
+  {
+    "lemma": "preklinik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 118
+  },
+  {
+    "lemma": "rotasyonel",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 142
+  },
+  {
+    "lemma": "ortogonal",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 96
+  },
+  {
+    "lemma": "refleksif",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 169
+  },
+  {
+    "lemma": "homeostatik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 60
+  },
+  {
+    "lemma": "toroidal",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 63
+  },
+  {
+    "lemma": "affektif",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 74
+  },
+  {
+    "lemma": "granüler",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 210
+  },
+  {
+    "lemma": "katabolik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 117
+  },
+  {
+    "lemma": "partiküler",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 100
+  },
+  {
+    "lemma": "kontralateral",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 54
+  },
+  {
+    "lemma": "nörobiyolojik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 169
+  },
+  {
+    "lemma": "konvektif",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 77
+  },
+  {
+    "lemma": "biyobenzer",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 108
+  },
+  {
+    "lemma": "dopaminerjik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 131
+  },
+  {
+    "lemma": "komorbid",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 96
+  },
+  {
+    "lemma": "segmental",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 151
+  },
+  {
+    "lemma": "subklinik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 154
+  },
+  {
+    "lemma": "nörokimyasal",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 72
+  },
+  {
+    "lemma": "polimorfik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 80
+  },
+  {
+    "lemma": "apoptotik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 79
+  },
+  {
+    "lemma": "anaerob",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 113
+  },
+  {
+    "lemma": "sigmoid",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 199
+  },
+  {
+    "lemma": "antropojenik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 82
+  },
+  {
+    "lemma": "umbilikal",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 192
+  },
+  {
+    "lemma": "trombolitik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 216
+  },
+  {
+    "lemma": "humanoid",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 56
+  },
+  {
+    "lemma": "peroneal",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 55
+  },
+  {
+    "lemma": "sinüsoidal",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 91
+  },
+  {
+    "lemma": "streptokokal",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 54
+  },
+  {
+    "lemma": "aksonal",
+    "pos": "Adjective",
+    "attributes": [
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 82
+  },
+  {
+    "lemma": "hedonik",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "indüktif",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "fordist",
+    "pos": "Adjective",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "resetlemek",
+    "pos": "Verb",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 157
+  },
+  {
+    "lemma": "marjinalleştirmek",
+    "pos": "Verb",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "kimliklendirmek",
+    "pos": "Verb",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": true,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "sitcom",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 378
+  },
+  {
+    "lemma": "siberpunk",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 175
+  },
+  {
+    "lemma": "podcast",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "InverseHarmony",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "chatbot",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "mobbing",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "fitness",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hashtag",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "permafrost",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 74
+  },
+  {
+    "lemma": "ekstrüder",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 96
+  },
+  {
+    "lemma": "antidamping",
+    "pos": "Adjective",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 76
+  },
+  {
+    "lemma": "aliasing",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 61
+  },
+  {
+    "lemma": "enum",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 69
+  },
+  {
+    "lemma": "netmask",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 53
+  },
+  {
+    "lemma": "kubectl",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 65
+  },
+  {
+    "lemma": "cmdlet",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 68
+  },
+  {
+    "lemma": "callback",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 70
+  },
+  {
+    "lemma": "loopback",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 82
+  },
+  {
+    "lemma": "timestamp",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 51
+  },
+  {
+    "lemma": "upvote",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 64
+  },
+  {
+    "lemma": "parasailing",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 89
+  },
+  {
+    "lemma": "sashimi",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 88
+  },
+  {
+    "lemma": "insurtech",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 68
+  },
+  {
+    "lemma": "infotainment",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 53
+  },
+  {
+    "lemma": "heatsink",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 53
+  },
+  {
+    "lemma": "backtesting",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 70
+  },
+  {
+    "lemma": "spinoff",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 61
+  },
+  {
+    "lemma": "selfie",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "domain",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "influencer",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "torrent",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "peeling",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "backlink",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "stablecoin",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "startup",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "rootkit",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "router",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "playoff",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hosting",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "copyleft",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "scooter",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "trader",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "vlogger",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "billboard",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "burrito",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "guacamole",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "ceviche",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "zigzag",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "notebook",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "hobbit",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
+  },
+  {
+    "lemma": "pullback",
+    "pos": "Noun",
+    "attributes": [
+      "NoVoicing",
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 60
+  },
+  {
+    "lemma": "bullying",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 86
+  },
+  {
+    "lemma": "scraping",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 61
+  },
+  {
+    "lemma": "timezone",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 54
+  },
+  {
+    "lemma": "likelihood",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 66
+  },
+  {
+    "lemma": "scalping",
+    "pos": "Noun",
+    "attributes": [
+      "NoSuggest"
+    ],
+    "tdk_compatible": false,
+    "nosuggest": true,
+    "freq": 0
   }
 ]
