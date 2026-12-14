@@ -1012,6 +1012,44 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         acc_inv, _ = check_words(invalid_words)
         self.assertEqual(acc_inv, [], f"Step 9 overgenerated forms leaked: {acc_inv}")
 
+    def test_step10_verb_morphology_audit_fixes(self):
+        """Step 10: verifies -ayazmak/-eyazmak Aorist_A, front-rounded -mek -üyor raising, vowel-stem passive -n, ayaklamak VA, and pure non-verb -mak/-mek noun isolation."""
+        valid_words = [
+            # -ayazmak / -eyazmak compounds take Aorist_A (-ar/-er)
+            "düşeyazar", "çarpayazar", "çıkarayazar", "güleyazar", "vurayazar", "öleyazar",
+            # ayaklamak (VA)
+            "ayaklıyor", "ayakladı",
+            # Front-rounded -mek vowel-ending verbs (-ıyor -> -üyor)
+            "trollüyor", "alkollüyor", "şakullüyor",
+            # Audited transitive -anmak/-enmek passives + existing vowel-stem passives
+            "trollenir", "trollendi", "alkollenir",
+            "kapsanır", "kapsandı", "formatlanır", "formatlandı",
+            "stoklanır", "stoklandı", "tetiklenir", "raporlanır",
+            "sentezlenir", "fotoğraflanır", "yedeklenir",
+            "okunur", "yürünür",
+            # Pure -mak/-mek nouns & proper nouns keep nominal flags
+            "elmeği", "sümeği", "çimeği", "serçeparmağı", "serçeparmaklar", "öndamağı",
+            "Kızılırmak'ta", "Yeşilırmak'ta", "Mamak'ta", "Güroymak'ta",
+        ]
+        if not is_tdk_profile():
+            valid_words.extend(["etliekmeği", "etliekmekler"])
+        _, rej = check_words(valid_words)
+        self.assertEqual(rej, [], f"Step 10 valid verb/nominal forms rejected: {rej}")
+
+        invalid_words = [
+            "düşeyazır", "çarpayazır", "çıkarayazır", "öleyazır",
+            "ayakluyor", "trolliyor", "alkolliyor", "şakulliyor",
+            "trollenür", "stoklanur",
+            "etliekti", "etliekiyor", "serçeparar", "serçeparır",
+            "südü", "süyor", "çidi", "çiyor",
+            "Yeşilırdı", "Kızılıryor", "Güroyuyor",
+            "haletmek", "haletti", "haledildi",
+            "çoğalıldı", "alıldı", "okulur", "kapsalır", "formatlalır",
+            "etelenenlerin", "Yasanan", "yasanan", "kurunur", "soğunur",
+        ]
+        acc_inv, _ = check_words(invalid_words)
+        self.assertEqual(acc_inv, [], f"Step 10 overgenerated forms leaked: {acc_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()

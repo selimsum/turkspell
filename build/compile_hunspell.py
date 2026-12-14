@@ -784,13 +784,42 @@ def compile_dictionary():
         if lemma.lower() in common_abbrevs:
             lemma = lemma.lower()
             
+        EXACT_NON_VERB_MAK_NOUNS = {
+            'etliekmek', 'serçeparmak', 'adsızparmak', 'akparmak', 'altıparmak',
+            'başparmak', 'beşparmak', 'onikiparmak', 'işaretparmak', 'ortaparmak',
+            'yüzükparmak', 'öndamak', 'ön damak', 'artdamak', 'sertdamak', 'şipdamak',
+            'başyemek', 'sulu yemek', 'elmek', 'sümek', 'çimek',
+            'ahmak', 'çomak', 'madımak', 'tutamak', 'başmak',
+            'parmak', 'ırmak', 'tokmak', 'yaşmak', 'basamak', 'mercimek',
+            'damak', 'hamak', 'sumak', 'kaçamak', 'kuymak', 'ramak', 'somak', 'tomak', 'yamak',
+            'kızılırmak', 'yeşilırmak', 'güroymak', 'mamak', 'pomak', 'yesemek',
+        }
         noun_endings = (
-            'parmak', 'ırmak', 'ekmek', 'yemek', 'çakmak', 'tokmak', 'yaşmak', 
-            'kaymak', 'ilmek', 'basamak', 'mercimek', 'damak', 'yumak', 'oymak', 
+            'parmak', 'ırmak', 'ekmek', 'yemek', 'çakmak', 'tokmak', 'yaşmak',
+            'kaymak', 'ilmek', 'basamak', 'mercimek', 'damak', 'yumak', 'oymak',
             'yamak', 'hamak', 'sumak', 'kaçamak', 'kuymak', 'ramak', 'somak', 'tomak', 'emek',
             'ahmak', 'çomak', 'madımak', 'tutamak', 'başmak'
         )
-        if lemma.endswith(('mak', 'mek')) and (pos not in ('Noun', 'Adjective') or not lemma.endswith(noun_endings) or lemma.endswith(('lanmak', 'lenmek', 'laşmak', 'leşmek', 'tırmak', 'tirmek', 'ılmak', 'ilmek', 'ulmak', 'ülmek', 'ınmak', 'inmek', 'unmak', 'ünmek'))):
+        _is_cap_non_derived_verb = (
+            pos == 'ProperNoun'
+            or (orig_lemma != _tlc(orig_lemma) and not lemma.endswith(('laştırmak', 'leştirmek', 'laşmak', 'leşmek')))
+        )
+        if _tlc(lemma) in EXACT_NON_VERB_MAK_NOUNS:
+            if pos != 'ProperNoun' and orig_lemma == _tlc(orig_lemma):
+                pos = 'Noun'
+                attrs.add('Voicing')
+                attrs.discard('NoVoicing')
+            elif pos == 'Verb':
+                pos = 'ProperNoun'
+        elif (
+            lemma.endswith(('mak', 'mek'))
+            and not _is_cap_non_derived_verb
+            and (
+                pos not in ('Noun', 'Adjective')
+                or not lemma.endswith(noun_endings)
+                or lemma.endswith(('lanmak', 'lenmek', 'laşmak', 'leşmek', 'tırmak', 'tirmek', 'ılmak', 'ilmek', 'ulmak', 'ülmek', 'ınmak', 'inmek', 'unmak', 'ünmek'))
+            )
+        ):
             pos = 'Verb'
             
         # Force Noun POS and Voicing for any lemma ending in lık/lik/luk/lük
@@ -961,7 +990,10 @@ def compile_dictionary():
                     'al', 'bil', 'bul', 'dur', 'gel', 'gör', 'kal', 'ol', 'öl', 'san', 'var', 'ver', 'vur', 'yen'
                 }
                 
-                if 'Aorist_A' in attrs:
+                if root.endswith(('ayaz', 'eyaz')):
+                    is_aorist_a = True
+                    is_aorist_i = False
+                elif 'Aorist_A' in attrs:
                     is_aorist_a = True
                     is_aorist_i = False
                 elif 'Aorist_I' in attrs:
@@ -1005,7 +1037,7 @@ def compile_dictionary():
                 if last_v and last_v in 'oöuüû' and back:
                     is_rounded = True
                 elif not back:
-                    is_rounded = bool(last_v and last_v in 'öü')
+                    is_rounded = bool(last_v and (last_v in 'oöuüû' if pos == 'Verb' else last_v in 'öü'))
             
             target_flags = []
             for f in flag.split(','):
