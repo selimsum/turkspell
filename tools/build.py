@@ -41,6 +41,7 @@ from build_common import (
     SUPERSCRIPT_FLAG_MAP,
     VIRTUAL_STEMS,
     load_build_wordlists,
+    noun_chain,
     tr_lower,
     tr_title,
 )
@@ -139,11 +140,14 @@ F3_VOWEL_FLAGS = remap_flag_string("F3 a3 y2 L2 R2 n3 i2 Q2 PF PU P3 P7 PP PW cl
 F4_VOWEL_FLAGS = remap_flag_string("F4 a4 y2 L2 R2 n4 i2 Q2 PF PV P4 P8 PQ PZ cl LI LK SZ CI CK SL DL DT DE".replace(" ", ""))
 
 COMPOUND_P3SG_FLAGS = {
-    "ı": remap_flag_string("A1 C1 CI CK CL DE DL DT I1 L1 LI LK N1 P1 P5 PB PM PN PS Q1 R1 SL SZ Y1".replace(" ", "")),
-    "u": remap_flag_string("A2 C2 CI CK CL DE DL DT I1 L1 LI LK N2 P2 P6 PB PO PR PT Q1 R1 SL SZ Y1".replace(" ", "")),
-    "i": remap_flag_string("A3 C3 CI CK DE DL DT I2 L2 LI LK N3 P3 P7 PF PP PU PW Q2 R2 SL SZ Y2 cl".replace(" ", "")),
-    "ü": remap_flag_string("A4 C4 CI CK DE DL DT I2 L2 LI LK N4 P4 P8 PF PQ PV PZ Q2 R2 SL SZ Y2 cl".replace(" ", "")),
+    "ı": remap_flag_string(noun_chain("C1")),
+    "u": remap_flag_string(noun_chain("C2")),
+    "i": remap_flag_string(noun_chain("C3")),
+    "ü": remap_flag_string(noun_chain("C4")),
 }
+
+# Verified dual-use compounds (both CompoundP3sg -ları/-nda and regular lexicalized -lar/-da/-sı)
+DUAL_COMPOUND_P3SG_WORDS = ("elebaşı", "yılbaşı", "denizaltı", "ustabaşı", "çeribaşı")
 
 _VERB_FLAG_CHARS = set(remap_flag_string("VB VE VF VG VH VK VL VM VN VR VS VY Vb".replace(" ", "")))
 _V3_CHAR = LONG_TO_UTF8["V3"]
@@ -220,6 +224,11 @@ if _COMPLETED_POS_PATH.exists():
                     HEAD_FLAG_OVERRIDES[_lem] = FRONT_UNVOICED_FLAGS
             elif _pos in ("Interjection", "Conjunction"):
                 HEAD_FLAG_OVERRIDES[_lem] = ""
+
+for _dcw in DUAL_COMPOUND_P3SG_WORDS:
+    HEAD_FLAG_OVERRIDES[_dcw] = "".join(sorted(set(COMPOUND_P3SG_FLAGS["ı"] + B3_VOWEL_FLAGS)))
+HEAD_FLAG_OVERRIDES.setdefault("buzullararası", COMPOUND_P3SG_FLAGS["ı"])
+HEAD_FLAG_OVERRIDES.setdefault("yeraltı", COMPOUND_P3SG_FLAGS["ı"])
 
 # Load Step 5 curated modern Turkish lexicon morphological overrides
 if MODERN_LEXICON_PATH.exists():

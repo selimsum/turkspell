@@ -597,7 +597,6 @@
     "lemma": "istihbari",
     "pos": "Adjective",
     "attributes": [
-      "CompoundP3sg",
       "NoSuggest"
     ],
     "tdk_compatible": true,

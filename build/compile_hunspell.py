@@ -949,7 +949,7 @@ def compile_dictionary():
             is_doubling = 'Doubling' in attrs
             if is_doubling:
                 flag = "18" if back else "19"
-            elif 'CompoundP3sg' in attrs:
+            elif 'CompoundP3sg' in attrs and vowel_end and lemma and lemma[-1] in 'ıiuü':
                 flag = "13" if back else "14"
             elif vowel_drop:
                 flag = "7" if back else "8"

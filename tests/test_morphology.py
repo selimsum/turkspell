@@ -1120,6 +1120,59 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
                 f"Expected Top-1 '{expected}' for '{bad}', got {sugg_list[:5]}",
             )
 
+    def test_step13_compound_p3sg_and_hardening(self):
+        """Step 13: verifies added CompoundP3sg stems, disjoint C1 devoicing/keep_dg, strict overgen blocking, non-vowel fixes, and removed false CompoundP3sg."""
+        valid_words = [
+            # Added CompoundP3sg (TDK + DD + Universal)
+            "yılankemiği", "yılankemikleri", "yılankemiğinde",
+            "kadındüğmesi", "kadındüğmeleri", "kadındüğmesinde",
+            "başsağlığı", "başsağlıkları", "başsağlığında",
+            # Preserved & hardened strict CompoundP3sg (including predicate copulas & 1/2 possessives)
+            "buzdolabı", "buzdolapları", "buzdolabında", "buzdolabım", "buzdolabımız", "buzdolabıdır", "buzdolabıydı",
+            "gökcismi", "gökcisimleri", "gökcisminde", "gökcismidir", "gökcismiydi",
+            "soyadı", "soyadları", "zeytinyağı", "zeytinyağları", "buzdağı", "buzdağları",
+            "kuşkanadı", "kuşkanatları", "kazkanadı", "kazkanatları",
+            "tavşanayağı", "tavşanayakları",
+            # Non-vowel fixes & removed false CompoundP3sg
+            "kübit", "kübiti", "kübitten", "kübitler",
+            "nötrino", "nötrinoyu", "nötrinoya", "nötrinonun", "nötrinosu", "nötrinolar",
+            "büyükşehir", "büyükşehri", "büyükşehirler",
+            "ataerki", "ataerkiler", "istihbari", "istihbariler",
+            # Dual-use compounds keeping both paradigms
+            "elebaşı", "elebaşları", "elebaşısı", "elebaşılar",
+            "denizaltı", "denizaltında", "denizaltılar", "denizaltıda", "denizaltısı",
+        ]
+        if not is_tdk_profile():
+            valid_words.extend([
+                "adaçayı", "adaçayları", "adaçaylarında", "adaçayında", "adaçayım", "adaçayıdır",
+                "anadili", "anadilleri", "anadilinde",
+                "ağustosböceği", "ağustosböcekleri", "ağustosböceğinde",
+                "baldırkemiği", "baldırkemikleri",
+                "kedinanesi", "kedinaneleri",
+                "yeradı", "yeradları",
+                "balkabağı", "balkabakları",
+                "ortaparmak", "ortaparmağı", "ortaparmaklar", "ortaparmakta",
+                "tamsayı", "tamsayılar", "tamsayıda", "tamsayısı",
+                "heykelsi", "heykelsiler",
+            ])
+        _, rej = check_words(valid_words)
+        self.assertEqual(rej, [], f"Step 13 valid forms rejected: {rej}")
+
+        invalid_words = [
+            # Overgeneration blocked by tightened COMPOUND_P3SG_FLAGS & C1..C4 copulas
+            "buzdolabılar", "buzdolabıda", "buzdolabıdan", "buzdolabısı", "buzdolabıca",
+            "zeytinyağılar", "zeytinyağıda", "zeytinyağısı",
+            "gökcismileri", "gökcismide", "gökcismisi",
+            "adaçayılar", "adaçayıda", "adaçayısı", "adaçayıdan",
+            # Overgeneration blocked by disjoint C1 keep_dg vs devoice
+            "soyatları", "yeratları", "zeytinyakları", "buzdakları",
+            "kuşkanadları", "kazkanadları", "tavşanayağları", "balkabağları",
+            # Corrupted flags & false CompoundP3sg rejected
+            "kübitü", "ataerkleri", "tamsayları", "ortaparıyor",
+        ]
+        acc_inv, _ = check_words(invalid_words)
+        self.assertEqual(acc_inv, [], f"Step 13 illegal forms leaked: {acc_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()
