@@ -51,6 +51,17 @@ def is_tdk_profile(dict_path: str = None) -> bool:
     return False
 
 
+def is_universal_profile(dict_path: str = None) -> bool:
+    target = dict_path or os.environ.get("TURKSPELL_DICT", DICT_PATH)
+    dic_path = target if target.endswith(".dic") else (target + ".dic")
+    if os.path.exists(dic_path):
+        with open(dic_path, "r", encoding="utf-8") as f:
+            heads = {line.split("/", 1)[0] for line in f}
+        # Only universal retains both Dil Derneği words (zanaat) and Bilim-Sanat-only stems (abiyogenetik).
+        return "zanaat" in heads and "abiyogenetik" in heads
+    return False
+
+
 class TestCopularAndPredicates(unittest.TestCase):
     """Verifies copular/predicate inflections for değil and ait."""
 
@@ -1066,7 +1077,7 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
             "Lütfü", "Lütfü'nün", "Hayriye", "Hayriye'ye", "Ilısu", "Ilısu'da",
             "Atacama", "Atacama'da", "Kurosawa", "Kurosawa'nın",
         ]
-        if not is_tdk_profile():
+        if is_universal_profile():
             valid_words.extend([
                 "sitcom", "sitcomlar", "siberpunk", "siberpunku", "podcast", "podcasti", "podcaste",
             ])
@@ -1082,7 +1093,7 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
             # Unhatted / edit-1 typos must remain rejected
             "mekan", "zeka", "şikayet", "hikaye", "ilizyon", "hijenik",
         ]
-        if is_tdk_profile():
+        if not is_universal_profile():
             invalid_words.extend(["sitcom", "siberpunk", "podcast"])
         acc_inv, _ = check_words(invalid_words)
         self.assertEqual(acc_inv, [], f"Step 11 illegal/leaked forms accepted: {acc_inv}")
