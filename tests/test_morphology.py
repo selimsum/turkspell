@@ -969,6 +969,210 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         _, rej = check_words(valid_words)
         self.assertEqual(rej, [], f"Valid proper noun, derived proper, or dotted abbreviation forms rejected: {rej}")
 
+    def test_step9_morphological_audit_fixes(self):
+        """Step 9: verifies 3-char X voiced stems, -ng non-voicing, ProperNoun non-voicing/dual-twin safety, InverseHarmony propagation, and NoVoicing/vowel-drop fixes."""
+        valid_words = [
+            # Short 3-char voiced X stems
+            "güce", "gücü", "gücün", "gücümüz", "tacı", "taca", "tacımız", "andı", "andımız",
+            # Consonant+g (-ng) never voices to ğ
+            "bumerangı", "bumeranglar", "mitingi", "holdingi", "şezlongu",
+            # ProperNoun twins + derived -lık/-lük + lowercase common counterparts
+            "serveti", "saadeti", "diyaneti", "dürüstü",
+            "umudu", "kanadı", "Umut'u", "Kanat'ı",
+            "Türklüğü", "Müslümanlığı", "Hristiyanlığı",
+            "Burak'ı", "Sinop'u", "Karabük'ü",
+            # InverseHarmony propagation & reclassified loanwords
+            "golfü", "golfler", "golfte", "şefaati", "şefaatler", "refakati", "refakatler",
+            "sefahati", "sefahatler", "liyakati", "feragati", "kıraati", "sarahati",
+            "kanaati", "kanaatler", "iştiraki", "iştirakler", "itaati", "itaatler",
+            "kabahati", "kabahatler", "hali", "haller", "halde", "halli",
+            "radikaller", "globaller", "totaller",
+            # Tier-1 NoVoicing & anafikir vowel-drop + zıt control
+            "birkaçı", "birkaçımız", "hayalperesti", "müttefiki", "turpu", "hibriti",
+            "kompoziti", "manatı", "despotu", "sukutu", "anafikri", "zıddı",
+            # Capitalized Zemberek common TDK words must still voice normally
+            "paralimpiği", "paralimpiğe", "paralimpiğimiz",
+        ]
+        if not is_tdk_profile():
+            valid_words.extend(["isotu", "tarotu"])
+        _, rej = check_words(valid_words)
+        self.assertEqual(rej, [], f"Step 9 valid morphological forms rejected: {rej}")
+
+        invalid_words = [
+            "güçü", "güçün", "güçe",
+            "bumerangler", "bumeranğı", "mitinği", "holdinği", "pudinği", "reytinği", "şezlonğu",
+            "servedi", "saadedi", "diyanedi", "dürüsdü", "beradı", "hayradı", "ismedi",
+            "ahmedi", "mehmedi", "burağı", "zonguldağı", "sinobu", "karabüğü",
+            "umutu", "umuta", "kanatı",
+            "golflar", "golfu", "şefaatlar", "refakatlar", "sefahatlar", "kanaatlar",
+            "iştiraklar", "itaatlar", "kabahatlar", "hallar", "radikallar", "globallar", "totallar",
+            "birkacı", "hayalperesdi", "müttefiği", "turbu", "hibridi", "kompozidi", "tarodu", "isodu",
+            "zıttı", "zıttına",
+        ]
+        acc_inv, _ = check_words(invalid_words)
+        self.assertEqual(acc_inv, [], f"Step 9 overgenerated forms leaked: {acc_inv}")
+
+    def test_step10_verb_morphology_audit_fixes(self):
+        """Step 10: verifies -ayazmak/-eyazmak Aorist_A, front-rounded -mek -üyor raising, vowel-stem passive -n, ayaklamak VA, and pure non-verb -mak/-mek noun isolation."""
+        valid_words = [
+            # -ayazmak / -eyazmak compounds take Aorist_A (-ar/-er)
+            "düşeyazar", "çarpayazar", "çıkarayazar", "güleyazar", "vurayazar", "öleyazar",
+            # ayaklamak (VA)
+            "ayaklıyor", "ayakladı",
+            # Front-rounded -mek vowel-ending verbs (-ıyor -> -üyor)
+            "trollüyor", "alkollüyor", "şakullüyor",
+            # Audited transitive -anmak/-enmek passives + existing vowel-stem passives
+            "trollenir", "trollendi", "alkollenir",
+            "kapsanır", "kapsandı", "formatlanır", "formatlandı",
+            "stoklanır", "stoklandı", "tetiklenir", "raporlanır",
+            "sentezlenir", "fotoğraflanır", "yedeklenir",
+            "okunur", "yürünür",
+            # Pure -mak/-mek nouns & proper nouns keep nominal flags
+            "elmeği", "sümeği", "çimeği", "serçeparmağı", "serçeparmaklar", "öndamağı",
+            "Kızılırmak'ta", "Yeşilırmak'ta", "Mamak'ta", "Güroymak'ta",
+        ]
+        if not is_tdk_profile():
+            valid_words.extend(["etliekmeği", "etliekmekler"])
+        _, rej = check_words(valid_words)
+        self.assertEqual(rej, [], f"Step 10 valid verb/nominal forms rejected: {rej}")
+
+        invalid_words = [
+            "düşeyazır", "çarpayazır", "çıkarayazır", "öleyazır",
+            "ayakluyor", "trolliyor", "alkolliyor", "şakulliyor",
+            "trollenür", "stoklanur",
+            "etliekti", "etliekiyor", "serçeparar", "serçeparır",
+            "südü", "süyor", "çidi", "çiyor",
+            "Yeşilırdı", "Kızılıryor", "Güroyuyor",
+            "haletmek", "haletti", "haledildi",
+            "çoğalıldı", "alıldı", "okulur", "kapsalır", "formatlalır",
+            "etelenenlerin", "Yasanan", "yasanan", "kurunur", "soğunur",
+        ]
+        acc_inv, _ = check_words(invalid_words)
+        self.assertEqual(acc_inv, [], f"Step 10 overgenerated forms leaked: {acc_inv}")
+
+    def test_step11_lexicon_entities_and_reps(self):
+        """Step 11: verifies scientific/modern lemmas with Bilge InverseHarmony/NoVoicing, strict TDK separation, proper nouns, and Top-1 REPs."""
+        valid_words = [
+            # Scientific/medical/technical TDK lemmas + Bilge-verified InverseHarmony & NoVoicing
+            "nöroplastisite", "nöroplastisitenin", "önceliklendirme",
+            "entegral", "entegrale", "entegrali",
+            "peroneal", "peroneale", "peroneali",
+            "halefiyet", "halefiyeti", "halefiyetin",
+            "kohort", "kohortu", "kohortun",
+            "kuark", "kuarkı", "kuarkın",
+            "akrilat", "akrilatı",
+            "resetledi", "marjinalleştirdi", "kimliklendirdi",
+            # Audited Turkish & foreign proper nouns with apostrophe suffixes
+            "Lütfü", "Lütfü'nün", "Hayriye", "Hayriye'ye", "Ilısu", "Ilısu'da",
+            "Atacama", "Atacama'da", "Kurosawa", "Kurosawa'nın",
+        ]
+        if not is_tdk_profile():
+            valid_words.extend([
+                "sitcom", "sitcomlar", "siberpunk", "siberpunku", "podcast", "podcasti", "podcaste",
+            ])
+        _, rej = check_words(valid_words)
+        self.assertEqual(rej, [], f"Step 11 valid forms rejected: {rej}")
+
+        invalid_words = [
+            # Overgeneration guards on InverseHarmony & NoVoicing
+            "entegrala", "peroneala", "halefiyedi", "halefiyede", "kohordu", "kuarğı", "akriladı",
+            "siberpunkı", "siberpunğu",
+            # Lowercase proper nouns must stay rejected
+            "lütfü", "hayriye", "ılısu", "kurosawa",
+            # Unhatted / edit-1 typos must remain rejected
+            "mekan", "zeka", "şikayet", "hikaye", "ilizyon", "hijenik",
+        ]
+        if is_tdk_profile():
+            invalid_words.extend(["sitcom", "siberpunk", "podcast"])
+        acc_inv, _ = check_words(invalid_words)
+        self.assertEqual(acc_inv, [], f"Step 11 illegal/leaked forms accepted: {acc_inv}")
+
+        # Top-1 REP suggestions via hunspell -a
+        rep_expected = {
+            "pekala": "pekâlâ",
+            "kabe": "Kâbe",
+            "arefe": "arife",
+            "liyakata": "liyakate",
+            "müttefiği": "müttefiki",
+            "kısmende": "kısmen de",
+            "gayette": "gayet de",
+            "diyarbakir": "Diyarbakır",
+            "erezyon": "erozyon",
+        }
+        p = subprocess.run(
+            [HUNSPELL_BIN, "-d", DICT_PATH, "-a"],
+            input="\n".join(rep_expected.keys()) + "\n",
+            text=True,
+            capture_output=True,
+            encoding="utf-8",
+        )
+        self.assertEqual(p.returncode, 0, p.stderr)
+        got = {}
+        for line in p.stdout.splitlines():
+            if line.startswith("&"):
+                head, suggs = line.split(":", 1)
+                tok = head.split()[1]
+                got[tok] = [s.strip() for s in suggs.split(",") if s.strip()]
+        for bad, expected in rep_expected.items():
+            sugg_list = got.get(bad, [])
+            self.assertTrue(
+                sugg_list and sugg_list[0] == expected,
+                f"Expected Top-1 '{expected}' for '{bad}', got {sugg_list[:5]}",
+            )
+
+    def test_step13_compound_p3sg_and_hardening(self):
+        """Step 13: verifies added CompoundP3sg stems, disjoint C1 devoicing/keep_dg, strict overgen blocking, non-vowel fixes, and removed false CompoundP3sg."""
+        valid_words = [
+            # Added CompoundP3sg (TDK + DD + Universal)
+            "yılankemiği", "yılankemikleri", "yılankemiğinde",
+            "kadındüğmesi", "kadındüğmeleri", "kadındüğmesinde",
+            "başsağlığı", "başsağlıkları", "başsağlığında",
+            # Preserved & hardened strict CompoundP3sg (including predicate copulas & 1/2 possessives)
+            "buzdolabı", "buzdolapları", "buzdolabında", "buzdolabım", "buzdolabımız", "buzdolabıdır", "buzdolabıydı",
+            "gökcismi", "gökcisimleri", "gökcisminde", "gökcismidir", "gökcismiydi",
+            "soyadı", "soyadları", "zeytinyağı", "zeytinyağları", "buzdağı", "buzdağları",
+            "kuşkanadı", "kuşkanatları", "kazkanadı", "kazkanatları",
+            "tavşanayağı", "tavşanayakları",
+            # Non-vowel fixes & removed false CompoundP3sg
+            "kübit", "kübiti", "kübitten", "kübitler",
+            "nötrino", "nötrinoyu", "nötrinoya", "nötrinonun", "nötrinosu", "nötrinolar",
+            "büyükşehir", "büyükşehri", "büyükşehirler",
+            "ataerki", "ataerkiler", "istihbari", "istihbariler",
+            # Dual-use compounds keeping both paradigms
+            "elebaşı", "elebaşları", "elebaşısı", "elebaşılar",
+            "denizaltı", "denizaltında", "denizaltılar", "denizaltıda", "denizaltısı",
+        ]
+        if not is_tdk_profile():
+            valid_words.extend([
+                "adaçayı", "adaçayları", "adaçaylarında", "adaçayında", "adaçayım", "adaçayıdır",
+                "anadili", "anadilleri", "anadilinde",
+                "ağustosböceği", "ağustosböcekleri", "ağustosböceğinde",
+                "baldırkemiği", "baldırkemikleri",
+                "kedinanesi", "kedinaneleri",
+                "yeradı", "yeradları",
+                "balkabağı", "balkabakları",
+                "ortaparmak", "ortaparmağı", "ortaparmaklar", "ortaparmakta",
+                "tamsayı", "tamsayılar", "tamsayıda", "tamsayısı",
+                "heykelsi", "heykelsiler",
+            ])
+        _, rej = check_words(valid_words)
+        self.assertEqual(rej, [], f"Step 13 valid forms rejected: {rej}")
+
+        invalid_words = [
+            # Overgeneration blocked by tightened COMPOUND_P3SG_FLAGS & C1..C4 copulas
+            "buzdolabılar", "buzdolabıda", "buzdolabıdan", "buzdolabısı", "buzdolabıca",
+            "zeytinyağılar", "zeytinyağıda", "zeytinyağısı",
+            "gökcismileri", "gökcismide", "gökcismisi",
+            "adaçayılar", "adaçayıda", "adaçayısı", "adaçayıdan",
+            # Overgeneration blocked by disjoint C1 keep_dg vs devoice
+            "soyatları", "yeratları", "zeytinyakları", "buzdakları",
+            "kuşkanadları", "kazkanadları", "tavşanayağları", "balkabağları",
+            # Corrupted flags & false CompoundP3sg rejected
+            "kübitü", "ataerkleri", "tamsayları", "ortaparıyor",
+        ]
+        acc_inv, _ = check_words(invalid_words)
+        self.assertEqual(acc_inv, [], f"Step 13 illegal forms leaked: {acc_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()

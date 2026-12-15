@@ -275,6 +275,10 @@ def noun_chain(
         possessives = f"{p3}{p1}{p2s}{p1pl}{p2pl}"
         copula_flag = "VC" if is_back else "vc"
         return f"{cases}{possessives}{copula_flag}NE"
+    elif stem_flag in ("C1", "C2", "C3", "C4"):
+        # Strict -(s)I possessive compounds: plural/case/copula via C1..C4 + 1/2 possessives + derivs.
+        # Disallow bare L/R/Q/PB/PF/PS..PV and CL/cl bare -lar/-ler (*buzdolabıda, *buzdolabılar, *buzdolabısı).
+        return f"{stem_flag}{p1}{p2s}{p1pl}{p2pl}{effective_derivs}"
     elif only_consonant or exclude_vowel:
         cases = f"{loc_f}{abl_f}{ins_f}{eq_f}"
         possessives = ""

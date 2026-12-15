@@ -82,7 +82,11 @@ def get_voiced_stem(lemma: str) -> str:
         if len(lemma) >= 2 and _tlc(lemma[-2]) in 'çfhkpsştbcdgğjlmnrvyz':
             return lemma  # e.g. kesk, kask, park do not voice to ğ
         return lemma[:-1] + 'ğ'
-    voicing_map = {'p': 'b', 'ç': 'c', 't': 'd', 'g': 'ğ'}
+    if last_char == 'g':
+        if len(lemma) >= 2 and _tlc(lemma[-2]) not in TURKISH_VOWELS_LOWER:
+            return lemma  # e.g. miting, holding, puding, reyting, şezlong, bumerang never voice to ğ
+        return lemma[:-1] + 'ğ'
+    voicing_map = {'p': 'b', 'ç': 'c', 't': 'd'}
     if last_char in voicing_map:
         return lemma[:-1] + voicing_map[last_char]
     return lemma
@@ -139,7 +143,7 @@ def get_poss3sg_stems(lemma: str, voicing: bool = False) -> list[str]:
         elif last_char == 't':
             voiced_char = 'd'
         elif last_char == 'g':
-            voiced_char = 'ğ'
+            voiced_char = 'ğ' if (len(lemma) < 2 or _tlc(lemma[-2]) in TURKISH_VOWELS_LOWER) else 'g'
         elif last_char == 'ç':
             voiced_char = 'c'
             
@@ -281,7 +285,7 @@ def compile_dictionary():
 
     # Filter Zemberek: keep only entries whose lemma is in TDK or Dil Derneği
     _before_filter = len(lexicon)
-    lexicon = [e for e in lexicon if _tlc(e.get('lemma', '')) in _authority_set and _tlc(e.get('lemma', '')) not in ('total', 'choice')]
+    lexicon = [e for e in lexicon if _tlc(e.get('lemma', '')) in _authority_set and _tlc(e.get('lemma', '')) != 'choice']
     print(f"Zemberek filtered: {_before_filter} -> {len(lexicon)} "
           f"({_before_filter - len(lexicon)} Zemberek-only entries removed.)")
     # Load custom entries and filter strictly against TDK/DD authority set & proper nouns
@@ -302,7 +306,7 @@ def compile_dictionary():
 
 
     ENGLISH_WORDS = {
-        'choice', 'total', 'children', 'chocolate', 'computer', 'freedom', 'table', 'pupil',
+        'choice', 'children', 'chocolate', 'computer', 'freedom', 'table', 'pupil',
         'husband', 'bread', 'chair', 'clothes', 'drink', 'float', 'flour', 'grow', 'height',
         'hobby', 'hundred', 'hungry', 'knife', 'learn', 'lower', 'newspaper', 'plane', 'polite',
         'position', 'provide', 'question', 'scissors', 'shade', 'skill', 'sometimes', 'speak',
@@ -438,6 +442,28 @@ def compile_dictionary():
             continue
         custom_entries.append(n)
     print(f"Loaded {len(names_list)} custom names.")
+
+    # Load curated modern Turkish lexicon (Step 5) so verbs get full VB.. paradigms
+    # and voicing/inverse-harmony stems get proper virtual stems cleanly.
+    modern_path = lexicon_file('modern_turkish_lexicon.json', required=False)
+    if modern_path and os.path.exists(modern_path):
+        with open(modern_path, 'r', encoding='utf-8') as f:
+            modern_list = json.load(f)
+        _existing_lc = {_tlc(e.get('lemma', '')) for e in lexicon} | {_tlc(e.get('lemma', '')) for e in custom_entries}
+        _modern_added = 0
+        for m in modern_list:
+            lemma = m.get('lemma', '')
+            lemma_lc = _tlc(lemma)
+            if not lemma_lc or lemma_lc in ENGLISH_WORDS or lemma_lc in FALSE_NEGATIVE_STEMS or lemma_lc in _existing_lc:
+                continue
+            custom_entries.append({
+                'lemma': lemma,
+                'pos': m.get('pos', 'Noun'),
+                'attributes': list(m.get('attributes', [])),
+            })
+            _existing_lc.add(lemma_lc)
+            _modern_added += 1
+        print(f"Loaded {_modern_added} curated modern Turkish entries.")
 
     lexicon.extend(custom_entries)
 
@@ -623,6 +649,43 @@ def compile_dictionary():
         print(f"Dropped {_dup_count} capitalized duplicates colliding with lowercase lemmas.")
     lexicon = _kept
 
+    # Propagate InverseHarmony across sibling non-Verb/non-ProperNoun entries
+    # sharing the same lowercase lemma (unless explicitly forced back-harmony).
+    _BACK_OVERRIDE_SET = {'emlak', 'istihraç', 'araz', 'turp', 'mısır', 'zanaat', 'portal'}
+    _inv_harm_lemmas = {
+        _tlc(it.get('lemma', ''))
+        for it in lexicon
+        if it.get('pos') not in ('Verb', 'ProperNoun')
+        and 'InverseHarmony' in it.get('attributes', [])
+        and _tlc(it.get('lemma', '')) not in _BACK_OVERRIDE_SET
+    }
+    for _it in lexicon:
+        if _it.get('pos') not in ('Verb', 'ProperNoun') and _tlc(_it.get('lemma', '')) in _inv_harm_lemmas:
+            if 'InverseHarmony' not in _it.get('attributes', []):
+                _it.setdefault('attributes', []).append('InverseHarmony')
+
+    # Lowercase lemmas that already have a non-Verb, non-ProperNoun entry in lexicon.
+    # Their ProperNoun twins (e.g. Umut, Kanat, Servet, Saadet) must not emit
+    # duplicate lowercase unvoiced flags (umut/102, kanat/1) onto the common noun;
+    # proper_nouns_to_flag still attaches capitalized apostrophe forms via Case 1.
+    _common_nominal_lc = {
+        _tlc(it.get('lemma', ''))
+        for it in lexicon
+        if it.get('lemma')
+        and it.get('lemma') == _tlc(it.get('lemma', ''))
+        and it.get('pos') not in ('ProperNoun', 'Verb')
+        and not (
+            len(_tlc(it.get('lemma', ''))) <= 3
+            and 'PronunciationGuessed' in it.get('attributes', [])
+            and _tlc(it.get('lemma', '')) not in {'ay', 'çay', 'ray', 'çin', 'nil', 'rn', 'sir'}
+        )
+    }
+    _proper_only_lc = {
+        _tlc(it.get('lemma', ''))
+        for it in (list(lexicon) + list(custom_entries))
+        if isinstance(it, dict) and it.get('pos') == 'ProperNoun' and it.get('lemma')
+    } - _common_nominal_lc
+
     for item in lexicon:
         lemma = item.get('lemma', '')
         if len(lemma) > 1 and lemma.isupper():
@@ -670,6 +733,9 @@ def compile_dictionary():
         else:
             pos = item['pos']
             attrs = set(item['attributes'])
+
+        if pos == 'ProperNoun' and _tlc(lemma) in _common_nominal_lc:
+            continue
         
         # Skip abbreviations, punctuation, or single-character noise
         # Skip empty or single-character noise
@@ -718,13 +784,42 @@ def compile_dictionary():
         if lemma.lower() in common_abbrevs:
             lemma = lemma.lower()
             
+        EXACT_NON_VERB_MAK_NOUNS = {
+            'etliekmek', 'serçeparmak', 'adsızparmak', 'akparmak', 'altıparmak',
+            'başparmak', 'beşparmak', 'onikiparmak', 'işaretparmak', 'ortaparmak',
+            'yüzükparmak', 'öndamak', 'ön damak', 'artdamak', 'sertdamak', 'şipdamak',
+            'başyemek', 'sulu yemek', 'elmek', 'sümek', 'çimek',
+            'ahmak', 'çomak', 'madımak', 'tutamak', 'başmak',
+            'parmak', 'ırmak', 'tokmak', 'yaşmak', 'basamak', 'mercimek',
+            'damak', 'hamak', 'sumak', 'kaçamak', 'kuymak', 'ramak', 'somak', 'tomak', 'yamak',
+            'kızılırmak', 'yeşilırmak', 'güroymak', 'mamak', 'pomak', 'yesemek',
+        }
         noun_endings = (
-            'parmak', 'ırmak', 'ekmek', 'yemek', 'çakmak', 'tokmak', 'yaşmak', 
-            'kaymak', 'ilmek', 'basamak', 'mercimek', 'damak', 'yumak', 'oymak', 
+            'parmak', 'ırmak', 'ekmek', 'yemek', 'çakmak', 'tokmak', 'yaşmak',
+            'kaymak', 'ilmek', 'basamak', 'mercimek', 'damak', 'yumak', 'oymak',
             'yamak', 'hamak', 'sumak', 'kaçamak', 'kuymak', 'ramak', 'somak', 'tomak', 'emek',
             'ahmak', 'çomak', 'madımak', 'tutamak', 'başmak'
         )
-        if lemma.endswith(('mak', 'mek')) and (pos not in ('Noun', 'Adjective') or not lemma.endswith(noun_endings) or lemma.endswith(('lanmak', 'lenmek', 'laşmak', 'leşmek', 'tırmak', 'tirmek', 'ılmak', 'ilmek', 'ulmak', 'ülmek', 'ınmak', 'inmek', 'unmak', 'ünmek'))):
+        _is_cap_non_derived_verb = (
+            pos == 'ProperNoun'
+            or (orig_lemma != _tlc(orig_lemma) and not lemma.endswith(('laştırmak', 'leştirmek', 'laşmak', 'leşmek')))
+        )
+        if _tlc(lemma) in EXACT_NON_VERB_MAK_NOUNS:
+            if pos != 'ProperNoun' and orig_lemma == _tlc(orig_lemma):
+                pos = 'Noun'
+                attrs.add('Voicing')
+                attrs.discard('NoVoicing')
+            elif pos == 'Verb':
+                pos = 'ProperNoun'
+        elif (
+            lemma.endswith(('mak', 'mek'))
+            and not _is_cap_non_derived_verb
+            and (
+                pos not in ('Noun', 'Adjective')
+                or not lemma.endswith(noun_endings)
+                or lemma.endswith(('lanmak', 'lenmek', 'laşmak', 'leşmek', 'tırmak', 'tirmek', 'ılmak', 'ilmek', 'ulmak', 'ülmek', 'ınmak', 'inmek', 'unmak', 'ünmek'))
+            )
+        ):
             pos = 'Verb'
             
         # Force Noun POS and Voicing for any lemma ending in lık/lik/luk/lük
@@ -797,8 +892,12 @@ def compile_dictionary():
             vowel_end = False
         
         # Check voicing attributes
+        is_proper_non_derived = (
+            pos == 'ProperNoun'
+            or (orig_lemma != _tlc(orig_lemma) and _tlc(orig_lemma) in _proper_only_lc)
+        ) and not lemma.endswith(('lık', 'lik', 'luk', 'lük'))
         voicing = False
-        if lemma[-1] in 'pçtkg':
+        if lemma[-1] in 'pçtkg' and not is_proper_non_derived:
             # Count vowels to check if multi-syllable
             all_vowel_chars = 'aeıioöuüâîûAEIİOÖUÜÂÎÛ'
             num_vowels = sum(1 for c in lemma if c in all_vowel_chars)
@@ -810,10 +909,14 @@ def compile_dictionary():
             # the multi-syllable heuristic is skipped for them; only stems with
             # an explicit Voicing attribute (kalp -> kalbi, harp -> harbi,
             # vaat -> vaadi) voice.
-            if 'Voicing' in attrs or 'VoicingOpt' in attrs or 'VoicingSelf' in attrs or (not inverse_harmony and num_vowels >= 2) or lemma in ['asteroit', 'eşlik', 'karbondioksit']:
+            if 'Voicing' in attrs or 'VoicingOpt' in attrs or 'VoicingSelf' in attrs or (not inverse_harmony and num_vowels >= 2) or lemma in ['asteroit', 'steroit', 'eşlik', 'karbondioksit']:
                 # Exclude explicitly marked NoVoicing and a few manual exceptions
                 if ('NoVoicing' not in attrs or lemma in ['eşlik', 'karbondioksit']) and lemma not in ['dikkat', 'sepet', 'paket', 'bilet', 'kaset', 'anket', 'davet', 'menfaat', 'kübit', 'kuark', 'transkript', 'tilavet']:
                     voicing = True
+        if lemma.lower() == 'güç' and not is_proper_non_derived:
+            voicing = True
+            attrs.discard('NoVoicing')
+            attrs.add('Voicing')
         
         voicing_map[lemma.lower()] = voicing
         # Check vowel drop attributes
@@ -821,7 +924,7 @@ def compile_dictionary():
             'mühür', 'hısım', 'atıf', 'koyun', 'kayın', 'kabız', 'ıtır', 'fülüs',
             'aşir', 'fehim', 'nesih', 'rekiz', 'buğuz', 'büyükşehir', 'açıkağız',
             'sarıağız', 'kababurun', 'kepçeburun', 'metcezir', 'bedasıl', 'sılayırahim',
-            'rehin'
+            'rehin', 'anafikir'
         }
         if lemma in ['ağız'] or lemma.lower() in VOWEL_DROP_ADDITIONS:
             attrs.add('LastVowelDrop')
@@ -846,7 +949,7 @@ def compile_dictionary():
             is_doubling = 'Doubling' in attrs
             if is_doubling:
                 flag = "18" if back else "19"
-            elif 'CompoundP3sg' in attrs:
+            elif 'CompoundP3sg' in attrs and vowel_end and lemma and lemma[-1] in 'ıiuü':
                 flag = "13" if back else "14"
             elif vowel_drop:
                 flag = "7" if back else "8"
@@ -887,7 +990,10 @@ def compile_dictionary():
                     'al', 'bil', 'bul', 'dur', 'gel', 'gör', 'kal', 'ol', 'öl', 'san', 'var', 'ver', 'vur', 'yen'
                 }
                 
-                if 'Aorist_A' in attrs:
+                if root.endswith(('ayaz', 'eyaz')):
+                    is_aorist_a = True
+                    is_aorist_i = False
+                elif 'Aorist_A' in attrs:
                     is_aorist_a = True
                     is_aorist_i = False
                 elif 'Aorist_I' in attrs:
@@ -931,7 +1037,7 @@ def compile_dictionary():
                 if last_v and last_v in 'oöuüû' and back:
                     is_rounded = True
                 elif not back:
-                    is_rounded = bool(last_v and last_v in 'öü')
+                    is_rounded = bool(last_v and (last_v in 'oöuüû' if pos == 'Verb' else last_v in 'öü'))
             
             target_flags = []
             for f in flag.split(','):
@@ -965,7 +1071,7 @@ def compile_dictionary():
                     flag = f"{flag},K1"
                 
             dic_entries.append(f"{lemma}/{flag}")
-            if (voicing or lemma.lower() in DUAL_VOICING_NOUNS) and pos != 'Verb':
+            if (voicing or lemma.lower() in DUAL_VOICING_NOUNS) and pos != 'Verb' and not is_proper_non_derived:
                 voiced_stem = get_voiced_stem(lemma)
                 if voiced_stem and voiced_stem != lemma:
                     v_flag = "105" if flag == "101" else ("5" if flag == "1" else flag)

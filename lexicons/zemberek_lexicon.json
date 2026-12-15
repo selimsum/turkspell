@@ -275,7 +275,9 @@
   {
     "lemma": "pekmezkefi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "okmeydanı",
@@ -2292,7 +2294,9 @@
   {
     "lemma": "flüorışı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "kraliyet",
@@ -3395,7 +3399,9 @@
   {
     "lemma": "ırgatbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "muhatara",
@@ -3456,7 +3462,9 @@
   {
     "lemma": "yavruağzı",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "harcamak",
@@ -4853,7 +4861,9 @@
   {
     "lemma": "böğürtü",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "çifter",
@@ -5757,7 +5767,9 @@
   {
     "lemma": "çerkeztavuğu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "nemçeker",
@@ -6914,7 +6926,8 @@
     "lemma": "gündoğusu",
     "pos": "Noun",
     "attributes": [
-      "Ext"
+      "Ext",
+      "CompoundP3sg"
     ]
   },
   {
@@ -9067,7 +9080,9 @@
   {
     "lemma": "kızkalbi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "tirhandil",
@@ -10124,7 +10139,9 @@
   {
     "lemma": "doyumevi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "hayıt",
@@ -11953,7 +11970,9 @@
   {
     "lemma": "balıkgözü",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Myanmar",
@@ -12285,7 +12304,9 @@
   {
     "lemma": "balıketi",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "enayicesine",
@@ -16549,7 +16570,9 @@
   {
     "lemma": "kızılcadişi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "çelgi",
@@ -16670,7 +16693,9 @@
   {
     "lemma": "başsağlığı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "sürmeli",
@@ -18506,7 +18531,9 @@
   {
     "lemma": "gelinkuşağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "kurşunlamak",
@@ -19651,7 +19678,9 @@
   {
     "lemma": "gündüzsefası",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "koçuşmak",
@@ -19810,7 +19839,9 @@
   {
     "lemma": "düğüncübaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "efendibaba",
@@ -20455,7 +20486,9 @@
   {
     "lemma": "çadıruşağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "mıcır",
@@ -21259,7 +21292,9 @@
   {
     "lemma": "halkoyu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "bilgiç",
@@ -21399,7 +21434,9 @@
   {
     "lemma": "odabaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "toz",
@@ -24728,7 +24765,9 @@
   {
     "lemma": "ezimevi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "mağrip",
@@ -26187,8 +26226,7 @@
     "lemma": "üstderi",
     "pos": "Noun",
     "attributes": [
-      "Ext",
-      "CompoundP3sg"
+      "Ext"
     ]
   },
   {
@@ -28208,7 +28246,9 @@
   {
     "lemma": "kuşburnu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "yakım",
@@ -30075,7 +30115,9 @@
   {
     "lemma": "alpyıldızı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "günindi",
@@ -30536,7 +30578,9 @@
   {
     "lemma": "dereotu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "çakın",
@@ -33302,7 +33346,9 @@
   {
     "lemma": "sekbanbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Hande",
@@ -34072,7 +34118,9 @@
   {
     "lemma": "kaynanadili",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "iplikhane",
@@ -36199,7 +36247,9 @@
   {
     "lemma": "kuşbaşı",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "gideğen",
@@ -36439,7 +36489,9 @@
   {
     "lemma": "kadıngöbeği",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "pense",
@@ -37609,7 +37661,8 @@
     "lemma": "Kızlarağası",
     "pos": "Noun",
     "attributes": [
-      "PronunciationGuessed"
+      "PronunciationGuessed",
+      "CompoundP3sg"
     ]
   },
   {
@@ -38958,7 +39011,9 @@
   {
     "lemma": "köşebaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "tan",
@@ -39336,7 +39391,9 @@
   {
     "lemma": "sebayüdü",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "düzenleşik",
@@ -39386,7 +39443,9 @@
   {
     "lemma": "sabahyıldızı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "oran",
@@ -42043,7 +42102,9 @@
   {
     "lemma": "şekerciboyası",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "halletmek",
@@ -45188,7 +45249,9 @@
   {
     "lemma": "itdirseği",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "getto",
@@ -46497,7 +46560,9 @@
   {
     "lemma": "kartopu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "ardıl",
@@ -49742,7 +49807,9 @@
   {
     "lemma": "suçiçeği",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "merhem",
@@ -50130,7 +50197,8 @@
     "lemma": "güzelavratotu",
     "pos": "Noun",
     "attributes": [
-      "Ext"
+      "Ext",
+      "CompoundP3sg"
     ]
   },
   {
@@ -51127,8 +51195,7 @@
     "lemma": "sümükdoku",
     "pos": "Noun",
     "attributes": [
-      "Ext",
-      "CompoundP3sg"
+      "Ext"
     ]
   },
   {
@@ -52737,7 +52804,9 @@
   {
     "lemma": "pazarbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "şölen",
@@ -60665,9 +60734,7 @@
   {
     "lemma": "ataerki",
     "pos": "Noun",
-    "attributes": [
-      "CompoundP3sg"
-    ]
+    "attributes": []
   },
   {
     "lemma": "aslankuyruğu",
@@ -61788,12 +61855,9 @@
   },
   {
     "lemma": "ortaparmak",
-    "pos": "Verb",
+    "pos": "Noun",
     "attributes": [
-      "Ext",
-      "Causative_t",
-      "CompoundP3sg",
-      "Aorist_I"
+      "Voicing"
     ]
   },
   {
@@ -62559,7 +62623,9 @@
   {
     "lemma": "gözevi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "inovatif",
@@ -66444,7 +66510,9 @@
   {
     "lemma": "böcekkabuğu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "sprinter",
@@ -66985,8 +67053,7 @@
     "lemma": "oymabaskı",
     "pos": "Noun",
     "attributes": [
-      "Ext",
-      "CompoundP3sg"
+      "Ext"
     ]
   },
   {
@@ -68226,7 +68293,9 @@
   {
     "lemma": "kargaburnu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "musikişinas",
@@ -69414,7 +69483,9 @@
   {
     "lemma": "koçboynuzu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "kurmay",
@@ -71756,7 +71827,9 @@
   {
     "lemma": "sacayağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "farz",
@@ -72945,7 +73018,9 @@
   {
     "lemma": "kurtağzı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "fısır",
@@ -73175,7 +73250,9 @@
   {
     "lemma": "elkızı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "cerrah",
@@ -73859,7 +73936,9 @@
   {
     "lemma": "şamaroğlanı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "obabaşı",
@@ -75548,7 +75627,9 @@
   {
     "lemma": "kayabaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "ortalama",
@@ -76795,7 +76876,9 @@
   {
     "lemma": "yılaniğnesi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "ızgara",
@@ -77184,9 +77267,7 @@
   {
     "lemma": "büyükşehir",
     "pos": "Noun",
-    "attributes": [
-      "CompoundP3sg"
-    ]
+    "attributes": []
   },
   {
     "lemma": "suvat",
@@ -79564,7 +79645,9 @@
   {
     "lemma": "doğaötesi",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "bileşikgiller",
@@ -82575,7 +82658,9 @@
   {
     "lemma": "horozkarası",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "temellük",
@@ -83017,7 +83102,9 @@
   {
     "lemma": "dersbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Çavuldur",
@@ -85343,7 +85430,9 @@
   {
     "lemma": "leylekgagası",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "kelaynak",
@@ -86209,7 +86298,9 @@
   {
     "lemma": "eşekbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "elverişli",
@@ -86268,7 +86359,9 @@
   {
     "lemma": "güvercingöğsü",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "şinik",
@@ -91853,7 +91946,9 @@
   {
     "lemma": "pekmezköpüğü",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "zatürre",
@@ -92348,7 +92443,9 @@
   {
     "lemma": "kuşdili",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "yerli",
@@ -93271,7 +93368,8 @@
     "lemma": "beçtavuğu",
     "pos": "Noun",
     "attributes": [
-      "Ext"
+      "Ext",
+      "CompoundP3sg"
     ]
   },
   {
@@ -95418,7 +95516,9 @@
   {
     "lemma": "güvenoyu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "fatihane",
@@ -96398,7 +96498,9 @@
   {
     "lemma": "mehterbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "sermaye",
@@ -96483,7 +96585,8 @@
     "lemma": "ishakkuşu",
     "pos": "Noun",
     "attributes": [
-      "Ext"
+      "Ext",
+      "CompoundP3sg"
     ]
   },
   {
@@ -97015,7 +97118,9 @@
   {
     "lemma": "gözdağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Mevla",
@@ -97083,7 +97188,9 @@
   {
     "lemma": "kartopu",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "hiperenflasyon",
@@ -99422,7 +99529,9 @@
   {
     "lemma": "beyinorağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "zatülcenp",
@@ -99935,7 +100044,9 @@
   {
     "lemma": "danaburnu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "peridot",
@@ -100677,7 +100788,9 @@
   {
     "lemma": "kazayağı",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "öldürüm",
@@ -100767,7 +100880,8 @@
     "lemma": "Anakucağı",
     "pos": "Noun",
     "attributes": [
-      "PronunciationGuessed"
+      "PronunciationGuessed",
+      "CompoundP3sg"
     ]
   },
   {
@@ -101223,7 +101337,9 @@
   {
     "lemma": "yılanbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Boğazkesen",
@@ -101598,7 +101714,9 @@
   {
     "lemma": "masabaşı",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "veca",
@@ -105751,8 +105869,7 @@
     "lemma": "resimyazı",
     "pos": "Noun",
     "attributes": [
-      "Ext",
-      "CompoundP3sg"
+      "Ext"
     ]
   },
   {
@@ -107293,7 +107410,9 @@
   {
     "lemma": "belsoğukluğu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "kapkaranlık",
@@ -108886,7 +109005,8 @@
     "lemma": "şamfıstığı",
     "pos": "Noun",
     "attributes": [
-      "Ext"
+      "Ext",
+      "CompoundP3sg"
     ]
   },
   {
@@ -109360,7 +109480,9 @@
   {
     "lemma": "kazayağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "biye",
@@ -110967,7 +111089,8 @@
     "lemma": "Ocakbaşı",
     "pos": "Noun",
     "attributes": [
-      "PronunciationGuessed"
+      "PronunciationGuessed",
+      "CompoundP3sg"
     ]
   },
   {
@@ -111349,7 +111472,9 @@
   {
     "lemma": "yavruağzı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "madalyon",
@@ -115109,7 +115234,9 @@
   {
     "lemma": "yaprakkurusu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Payan",
@@ -117043,7 +117170,9 @@
   {
     "lemma": "doğaötesi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "gökdelen",
@@ -121585,7 +121714,9 @@
   {
     "lemma": "şambabası",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "gey",
@@ -121969,7 +122100,9 @@
   {
     "lemma": "pekmezköpüğü",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "iskorbüt",
@@ -121981,7 +122114,9 @@
   {
     "lemma": "domuztırnağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "mola",
@@ -123092,7 +123227,9 @@
   {
     "lemma": "hamalbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "cülusiye",
@@ -123299,7 +123436,9 @@
   {
     "lemma": "itburnu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "fıs",
@@ -125434,7 +125573,9 @@
   {
     "lemma": "tecimevi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "yalvaç",
@@ -126147,7 +126288,9 @@
   {
     "lemma": "koçbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "şuara",
@@ -128663,7 +128806,9 @@
   {
     "lemma": "aybaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "rodeo",
@@ -134321,7 +134466,9 @@
   {
     "lemma": "gözdemiri",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "abanoz",
@@ -134786,7 +134933,9 @@
   {
     "lemma": "faredişi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "hergele",
@@ -136228,13 +136377,16 @@
   {
     "lemma": "superisi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Kayabaşı",
     "pos": "Noun",
     "attributes": [
-      "PronunciationGuessed"
+      "PronunciationGuessed",
+      "CompoundP3sg"
     ]
   },
   {
@@ -137766,7 +137918,9 @@
   {
     "lemma": "kadındüğmesi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "ebonit",
@@ -141668,8 +141822,7 @@
     "lemma": "tamsayı",
     "pos": "Noun",
     "attributes": [
-      "Ext",
-      "CompoundP3sg"
+      "Ext"
     ]
   },
   {
@@ -143029,7 +143182,9 @@
   {
     "lemma": "sarbanbaşı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "küspe",
@@ -145317,7 +145472,8 @@
     "lemma": "özyaşamöyküsü",
     "pos": "Noun",
     "attributes": [
-      "Ext"
+      "Ext",
+      "CompoundP3sg"
     ]
   },
   {
@@ -146378,9 +146534,7 @@
   {
     "lemma": "demirhindi",
     "pos": "Noun",
-    "attributes": [
-      "CompoundP3sg"
-    ]
+    "attributes": []
   },
   {
     "lemma": "Sulakyurt",
@@ -154586,7 +154740,9 @@
   {
     "lemma": "aslanpençesi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "pantolon",
@@ -157582,9 +157738,7 @@
   {
     "lemma": "harmandalı",
     "pos": "Noun",
-    "attributes": [
-      "CompoundP3sg"
-    ]
+    "attributes": []
   },
   {
     "lemma": "sitrik",
@@ -164348,7 +164502,9 @@
   {
     "lemma": "taşsarımsağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "kovucuk",
@@ -165573,9 +165729,7 @@
   {
     "lemma": "anaerki",
     "pos": "Noun",
-    "attributes": [
-      "CompoundP3sg"
-    ]
+    "attributes": []
   },
   {
     "lemma": "postulat",
@@ -165716,7 +165870,9 @@
   {
     "lemma": "ağızotu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "tazminat",
@@ -165844,7 +166000,9 @@
   {
     "lemma": "pekmezkefi",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "defterikebir",
@@ -169645,7 +169803,9 @@
   {
     "lemma": "giyimevi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "göğem",
@@ -169783,7 +169943,9 @@
   {
     "lemma": "yereşeği",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "güvey",
@@ -171635,7 +171797,9 @@
   {
     "lemma": "karıntası",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "kucaklamak",
@@ -174968,7 +175132,9 @@
   {
     "lemma": "gecesefası",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "aciliyet",
@@ -175673,7 +175839,9 @@
   {
     "lemma": "saksıgüzeli",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "salınım",
@@ -176724,7 +176892,9 @@
   {
     "lemma": "gökevi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "bukalemun",
@@ -179391,7 +179561,9 @@
   {
     "lemma": "ayıkulağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "izinname",
@@ -180347,7 +180519,9 @@
   {
     "lemma": "halkevi",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "azelya",
@@ -181084,7 +181258,9 @@
   {
     "lemma": "sıçanotu",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "mukavim",
@@ -181394,7 +181570,8 @@
     "lemma": "Pazarbaşı",
     "pos": "Noun",
     "attributes": [
-      "PronunciationGuessed"
+      "PronunciationGuessed",
+      "CompoundP3sg"
     ]
   },
   {
@@ -184211,7 +184388,9 @@
   {
     "lemma": "peribacası",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Azak",
@@ -185033,7 +185212,9 @@
   {
     "lemma": "külkedisi",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "üçgen",
@@ -188011,7 +188192,9 @@
   {
     "lemma": "hacılarkuşağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "testere",
@@ -188159,7 +188342,9 @@
   {
     "lemma": "denizayısı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Muhaberat",
@@ -188728,7 +188913,9 @@
   {
     "lemma": "ebekuşağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "diyakroni",
@@ -189150,7 +189337,9 @@
   {
     "lemma": "yaprakkurusu",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "hidra",
@@ -190024,7 +190213,8 @@
     "pos": "Noun",
     "attributes": [
       "NounConsInsert_n",
-      "PronunciationGuessed"
+      "PronunciationGuessed",
+      "CompoundP3sg"
     ]
   },
   {
@@ -192633,7 +192823,9 @@
   {
     "lemma": "meryemanakuşağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "önad",
@@ -194010,7 +194202,8 @@
     "lemma": "Halkevi",
     "pos": "Noun",
     "attributes": [
-      "PronunciationGuessed"
+      "PronunciationGuessed",
+      "CompoundP3sg"
     ]
   },
   {
@@ -194608,7 +194801,9 @@
   {
     "lemma": "ebemkuşağı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "Gürsu",
@@ -195837,7 +196032,9 @@
   {
     "lemma": "güvercingöğsü",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "harekât",
@@ -201631,7 +201828,8 @@
     "lemma": "Karçiçeği",
     "pos": "Noun",
     "attributes": [
-      "PronunciationGuessed"
+      "PronunciationGuessed",
+      "CompoundP3sg"
     ]
   },
   {
@@ -204659,7 +204857,9 @@
   {
     "lemma": "atbalığı",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "parsel",
@@ -207124,7 +207324,9 @@
   {
     "lemma": "beşikörtüsü",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "nafile",
@@ -207870,7 +208072,9 @@
   {
     "lemma": "böcekkabuğu",
     "pos": "Adjective",
-    "attributes": []
+    "attributes": [
+      "CompoundP3sg"
+    ]
   },
   {
     "lemma": "çavlanmak",
@@ -207888,8 +208092,7 @@
     "lemma": "şöylemesine",
     "pos": "Noun",
     "attributes": [
-      "Ext",
-      "CompoundP3sg"
+      "Ext"
     ]
   },
   {

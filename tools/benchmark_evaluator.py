@@ -1,3 +1,9 @@
+"""Benchmark evaluation runner for Turkspell.
+
+Full benchmark datasets and competitor evaluation suites are hosted at:
+https://github.com/selimsum/turkspell-benchmarks
+"""
+
 import os
 import shutil
 import subprocess

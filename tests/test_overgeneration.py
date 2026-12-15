@@ -197,6 +197,82 @@ class TestOvergenerationProtection(unittest.TestCase):
         leaked = check_illegal_words(illegal)
         self.assertEqual(leaked, [], f"False apostrophe, abbreviation, or colloquial traps leaked: {leaked}")
 
+    def test_bare_derived_soft_g_virtual_stems_rejected(self):
+        """Step 6: Derived -lık/-cılık soft-ğ virtual stems must never be accepted bare."""
+        illegal = [
+            "akıncılığ", "akımcılığ", "akışlılığ", "adalılığ",
+            "adaletsizliğ", "ahlaksızlığ", "akımsızlığ",
+        ]
+        leaked = check_illegal_words(illegal)
+        self.assertEqual(leaked, [], f"Bare derived soft-g virtual stems leaked: {leaked}")
+        valid = ["akıncılığı", "akıncılık", "adaletsizliği", "ahlaksızlığı", "akışlılığı"]
+        p = subprocess.run(
+            [HUNSPELL_BIN, "-d", DICT_PATH, "-l"],
+            input="\n".join(valid) + "\n",
+            text=True, capture_output=True, encoding="utf-8",
+        )
+        rejected = [w.strip() for w in p.stdout.splitlines() if w.strip()]
+        self.assertEqual(rejected, [], f"Valid inflected forms rejected: {rejected}")
+
+    def test_step6_chained_derivations_rejected(self):
+        """Step 6: LK->LI/SZ, CI->CI/LI/SZ, LI/SZ->CI/LI/SZ/SL/CK chained derivations must fail while lexicalized stems pass."""
+        illegal = [
+            "yerlikli", "geçenlikli", "birkaçlıklı", "masalıklı",
+            "evsizci", "evsizsiz", "evsizsal", "akıncılıkçı", "masasızlıkçı",
+        ]
+        leaked = check_illegal_words(illegal)
+        self.assertEqual(leaked, [], f"Chained derivations leaked: {leaked}")
+        valid = [
+            "özellikli", "nitelikli", "öncelikli", "kimliksiz", "kişilikli",
+            "sağlıklı", "mantıklı", "silahsızlanmak", "bağımsızlaşmak",
+            "evsizlik", "evsizliği",
+        ]
+        p = subprocess.run(
+            [HUNSPELL_BIN, "-d", DICT_PATH, "-l"],
+            input="\n".join(valid) + "\n",
+            text=True, capture_output=True, encoding="utf-8",
+        )
+        rejected = [w.strip() for w in p.stdout.splitlines() if w.strip()]
+        self.assertEqual(rejected, [], f"Valid lexicalized/verbalized derivations rejected: {rejected}")
+
+    def test_bound_x_stem_consonant_suffix_rejected(self):
+        """Step 6: Pure bound vowel-dropping X stems must reject consonant/derivational suffixes."""
+        illegal = ["fakrlı", "fakrlar", "rızklar", "ritmler", "mahvlar"]
+        leaked = check_illegal_words(illegal)
+        self.assertEqual(leaked, [], f"Bound X stems took consonant/derivational suffixes: {leaked}")
+        valid = ["fakrı", "rızkı", "ritmi", "mahvı"]
+        p = subprocess.run(
+            [HUNSPELL_BIN, "-d", DICT_PATH, "-l"],
+            input="\n".join(valid) + "\n",
+            text=True, capture_output=True, encoding="utf-8",
+        )
+        rejected = [w.strip() for w in p.stdout.splitlines() if w.strip()]
+        self.assertEqual(rejected, [], f"Valid bound X stem vowel-initial forms rejected: {rejected}")
+
+    def test_uninflectable_function_words_and_pronouns_hardened(self):
+        """Step 6: Function words, adverbs, determiners, and inflected pronouns must reject bogus noun/deriv inflections."""
+        illegal = [
+            "herdekileri", "herdekilere", "herdesin", "oldukçalar", "oldukçayı", "oldukçalı",
+            "dahalardandınız", "bulardaydın", "bumdakilerden", "busallığınkilerin",
+            "şuluk", "şusal", "onusu", "onusunda", "bunusu", "şunusu",
+            "sadecelik", "sadeceden", "tamamenlik", "mutlakacı", "henüzler", "hâlâlar",
+            "böylelik", "öylelik", "şöyleci",
+        ]
+        leaked = check_illegal_words(illegal)
+        self.assertEqual(leaked, [], f"Overgenerated function-word/pronoun forms leaked: {leaked}")
+        valid = [
+            "budur", "buydu", "buymuş", "buysa", "bunu", "buna", "bunda", "bundan", "bunun", "bunlar",
+            "şudur", "şuydu", "şunu", "şunlar", "onu", "ona", "onda", "ondan", "onun", "onlar",
+            "dahası", "meğerse", "oysaki", "öyledir", "öyleydi", "şöyledir", "böylece", "böylesi", "öylesi",
+        ]
+        p = subprocess.run(
+            [HUNSPELL_BIN, "-d", DICT_PATH, "-l"],
+            input="\n".join(valid) + "\n",
+            text=True, capture_output=True, encoding="utf-8",
+        )
+        rejected = [w.strip() for w in p.stdout.splitlines() if w.strip()]
+        self.assertEqual(rejected, [], f"Valid pronoun/function-word forms rejected: {rejected}")
+
 
 if __name__ == "__main__":
     unittest.main()

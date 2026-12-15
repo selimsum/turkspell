@@ -26,6 +26,7 @@ if sys.platform == "win32":
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
+# Optional sibling checkout of https://github.com/selimsum/turkspell-benchmarks
 BENCH_DIR = Path(os.environ.get("TURKSPELL_BENCHMARKS_DIR", ROOT_DIR.parent / "turkspell-benchmarks"))
 
 sys.path.insert(0, str(ROOT_DIR / "build"))

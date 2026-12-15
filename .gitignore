@@ -19,6 +19,7 @@ __pycache__/
 !lexicons/extra_rep_rules.json
 !lexicons/bad_stems.json
 !lexicons/build_wordlists.json
+!lexicons/modern_turkish_lexicon.json
 !firefox-addon/manifest.json
 !firefox-addon-tdk/manifest.json
 !tests/golden_verbs_baseline.json
@@ -38,6 +39,8 @@ tr_test.*
 # Firefox extension staging dictionaries & signing artifacts
 firefox-addon/dictionaries/
 firefox-addon-tdk/dictionaries/
+firefox-addon/LICENSE
+firefox-addon-tdk/LICENSE
 signed_dist/
 
 # Temporary/Experimental build outputs

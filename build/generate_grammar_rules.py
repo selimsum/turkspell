@@ -310,10 +310,10 @@ def gen_stem_flag(flag: str) -> str:
         voicing_devoicing = [
             ('b', 'p'),
             ('c', 'ç'),
-            ('d', 't'),
-            ('ğ', 'k'),
             ('s', '')
         ]
+        if flag != "C1":
+            voicing_devoicing.extend([('d', 't'), ('ğ', 'k')])
 
         for s in plural_suffixes:
             is_ki = s.endswith(f"nd{loc}") or s.endswith(f"n{acc}n")
@@ -326,6 +326,31 @@ def gen_stem_flag(flag: str) -> str:
                     sfx_ki(flag, strip_str, add_base, cond_str, rules, chain_copula=True)
                 else:
                     sfx_copula(flag, strip_str, add_base, cond_str, rules)
+
+            if flag == "C1":
+                # Disjoint d->t vs intrinsic keep_d (soyadı/yeradı/göbekadı/özadı keep d; kanadı/tadı/kâğıdı devoice)
+                for cond_dev_d in ("[^a]dı", "[nt]adı"):
+                    if is_ki:
+                        sfx_ki(flag, "dı", "t" + s, cond_dev_d, rules, chain_copula=True)
+                    else:
+                        sfx_copula(flag, "dı", "t" + s, cond_dev_d, rules)
+                for cond_keep_d in ("soyadı", "yeradı", "göbekadı", "özadı"):
+                    if is_ki:
+                        sfx_ki(flag, strip_v, s, cond_keep_d, rules, chain_copula=True)
+                    else:
+                        sfx_copula(flag, strip_v, s, cond_keep_d, rules)
+
+                # Disjoint ğ->k vs intrinsic keep_ğ (-yağı/-bağı/-dağı keep ğ; -ayağı/-kabağı/-dudağı/-odağı devoice)
+                for cond_dev_g in ("[^a]ğı", "[^ybd]ağı", "[^m]ayağı", "[ou]dağı", "[kt]abağı", "mbağı"):
+                    if is_ki:
+                        sfx_ki(flag, "ğı", "k" + s, cond_dev_g, rules, chain_copula=True)
+                    else:
+                        sfx_copula(flag, "ğı", "k" + s, cond_dev_g, rules, )
+                for cond_keep_g in ("[^a]yağı", "mayağı", "[^ou]dağı", "[^am]bağı", "nabağı", "rabağı"):
+                    if is_ki:
+                        sfx_ki(flag, strip_v, s, cond_keep_g, rules, chain_copula=True)
+                    else:
+                        sfx_copula(flag, strip_v, s, cond_keep_g, rules)
             
             cond_neg = f"[^bcğds]{strip_v}"
             add_base = s
@@ -334,14 +359,6 @@ def gen_stem_flag(flag: str) -> str:
                 sfx_ki(flag, strip_str, add_base, cond_neg, rules, chain_copula=True)
             else:
                 sfx_copula(flag, strip_str, add_base, cond_neg, rules)
-
-            # Intrinsic d/ğ stems in C1 compounds (soyadı -> soyadları, zeytinyağı -> zeytinyağları, yanardağı -> yanardağları)
-            if flag == "C1":
-                for cond_keep in ("adı", "[ybd]ağı"):
-                    if is_ki:
-                        sfx_ki(flag, strip_v, s, cond_keep, rules, chain_copula=True)
-                    else:
-                        sfx_copula(flag, strip_v, s, cond_keep, rules)
                 
         # 2. Suffixes that keep the final vowel (Singular cases/possessives with pronominal n/y buffer)
         singular_suffixes = [
@@ -358,6 +375,21 @@ def gen_stem_flag(flag: str) -> str:
             # Support relative-ki on singular locative and genitive
             if s.endswith(f"nd{loc}") or s.endswith(f"n{acc}n"):
                 sfx_ki(flag, "0", s + "ki", ".", rules, chain_copula=True)
+        # 3. Vowel-stem predicate copulas without bare -lar/-ler (*buzdolabılar blocked; buzdolabıdır/ydı allowed)
+        sample_stem = {"C1": "oda", "C2": "kutu", "C3": "kedi", "C4": "ütü"}[flag]
+        for cop_tmpl in (
+            "ydI", "ydIm", "ydIn", "ydIk", "ydInIz", "ydIlAr",
+            "ymIş", "ymIşIm", "ymIşsIn", "ymIşIz", "ymIşsInIz", "ymIşlAr",
+            "ysA", "ysAm", "ysAn", "ysAk", "ysAnIz", "ysAlAr",
+            "ysAydI", "ysAydIm", "ysAydIn", "ysAydIk", "ysAydInIz", "ysAydIlAr",
+            "ysAymIş", "ysAymIşIm", "ysAymIşsIn", "ysAymIşIz", "ysAymIşsInIz", "ysAymIşlAr",
+            "yIm", "sIn", "yIz", "sInIz",
+            "dIr", "dIrlAr", "yken",
+            "yImdIr", "sIndIr", "yIzdIr", "sInIzdIr",
+        ):
+            r_cop = harmonize(sample_stem, cop_tmpl)
+            if r_cop:
+                rules.append(sfx(flag, "0", r_cop, "."))
     return make_flag_block(flag, unique(rules))
 
 
@@ -2344,31 +2376,18 @@ def generate_header() -> str:
     q_diag2 = "qs|wd|ef|rg|th|yj|uı|ık|ol|pş|ğü"
     q_diag3 = "sx|dc|fv|gb|hn|jm|kö|lç"
 
-    f_horiz = "fgğıodrnhpqw|uieaütkmlyşx|jövcçzsb"
-    f_horiz_upper = "FGĞIODRNHPQW|UİEAÜTKMLYŞX|JÖVCÇZSB"
-    f_vert = "fuj|giö|ğev|ıac|oüç|dtz|rks|nmb|hl|py|qş|wx"
-    f_vert_upper = "FUJ|GİÖ|ĞEV|IAC|OÜÇ|DTZ|RKS|NMB|HL|PY|QŞ|WX"
-    f_diag = "fi|ge|ğa|ıü|ot|dk|rm|nl|hy|pş|qx"
-
     key_param = "|".join([
         q_horiz, q_horiz_upper, q_vert, q_vert_upper, q_diag1, q_diag1_upper, q_diag2, q_diag3,
-        f_horiz, f_horiz_upper, f_vert, f_vert_upper, f_diag
     ])
 
     map_groups = [
         "aâAÂ",
-        "uûUÛ",
-        "uüUÜ",
-        "iîİÎ",
-        "ıiIİ",
+        "uüûUÜÛ",
+        "iıîİIÎ",
         "oöOÖ",
-        "eêEÊ",
         "cçCÇ",
         "gğGĞ",
         "sşSŞ",
-        "dtDT",
-        "bpBP",
-        "vwyVWY",
         "'’‘",
     ]
     map_lines = [f"MAP {len(map_groups)}"]
@@ -2398,9 +2417,9 @@ BREAK —
 
 # Suggestion parameters
 KEY {key_param}
-TRY aeinrlıdk'mutsboüşzcgçhpvğfjâîûAEİRLNIDKMUTSBOÜŞZCGÇHPVĞFJÂÎÛ’
+TRY aeinrlıkdtmsyuobüzşgvhcçğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ
 {map_block}
-MAXDIFF 5
+MAXDIFF 10
 MAXNGRAMSUGS 8
 
 {rep_block}
