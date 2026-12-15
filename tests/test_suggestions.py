@@ -562,7 +562,7 @@ class TestSuggestionRanking(unittest.TestCase):
             ("duzenlenmesi", "düzenlenmesi", 1),
             ("gunluk", "günlük", 1),
             ("dusman", "düşman", 1),
-            ("hukumet", "hükümet", 1),
+            ("hukumet", "hükûmet" if is_tdk_profile() else "hükümet", 1),
             ("odulleri", "ödülleri", 1),
             ("pekala", "pekâlâ", 1),
             ("kabe", "Kâbe", 1),

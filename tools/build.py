@@ -1090,7 +1090,15 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
     dd_words_to_purge = set()
     bilim_sanat_only_to_purge = set()
     if profile == "tdk":
-        all_ref = tdk_words | active_modern_words | (bilim_sanat_words if bilim_sanat_words else set())
+        _tdk_protected_forms = (
+            {tr_lower(w.split("/")[0]) for w in VIRTUAL_STEMS}
+            | {
+                "fakr", "mahv", "nakz", "hıfz", "rızk", "ritm",
+                "cebrinefs", "kifafınefs", "çakırkeyf", "yoğ", "yarlığ", "ıklığ", "tuyuğ",
+            }
+            | set(_UNINFLECTABLE_FUNCTION_WORDS)
+        )
+        all_ref = tdk_words | active_modern_words | (bilim_sanat_words if bilim_sanat_words else set()) | _tdk_protected_forms
         dd_words_to_purge = (dd_words - all_ref) - custom_names - custom_abbrevs - {tr_lower(c) for c in COMPOUND_SET}
         print(f"  Dil Derneği-only words targeted for purge: {len(dd_words_to_purge)}")
     elif profile == "dd":

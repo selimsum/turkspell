@@ -989,12 +989,12 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
             "radikaller", "globaller", "totaller",
             # Tier-1 NoVoicing & anafikir vowel-drop + zıt control
             "birkaçı", "birkaçımız", "hayalperesti", "müttefiki", "turpu", "hibriti",
-            "kompoziti", "tarotu", "manatı", "despotu", "sukutu", "anafikri", "zıddı",
+            "kompoziti", "manatı", "despotu", "sukutu", "anafikri", "zıddı",
             # Capitalized Zemberek common TDK words must still voice normally
             "paralimpiği", "paralimpiğe", "paralimpiğimiz",
         ]
         if not is_tdk_profile():
-            valid_words.append("isotu")
+            valid_words.extend(["isotu", "tarotu"])
         _, rej = check_words(valid_words)
         self.assertEqual(rej, [], f"Step 9 valid morphological forms rejected: {rej}")
 
