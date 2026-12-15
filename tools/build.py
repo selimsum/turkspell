@@ -328,6 +328,7 @@ def load_lexicons():
                         custom_names.add(lem)
                     if "NoSuggest" in item.get("attributes", []):
                         nosuggest_heads.add(lem)
+    nosuggest_heads.update(_BUILD_WORDLISTS.get("step14_nosuggest_stems", []))
     globals()["NOSUGGEST_EXACT_HEADS"] = nosuggest_heads
 
     modern_lexicon = []
@@ -1770,6 +1771,8 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
         fl_set = merged_heads[h] & valid_dic_flags
         if h in ("co", "Co"):
             fl_set.discard(_CK_CHAR)
+        if NS_FLAG and h in globals().get("NOSUGGEST_EXACT_HEADS", set()) and "X" not in fl_set:
+            fl_set.add(NS_FLAG)
         fl_combined = "".join(sorted(fl_set))
         deduped_entries.append(f"{h}/{fl_combined}" if fl_combined else h)
 
