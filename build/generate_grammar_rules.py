@@ -3037,7 +3037,52 @@ def generate_stage2_flags() -> list[str]:
     ]
     blocks.append(make_verb_flag_block("cI", rules_cI))
 
-    # 5. uA: Unvoiced Consonant Back Copulas (for -acak, -mış)
+    def _participle_substantive_rules(flag: str, is_back: bool, has_k_part: bool, sing_v_high: str) -> list[str]:
+        """Generate plural and singular substantive case/copula rules for -acak/-ecek and -mış/-miş/-muş/-müş."""
+        v_low = "a" if is_back else "e"
+        pl_high = "ı" if is_back else "i"
+        pl = "lar" if is_back else "ler"
+        extra = []
+
+        # Plural substantivized forms (apply uniformly to -acak/-ecek and -mış/-miş/-muş/-müş)
+        for suf in (
+            pl, f"{pl}{v_low}", f"{pl}{pl_high}", f"{pl}d{v_low}", f"{pl}d{v_low}n",
+            f"{pl}{pl_high}n", f"{pl}l{v_low}", f"{pl}{pl_high}yl{v_low}",
+            f"{pl}d{v_low}ki", f"{pl}d{v_low}kiler", f"{pl}d{v_low}kini", f"{pl}d{v_low}kine",
+            f"{pl}d{v_low}kinde", f"{pl}d{v_low}kinden", f"{pl}d{v_low}kinin", f"{pl}d{v_low}kiyle",
+            f"{pl}d{pl_high}r", f"{pl}d{v_low}nd{pl_high}", f"{pl}d{v_low}nd{pl_high}r",
+            f"{pl}d{v_low}yd{pl_high}", f"{pl}d{v_low}ym{pl_high}ş", f"{pl}d{v_low}ys{v_low}",
+        ):
+            extra.append(sfx(flag, "0", suf, "."))
+
+        # Singular substantivized forms for -acak/-ecek (k -> ğ voicing before vowels; t devoicing)
+        if has_k_part:
+            extra.extend([
+                sfx(flag, "k", f"ğ{v_low}", "k"),
+                sfx(flag, "k", f"ğ{pl_high}", "k"),
+                sfx(flag, "k", f"ğ{pl_high}n", "k"),
+            ])
+            for suf in (
+                f"t{v_low}", f"t{v_low}n", f"l{v_low}",
+                f"t{v_low}ki", f"t{v_low}kiler", f"t{v_low}kini", f"t{v_low}kine",
+                f"t{v_low}kinde", f"t{v_low}kinden", f"t{v_low}kinin", f"t{v_low}kiyle",
+                f"t{v_low}yd{pl_high}", f"t{v_low}ym{pl_high}ş", f"t{v_low}ys{v_low}",
+            ):
+                extra.append(sfx(flag, "0", suf, "k"))
+
+        # Singular substantivized forms for -mış/-miş/-muş/-müş (no k->ğ voicing)
+        for suf in (
+            v_low, sing_v_high, f"{sing_v_high}n",
+            f"t{v_low}", f"t{v_low}n", f"l{v_low}",
+            f"t{v_low}ki", f"t{v_low}kiler", f"t{v_low}kini", f"t{v_low}kine",
+            f"t{v_low}kinde", f"t{v_low}kinden", f"t{v_low}kinin", f"t{v_low}kiyle",
+            f"t{v_low}yd{pl_high}", f"t{v_low}ym{pl_high}ş", f"t{v_low}ys{v_low}",
+        ):
+            extra.append(sfx(flag, "0", suf, "ş"))
+
+        return extra
+
+    # 5. uA: Unvoiced Consonant Back Copulas & Participle Substantives (for -acak, -mış)
     rules_uA = [
         sfx("uA", "0", "tı", "."), sfx("uA", "0", "tım", "."), sfx("uA", "0", "tın", "."),
         sfx("uA", "0", "tık", "."), sfx("uA", "0", "tınız", "."), sfx("uA", "0", "tılar", "."),
@@ -3048,10 +3093,10 @@ def generate_stage2_flags() -> list[str]:
         sfx("uA", "0", "tır", "."), sfx("uA", "0", "tırlar", "."),
         sfx("uA", "0", "larmış", "."), sfx("uA", "0", "lardı", "."), sfx("uA", "0", "larsa", "."),
         sfx("uA", "0", "ken", ".")
-    ]
+    ] + _participle_substantive_rules("uA", is_back=True, has_k_part=True, sing_v_high="ı")
     blocks.append(make_verb_flag_block("uA", rules_uA))
 
-    # 6. uE: Unvoiced Consonant Front Copulas (for -ecek, -miş)
+    # 6. uE: Unvoiced Consonant Front Copulas & Participle Substantives (for -ecek, -miş)
     rules_uE = [
         sfx("uE", "0", "ti", "."), sfx("uE", "0", "tim", "."), sfx("uE", "0", "tin", "."),
         sfx("uE", "0", "tik", "."), sfx("uE", "0", "tiniz", "."), sfx("uE", "0", "tiler", "."),
@@ -3062,10 +3107,10 @@ def generate_stage2_flags() -> list[str]:
         sfx("uE", "0", "tir", "."), sfx("uE", "0", "tirler", "."),
         sfx("uE", "0", "lermiş", "."), sfx("uE", "0", "lerdi", "."), sfx("uE", "0", "lerse", "."),
         sfx("uE", "0", "ken", ".")
-    ]
+    ] + _participle_substantive_rules("uE", is_back=False, has_k_part=True, sing_v_high="i")
     blocks.append(make_verb_flag_block("uE", rules_uE))
 
-    # 6b. uO: Unvoiced Consonant Back Rounded Copulas (for -muş)
+    # 6b. uO: Unvoiced Consonant Back Rounded Copulas & Participle Substantives (for -muş)
     rules_uO = [
         sfx("uO", "0", "tu", "."), sfx("uO", "0", "tum", "."), sfx("uO", "0", "tun", "."),
         sfx("uO", "0", "tuk", "."), sfx("uO", "0", "tunuz", "."), sfx("uO", "0", "tular", "."),
@@ -3079,10 +3124,10 @@ def generate_stage2_flags() -> list[str]:
         sfx("uO", "0", "tır", "."), sfx("uO", "0", "tırlar", "."),
         sfx("uO", "0", "larmış", "."), sfx("uO", "0", "lardı", "."), sfx("uO", "0", "larsa", "."),
         sfx("uO", "0", "ken", ".")
-    ]
+    ] + _participle_substantive_rules("uO", is_back=True, has_k_part=False, sing_v_high="u")
     blocks.append(make_verb_flag_block("uO", rules_uO))
 
-    # 6c. uU: Unvoiced Consonant Front Rounded Copulas (for -müş)
+    # 6c. uU: Unvoiced Consonant Front Rounded Copulas & Participle Substantives (for -müş)
     rules_uU = [
         sfx("uU", "0", "tü", "."), sfx("uU", "0", "tüm", "."), sfx("uU", "0", "tün", "."),
         sfx("uU", "0", "tük", "."), sfx("uU", "0", "tünüz", "."), sfx("uU", "0", "tüler", "."),
@@ -3096,7 +3141,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("uU", "0", "tir", "."), sfx("uU", "0", "tirler", "."),
         sfx("uU", "0", "lermiş", "."), sfx("uU", "0", "lerdi", "."), sfx("uU", "0", "lerse", "."),
         sfx("uU", "0", "ken", ".")
-    ]
+    ] + _participle_substantive_rules("uU", is_back=False, has_k_part=False, sing_v_high="ü")
     blocks.append(make_verb_flag_block("uU", rules_uU))
 
     # 7. vA: Vowel-ending Back Copulas (for -malı, -sa, -makta, -dıysa)
@@ -4214,6 +4259,7 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     add_r(strip, f"{neg_pot}iyor", strip)
     add_r(strip, f"{neg_pot}iyoruz", strip)
     add_r(strip, f"{neg_pot}iyorlar", strip)
+    add_r(strip, f"{neg_pot}ecek/uE", strip)
     add_r(strip, f"{neg_pot}ecek", strip)
     add_r(strip, f"{neg_pot}eceği/pE", strip)
     add_r(strip, f"{neg_pot}eceği", strip)
@@ -4380,6 +4426,7 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     add_r(inab_strip, f"{inab_pot}iyor", inab_cond)
     add_r(inab_strip, f"{inab_pot}eceği/pE", inab_cond)
     add_r(inab_strip, f"{inab_pot}eceği", inab_cond)
+    add_r(inab_strip, f"{inab_pot}ecek/uE", inab_cond)
     add_r(inab_strip, f"{inab_pot}ecek", inab_cond)
 
     # 14. POSITIVE POTENTIAL ASPECT (-abil / -ebil)
@@ -4514,7 +4561,7 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         "i", "e", "de", "den", "in", "yle"
     ]:
         add_r(pot_strip, f"{pot_p}en{pe}", pot_cond)
-    for pe in ["", "ler", "leri", "lere", "lerde", "lerden", "lerin", "leriyle"]:
+    for pe in ["", "ler", "leri", "lere", "lerde", "lerden", "lerin", "lerle", "leriyle"]:
         add_r(pot_strip, f"{pot_p}ecek{pe}", pot_cond)
     # Converbs & Conditional
     add_r(pot_strip, f"{pot_p}erek", pot_cond)
@@ -4697,6 +4744,7 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         add_r(pass_strip, f"{pass_p}{v_low}bilir", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}biliyor", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}bildi", pass_cond)
+        add_r(pass_strip, f"{pass_p}{v_low}bilecek/uE", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}bilecek", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}bilmesi/pE", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}bilmesi", pass_cond)
@@ -4717,6 +4765,7 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}z", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}m{unrounded_high}yor", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}d{unrounded_high}", pass_cond)
+        add_r(pass_strip, f"{pass_p}{v_low}m{v_low}y{v_low}c{v_low}k/{cop_unv}", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}y{v_low}c{v_low}k", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}m{v_low}s{unrounded_high}/{vn_part_3sg}", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}m{v_low}s{unrounded_high}", pass_cond)
