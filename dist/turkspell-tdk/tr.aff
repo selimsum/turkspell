@@ -33,7 +33,7 @@ MAP '’‘
 MAXDIFF 10
 MAXNGRAMSUGS 8
 
-REP 10623
+REP 10956
 REP sından$ 'sından
 REP sinden$ 'sinden
 REP sundan$ 'sundan
@@ -6295,6 +6295,339 @@ REP ^vekaletname$ vekâletname
 REP ^şikayetlerinizi$ şikâyetlerinizi
 REP ^şikayetlere$ şikâyetlere
 REP ^şikayetlerini$ şikâyetlerini
+REP ^dahada$ daha_da
+REP ^içmesuyu$ içme_suyu
+REP ^kriptopara$ kripto_para
+REP ^evsahibi$ ev_sahibi
+REP ^anadal$ ana_dal
+REP ^arkaplan$ arka_plan
+REP ^pulbiber$ pul_biber
+REP ^evsahipliği$ ev_sahipliği
+REP ^günışığı$ gün_ışığı
+REP ^herneyse$ her_neyse
+REP ^herhangibir$ herhangi_bir
+REP ^anamuhalefet$ ana_muhalefet
+REP ^birsürü$ bir_sürü
+REP ^koltukaltı$ koltuk_altı
+REP ^birbir$ bir_bir
+REP ^enaz$ en_az
+REP ^buarada$ bu_arada
+REP ^dişhekimliği$ diş_hekimliği
+REP ^alınteri$ alın_teri
+REP ^halkoyunları$ halk_oyunları
+REP ^kremşanti$ krem_şanti
+REP ^yarıiletken$ yarı_iletken
+REP ^bilimadamı$ bilim_adamı
+REP ^birtane$ bir_tane
+REP ^iyiniyetli$ iyi_niyetli
+REP ^doğruyol$ doğru_yol
+REP ^dişhekimi$ diş_hekimi
+REP ^ergeç$ er_geç
+REP ^iyiniyet$ iyi_niyet
+REP ^arkaplanda$ arka_planda
+REP ^yapıkredi$ yapı_kredi
+REP ^birhayli$ bir_hayli
+REP ^başlıbaşına$ başlı_başına
+REP ^işeri$ iş_eri
+REP ^çizgifilm$ çizgi_film
+REP ^herdem$ her_dem
+REP ^günboyu$ gün_boyu
+REP ^gözütok$ gözü_tok
+REP ^hayalkırıklığı$ hayal_kırıklığı
+REP ^karakovan$ kara_kovan
+REP ^yazıişleri$ yazı_işleri
+REP ^acısu$ acı_su
+REP ^ayçekirdeği$ ay_çekirdeği
+REP ^anahat$ ana_hat
+REP ^gözüpek$ gözü_pek
+REP ^sıksık$ sık_sık
+REP ^anaakım$ ana_akım
+REP ^kolkola$ kol_kola
+REP ^okullararası$ okullar_arası
+REP ^devredışı$ devre_dışı
+REP ^kurudere$ kuru_dere
+REP ^ahaber$ a_haber
+REP ^tüpgaz$ tüp_gaz
+REP ^gözatmak$ göz_atmak
+REP ^merdivenaltı$ merdiven_altı
+REP ^kaydadeğer$ kayda_değer
+REP ^eniyi$ en_iyi
+REP ^hayalgücü$ hayal_gücü
+REP ^aktifbank$ aktif_bank
+REP ^canayakın$ cana_yakın
+REP ^dalgaboyu$ dalga_boyu
+REP ^gözükara$ gözü_kara
+REP ^özbakım$ öz_bakım
+REP ^elgün$ el_gün
+REP ^birtürlü$ bir_türlü
+REP ^nasılki$ nasıl_ki
+REP ^işbankası$ iş_bankası
+REP ^gemiadamı$ gemi_adamı
+REP ^silahtarağa$ silahtar_ağa
+REP ^çadırkent$ çadır_kent
+REP ^kılpayı$ kıl_payı
+REP ^çoğukez$ çoğu_kez
+REP ^ekşisözlük$ ekşi_sözlük
+REP ^soyismi$ soy_ismi
+REP ^eşanlı$ eş_anlı
+REP ^zeytindalı$ zeytin_dalı
+REP ^bağrıyanık$ bağrı_yanık
+REP ^bolbol$ bol_bol
+REP ^hasıraltı$ hasır_altı
+REP ^bizbize$ biz_bize
+REP ^içsu$ iç_su
+REP ^safdışı$ saf_dışı
+REP ^yaşamboyu$ yaşam_boyu
+REP ^beyarmudu$ bey_armudu
+REP ^kulüplerarası$ kulüpler_arası
+REP ^biriki$ bir_iki
+REP ^başdöndürücü$ baş_döndürücü
+REP ^olaki$ ola_ki
+REP ^busefer$ bu_sefer
+REP ^öteyandan$ öte_yandan
+REP ^altsoy$ alt_soy
+REP ^tavuskuşu$ tavus_kuşu
+REP ^önbüro$ ön_büro
+REP ^yarımağız$ yarım_ağız
+REP ^ikinciel$ ikinci_el
+REP ^allahaşkına$ allah_aşkına
+REP ^faltaşı$ fal_taşı
+REP ^hamurişi$ hamur_işi
+REP ^yaşgünü$ yaş_günü
+REP ^sosyaldemokrat$ sosyal_demokrat
+REP ^buyüzden$ bu_yüzden
+REP ^sonderece$ son_derece
+REP ^yalıboyu$ yalı_boyu
+REP ^açıkkapı$ açık_kapı
+REP ^önkayıt$ ön_kayıt
+REP ^arasınav$ ara_sınav
+REP ^hepberaber$ hep_beraber
+REP ^herdaim$ her_daim
+REP ^kuruyük$ kuru_yük
+REP ^alanadı$ alan_adı
+REP ^satınalmak$ satın_almak
+REP ^yüzakı$ yüz_akı
+REP ^taktak$ tak_tak
+REP ^diştaşı$ diş_taşı
+REP ^tektip$ tek_tip
+REP ^malsahibi$ mal_sahibi
+REP ^bellibaşlı$ belli_başlı
+REP ^ortaboy$ orta_boy
+REP ^havadurumu$ hava_durumu
+REP ^alnıaçık$ alnı_açık
+REP ^cezasahası$ ceza_sahası
+REP ^gündemdışı$ gündem_dışı
+REP ^körükörüne$ körü_körüne
+REP ^millieğitim$ milli_eğitim
+REP ^yerdeğiştirme$ yer_değiştirme
+REP ^besiyeri$ besi_yeri
+REP ^ikinciyeni$ ikinci_yeni
+REP ^gürgür$ gür_gür
+REP ^kabartmatozu$ kabartma_tozu
+REP ^tektek$ tek_tek
+REP ^aynızamanda$ aynı_zamanda
+REP ^enazından$ en_azından
+REP ^altınoran$ altın_oran
+REP ^beyazeşya$ beyaz_eşya
+REP ^ilkgençlik$ ilk_gençlik
+REP ^öbürgün$ öbür_gün
+REP ^sözbir$ söz_bir
+REP ^neki$ ne_ki
+REP ^süperfosfat$ süper_fosfat
+REP ^ahirzaman$ ahir_zaman
+REP ^halısaha$ halı_saha
+REP ^işmerkezi$ iş_merkezi
+REP ^simkart$ sim_kart
+REP ^altınçağ$ altın_çağ
+REP ^gitgel$ git_gel
+REP ^özkardeş$ öz_kardeş
+REP ^kalemişi$ kalem_işi
+REP ^yedeksubay$ yedek_subay
+REP ^tekbaşına$ tek_başına
+REP ^sereserpe$ sere_serpe
+REP ^subardağı$ su_bardağı
+REP ^velevki$ velev_ki
+REP ^yeşilkart$ yeşil_kart
+REP ^ekders$ ek_ders
+REP ^vargücüyle$ var_gücüyle
+REP ^anababa$ ana_baba
+REP ^mezartaşı$ mezar_taşı
+REP ^sözetmek$ söz_etmek
+REP ^yüzdeyüz$ yüzde_yüz
+REP ^ötedenberi$ öteden_beri
+REP ^etsuyu$ et_suyu
+REP ^yüzüak$ yüzü_ak
+REP ^haftabaşı$ hafta_başı
+REP ^yolağzı$ yol_ağzı
+REP ^gözüaçık$ gözü_açık
+REP ^karatoprak$ kara_toprak
+REP ^tiktak$ tik_tak
+REP ^çınçın$ çın_çın
+REP ^içsavaş$ iç_savaş
+REP ^zaptetmek$ zapt_etmek
+REP ^başbelası$ baş_belası
+REP ^erkeklikorganı$ erkeklik_organı
+REP ^balıkpazarı$ balık_pazarı
+REP ^alaybeyi$ alay_beyi
+REP ^bilibili$ bili_bili
+REP ^elyazısı$ el_yazısı
+REP ^uzunboylu$ uzun_boylu
+REP ^lokmanhekim$ lokman_hekim
+REP ^dilbirliği$ dil_birliği
+REP ^göznuru$ göz_nuru
+REP ^topağaç$ top_ağaç
+REP ^yeşilalan$ yeşil_alan
+REP ^damlasu$ damla_su
+REP ^başedebilmek$ baş_edebilmek
+REP ^paşakapısı$ paşa_kapısı
+REP ^anahatlarıyla$ ana_hatlarıyla
+REP ^sakarmeke$ sakar_meke
+REP ^yanıbaşına$ yanı_başına
+REP ^unufak$ un_ufak
+REP ^erkişi$ er_kişi
+REP ^çeşmebaşı$ çeşme_başı
+REP ^önşart$ ön_şart
+REP ^artalan$ art_alan
+REP ^birzamanlar$ bir_zamanlar
+REP ^elemeği$ el_emeği
+REP ^sabitfikir$ sabit_fikir
+REP ^önkabul$ ön_kabul
+REP ^önsevişme$ ön_sevişme
+REP ^canalıcı$ can_alıcı
+REP ^karafırın$ kara_fırın
+REP ^artniyetli$ art_niyetli
+REP ^dizboyu$ diz_boyu
+REP ^gönülrahatlığı$ gönül_rahatlığı
+REP ^ayakbağı$ ayak_bağı
+REP ^boybeyi$ boy_beyi
+REP ^küçükburjuva$ küçük_burjuva
+REP ^yasakoyucu$ yasa_koyucu
+REP ^yağlıkara$ yağlı_kara
+REP ^dumanaltı$ duman_altı
+REP ^duygudurumu$ duygu_durumu
+REP ^tekbilek$ tek_bilek
+REP ^çaybardağı$ çay_bardağı
+REP ^acıkök$ acı_kök
+REP ^alal$ al_al
+REP ^tukaka$ tu_kaka
+REP ^ceviziçi$ ceviz_içi
+REP ^günyeli$ gün_yeli
+REP ^içmimari$ iç_mimari
+REP ^kardanadam$ kardan_adam
+REP ^çemenotu$ çemen_otu
+REP ^aslanyürekli$ aslan_yürekli
+REP ^birnevi$ bir_nevi
+REP ^dargelirli$ dar_gelirli
+REP ^dikdik$ dik_dik
+REP ^üçbeş$ üç_beş
+REP ^bilimdalı$ bilim_dalı
+REP ^işkazası$ iş_kazası
+REP ^kabakçekirdeği$ kabak_çekirdeği
+REP ^katkat$ kat_kat
+REP ^ohalde$ o_halde
+REP ^havaifişek$ havai_fişek
+REP ^köprüüstü$ köprü_üstü
+REP ^sosyaldemokrasi$ sosyal_demokrasi
+REP ^çançan$ çan_çan
+REP ^boşyere$ boş_yere
+REP ^eşeksenli$ eş_eksenli
+REP ^çokyönlü$ çok_yönlü
+REP ^atnalı$ at_nalı
+REP ^ormangülü$ orman_gülü
+REP ^cezaalanı$ ceza_alanı
+REP ^dağtaş$ dağ_taş
+REP ^sabahkahvaltısı$ sabah_kahvaltısı
+REP ^uzayaracı$ uzay_aracı
+REP ^folikasit$ folik_asit
+REP ^haberglobal$ haber_global
+REP ^kanbağı$ kan_bağı
+REP ^soğukalgınlığı$ soğuk_algınlığı
+REP ^sığırsineği$ sığır_sineği
+REP ^canfeda$ can_feda
+REP ^sulugöz$ sulu_göz
+REP ^çatıkkaş$ çatık_kaş
+REP ^çorbakaşığı$ çorba_kaşığı
+REP ^fazlamesai$ fazla_mesai
+REP ^gözgöz$ göz_göz
+REP ^karaüzüm$ kara_üzüm
+REP ^pelinotu$ pelin_otu
+REP ^siyahbeyaz$ siyah_beyaz
+REP ^soygazlar$ soy_gazlar
+REP ^taşkafa$ taş_kafa
+REP ^birel$ bir_el
+REP ^atlıspor$ atlı_spor
+REP ^ikidebir$ ikide_bir
+REP ^içaçıcı$ iç_açıcı
+REP ^işdünyası$ iş_dünyası
+REP ^kısadevre$ kısa_devre
+REP ^taşfırın$ taş_fırın
+REP ^çatkapı$ çat_kapı
+REP ^havayastığı$ hava_yastığı
+REP ^taytay$ tay_tay
+REP ^yansoy$ yan_soy
+REP ^yoğunbakım$ yoğun_bakım
+REP ^beyazadam$ beyaz_adam
+REP ^cumhurreisi$ cumhur_reisi
+REP ^hazırol$ hazır_ol
+REP ^çakırgöz$ çakır_göz
+REP ^akkese$ ak_kese
+REP ^altişveren$ alt_işveren
+REP ^aramal$ ara_mal
+REP ^belediyebaşkanı$ belediye_başkanı
+REP ^dışpolitika$ dış_politika
+REP ^hukukdışı$ hukuk_dışı
+REP ^emireri$ emir_eri
+REP ^farzetmek$ farz_etmek
+REP ^flaşbellek$ flaş_bellek
+REP ^gözkamaştırıcı$ göz_kamaştırıcı
+REP ^hambez$ ham_bez
+REP ^kuşbeyinli$ kuş_beyinli
+REP ^televizyondizisi$ televizyon_dizisi
+REP ^yönetimkurulu$ yönetim_kurulu
+REP ^çınsabah$ çın_sabah
+REP ^önödeme$ ön_ödeme
+REP ^aklıbaşında$ aklı_başında
+REP ^duşteknesi$ duş_teknesi
+REP ^osırada$ o_sırada
+REP ^çetinceviz$ çetin_ceviz
+REP ^akpak$ ak_pak
+REP ^apartopar$ apar_topar
+REP ^ağzıkara$ ağzı_kara
+REP ^buşekilde$ bu_şekilde
+REP ^gizliçekim$ gizli_çekim
+REP ^maçakızı$ maça_kızı
+REP ^moloztaş$ moloz_taş
+REP ^sütasidi$ süt_asidi
+REP ^süttaşı$ süt_taşı
+REP ^yedekparça$ yedek_parça
+REP ^yeraltısuları$ yeraltı_suları
+REP ^yeşilkuşak$ yeşil_kuşak
+REP ^anaşehir$ ana_şehir
+REP ^atmeydanı$ at_meydanı
+REP ^bağevi$ bağ_evi
+REP ^birzaman$ bir_zaman
+REP ^dizifilm$ dizi_film
+REP ^elsanatları$ el_sanatları
+REP ^konutkredisi$ konut_kredisi
+REP ^açıkbüfe$ açık_büfe
+REP ^dinibütün$ dini_bütün
+REP ^dönemsonu$ dönem_sonu
+REP ^halaoğlu$ hala_oğlu
+REP ^sanalkart$ sanal_kart
+REP ^tektipçi$ tek_tipçi
+REP ^altınotu$ altın_otu
+REP ^bademağacı$ badem_ağacı
+REP ^denizfeneri$ deniz_feneri
+REP ^köşetaşı$ köşe_taşı
+REP ^memebaşı$ meme_başı
+REP ^nemelazım$ neme_lazım
+REP ^tatlısöz$ tatlı_söz
+REP ^tekyürek$ tek_yürek
+REP ^yamaçparaşütü$ yamaç_paraşütü
+REP ^yazyağmuru$ yaz_yağmuru
+REP ^yeniyazı$ yeni_yazı
+REP ^yolayrımı$ yol_ayrımı
+REP ^özelkalem$ özel_kalem
 REP resmi resmî
 REP milli millî
 REP dini dinî
@@ -20740,7 +21073,7 @@ SFX ≑ 0 0 .
 SFX ≒ Y 1
 SFX ≒ 0 0 .
 
-SFX ≓ Y 1237
+SFX ≓ Y 1240
 SFX ≓ amak ıyor/⊮ amak
 SFX ≓ amak ıyorken amak
 SFX ≓ amak ıyor amak
@@ -21353,6 +21686,7 @@ SFX ≓ mak mayabilirler mak
 SFX ≓ mak mayabiliyor mak
 SFX ≓ mak mayabiliyoruz mak
 SFX ≓ mak mayabiliyorlar mak
+SFX ≓ mak mayabilecek/⊰ mak
 SFX ≓ mak mayabilecek mak
 SFX ≓ mak mayabileceği/⊶ mak
 SFX ≓ mak mayabileceği mak
@@ -21604,6 +21938,7 @@ SFX ≓ mak yamayabilirler mak
 SFX ≓ mak yamayabiliyor mak
 SFX ≓ mak yamayabileceği/⊶ mak
 SFX ≓ mak yamayabileceği mak
+SFX ≓ mak yamayabilecek/⊰ mak
 SFX ≓ mak yamayabilecek mak
 SFX ≓ mak yabilir/⊭ mak
 SFX ≓ mak yabilir mak
@@ -21814,6 +22149,7 @@ SFX ≓ mak yabilenyle mak
 SFX ≓ mak yabileceklere mak
 SFX ≓ mak yabileceklerde mak
 SFX ≓ mak yabileceklerden mak
+SFX ≓ mak yabileceklerle mak
 SFX ≓ mak yabilecekleriyle mak
 SFX ≓ mak yabilerek mak
 SFX ≓ mak yabilip mak
@@ -21979,7 +22315,7 @@ SFX ≓ mak yıversin mak
 SFX ≓ mak yıverin mak
 SFX ≓ mak yıveriniz mak
 
-SFX ≔ Y 1437
+SFX ≔ Y 1442
 SFX ≔ mak ıyor/⊮ mak
 SFX ≔ mak ıyorken mak
 SFX ≔ mak ıyor mak
@@ -22631,6 +22967,7 @@ SFX ≔ mak mayabilirler mak
 SFX ≔ mak mayabiliyor mak
 SFX ≔ mak mayabiliyoruz mak
 SFX ≔ mak mayabiliyorlar mak
+SFX ≔ mak mayabilecek/⊰ mak
 SFX ≔ mak mayabilecek mak
 SFX ≔ mak mayabileceği/⊶ mak
 SFX ≔ mak mayabileceği mak
@@ -22882,6 +23219,7 @@ SFX ≔ mak amayabilirler mak
 SFX ≔ mak amayabiliyor mak
 SFX ≔ mak amayabileceği/⊶ mak
 SFX ≔ mak amayabileceği mak
+SFX ≔ mak amayabilecek/⊰ mak
 SFX ≔ mak amayabilecek mak
 SFX ≔ mak abilir/⊭ mak
 SFX ≔ mak abilir mak
@@ -23092,6 +23430,7 @@ SFX ≔ mak abilenyle mak
 SFX ≔ mak abileceklere mak
 SFX ≔ mak abileceklerde mak
 SFX ≔ mak abileceklerden mak
+SFX ≔ mak abileceklerle mak
 SFX ≔ mak abilecekleriyle mak
 SFX ≔ mak abilerek mak
 SFX ≔ mak abilip mak
@@ -23391,6 +23730,7 @@ SFX ≔ mak ılabilir/⊭ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılabilir [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılabiliyor [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılabildi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
+SFX ≔ mak ılabilecek/⊰ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılabilecek [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılabilmesi/⊶ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılabilmesi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
@@ -23411,6 +23751,7 @@ SFX ≔ mak ılamaz/⊬ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılamaz [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılamıyor [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılamadı [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
+SFX ≔ mak ılamayacak/≴ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılamayacak [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılamaması/⊵ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≔ mak ılamaması [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
@@ -23444,7 +23785,7 @@ SFX ≕ 0 uzdur [ouûOUÛ][^aeıioöuüâîûAEIİOÖUÜÂÎÛ]
 SFX ≕ 0 uzdur [ouûOUÛ][^aeıioöuüâîûAEIİOÖUÜÂÎÛ][^aeıioöuüâîûAEIİOÖUÜÂÎÛ]
 SFX ≕ 0 uzdur [ouûOUÛ][^aeıioöuüâîûAEIİOÖUÜÂÎÛ][^aeıioöuüâîûAEIİOÖUÜÂÎÛ][^aeıioöuüâîûAEIİOÖUÜÂÎÛ]
 
-SFX ≖ Y 1237
+SFX ≖ Y 1240
 SFX ≖ emek iyor/⊮ emek
 SFX ≖ emek iyorken emek
 SFX ≖ emek iyor emek
@@ -24057,6 +24398,7 @@ SFX ≖ mek meyebilirler mek
 SFX ≖ mek meyebiliyor mek
 SFX ≖ mek meyebiliyoruz mek
 SFX ≖ mek meyebiliyorlar mek
+SFX ≖ mek meyebilecek/⊰ mek
 SFX ≖ mek meyebilecek mek
 SFX ≖ mek meyebileceği/⊶ mek
 SFX ≖ mek meyebileceği mek
@@ -24308,6 +24650,7 @@ SFX ≖ mek yemeyebilirler mek
 SFX ≖ mek yemeyebiliyor mek
 SFX ≖ mek yemeyebileceği/⊶ mek
 SFX ≖ mek yemeyebileceği mek
+SFX ≖ mek yemeyebilecek/⊰ mek
 SFX ≖ mek yemeyebilecek mek
 SFX ≖ mek yebilir/⊭ mek
 SFX ≖ mek yebilir mek
@@ -24518,6 +24861,7 @@ SFX ≖ mek yebilenyle mek
 SFX ≖ mek yebileceklere mek
 SFX ≖ mek yebileceklerde mek
 SFX ≖ mek yebileceklerden mek
+SFX ≖ mek yebileceklerle mek
 SFX ≖ mek yebilecekleriyle mek
 SFX ≖ mek yebilerek mek
 SFX ≖ mek yebilip mek
@@ -24683,7 +25027,7 @@ SFX ≖ mek yiversin mek
 SFX ≖ mek yiverin mek
 SFX ≖ mek yiveriniz mek
 
-SFX ≗ Y 1437
+SFX ≗ Y 1442
 SFX ≗ mek iyor/⊮ mek
 SFX ≗ mek iyorken mek
 SFX ≗ mek iyor mek
@@ -25335,6 +25679,7 @@ SFX ≗ mek meyebilirler mek
 SFX ≗ mek meyebiliyor mek
 SFX ≗ mek meyebiliyoruz mek
 SFX ≗ mek meyebiliyorlar mek
+SFX ≗ mek meyebilecek/⊰ mek
 SFX ≗ mek meyebilecek mek
 SFX ≗ mek meyebileceği/⊶ mek
 SFX ≗ mek meyebileceği mek
@@ -25586,6 +25931,7 @@ SFX ≗ mek emeyebilirler mek
 SFX ≗ mek emeyebiliyor mek
 SFX ≗ mek emeyebileceği/⊶ mek
 SFX ≗ mek emeyebileceği mek
+SFX ≗ mek emeyebilecek/⊰ mek
 SFX ≗ mek emeyebilecek mek
 SFX ≗ mek ebilir/⊭ mek
 SFX ≗ mek ebilir mek
@@ -25796,6 +26142,7 @@ SFX ≗ mek ebilenyle mek
 SFX ≗ mek ebileceklere mek
 SFX ≗ mek ebileceklerde mek
 SFX ≗ mek ebileceklerden mek
+SFX ≗ mek ebileceklerle mek
 SFX ≗ mek ebilecekleriyle mek
 SFX ≗ mek ebilerek mek
 SFX ≗ mek ebilip mek
@@ -26095,6 +26442,7 @@ SFX ≗ mek ilebilir/⊭ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilebilir [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilebiliyor [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilebildi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
+SFX ≗ mek ilebilecek/⊰ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilebilecek [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilebilmesi/⊶ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilebilmesi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
@@ -26115,6 +26463,7 @@ SFX ≗ mek ilemez/⊭ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilemez [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilemiyor [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilemedi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
+SFX ≗ mek ilemeyecek/⊰ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilemeyecek [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilememesi/⊶ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilememesi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
@@ -26122,7 +26471,7 @@ SFX ≗ mek ilemediği/⊶ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilemediği [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≗ mek ilemeyen [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 
-SFX ≘ Y 1451
+SFX ≘ Y 1456
 SFX ≘ mek üyor/⊮ mek
 SFX ≘ mek üyorken mek
 SFX ≘ mek üyor mek
@@ -26785,6 +27134,7 @@ SFX ≘ mek meyebilirler mek
 SFX ≘ mek meyebiliyor mek
 SFX ≘ mek meyebiliyoruz mek
 SFX ≘ mek meyebiliyorlar mek
+SFX ≘ mek meyebilecek/⊰ mek
 SFX ≘ mek meyebilecek mek
 SFX ≘ mek meyebileceği/⊶ mek
 SFX ≘ mek meyebileceği mek
@@ -27036,6 +27386,7 @@ SFX ≘ mek emeyebilirler mek
 SFX ≘ mek emeyebiliyor mek
 SFX ≘ mek emeyebileceği/⊶ mek
 SFX ≘ mek emeyebileceği mek
+SFX ≘ mek emeyebilecek/⊰ mek
 SFX ≘ mek emeyebilecek mek
 SFX ≘ mek ebilir/⊭ mek
 SFX ≘ mek ebilir mek
@@ -27246,6 +27597,7 @@ SFX ≘ mek ebilenyle mek
 SFX ≘ mek ebileceklere mek
 SFX ≘ mek ebileceklerde mek
 SFX ≘ mek ebileceklerden mek
+SFX ≘ mek ebileceklerle mek
 SFX ≘ mek ebilecekleriyle mek
 SFX ≘ mek ebilerek mek
 SFX ≘ mek ebilip mek
@@ -27545,6 +27897,7 @@ SFX ≘ mek ülebilir/⊭ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülebilir [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülebiliyor [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülebildi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
+SFX ≘ mek ülebilecek/⊰ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülebilecek [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülebilmesi/⊶ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülebilmesi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
@@ -27565,6 +27918,7 @@ SFX ≘ mek ülemez/⊭ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülemez [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülemiyor [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülemedi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
+SFX ≘ mek ülemeyecek/⊰ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülemeyecek [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülememesi/⊶ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek ülememesi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mek
@@ -27575,7 +27929,7 @@ SFX ≘ mek eyim [^AEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek esin [^AEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 SFX ≘ mek elim [^AEIOUaeiouÂÎÖÛÜâîöûüİı]mek
 
-SFX ≙ Y 1468
+SFX ≙ Y 1471
 SFX ≙ emek üyor/⊮ emek
 SFX ≙ emek üyorken emek
 SFX ≙ emek üyor emek
@@ -28386,6 +28740,7 @@ SFX ≙ mek meyebilirler mek
 SFX ≙ mek meyebiliyor mek
 SFX ≙ mek meyebiliyoruz mek
 SFX ≙ mek meyebiliyorlar mek
+SFX ≙ mek meyebilecek/⊰ mek
 SFX ≙ mek meyebilecek mek
 SFX ≙ mek meyebileceği/⊶ mek
 SFX ≙ mek meyebileceği mek
@@ -28637,6 +28992,7 @@ SFX ≙ mek yemeyebilirler mek
 SFX ≙ mek yemeyebiliyor mek
 SFX ≙ mek yemeyebileceği/⊶ mek
 SFX ≙ mek yemeyebileceği mek
+SFX ≙ mek yemeyebilecek/⊰ mek
 SFX ≙ mek yemeyebilecek mek
 SFX ≙ mek yebilir/⊭ mek
 SFX ≙ mek yebilir mek
@@ -28847,6 +29203,7 @@ SFX ≙ mek yebilenyle mek
 SFX ≙ mek yebileceklere mek
 SFX ≙ mek yebileceklerde mek
 SFX ≙ mek yebileceklerden mek
+SFX ≙ mek yebileceklerle mek
 SFX ≙ mek yebilecekleriyle mek
 SFX ≙ mek yebilerek mek
 SFX ≙ mek yebilip mek
@@ -29045,7 +29402,7 @@ SFX ≙ mek yüversin ümek
 SFX ≙ mek yüverin ümek
 SFX ≙ mek yüveriniz ümek
 
-SFX ≚ Y 1404
+SFX ≚ Y 1409
 SFX ≚ tmak dıyor/⊮ tmak
 SFX ≚ tmak dıyorken tmak
 SFX ≚ tmak dıyor tmak
@@ -29664,6 +30021,7 @@ SFX ≚ mak mayabilirler mak
 SFX ≚ mak mayabiliyor mak
 SFX ≚ mak mayabiliyoruz mak
 SFX ≚ mak mayabiliyorlar mak
+SFX ≚ mak mayabilecek/⊰ mak
 SFX ≚ mak mayabilecek mak
 SFX ≚ mak mayabileceği/⊶ mak
 SFX ≚ mak mayabileceği mak
@@ -29915,6 +30273,7 @@ SFX ≚ tmak damayabilirler tmak
 SFX ≚ tmak damayabiliyor tmak
 SFX ≚ tmak damayabileceği/⊶ tmak
 SFX ≚ tmak damayabileceği tmak
+SFX ≚ tmak damayabilecek/⊰ tmak
 SFX ≚ tmak damayabilecek tmak
 SFX ≚ tmak dabilir/⊭ tmak
 SFX ≚ tmak dabilir tmak
@@ -30125,6 +30484,7 @@ SFX ≚ tmak dabilenyle tmak
 SFX ≚ tmak dabileceklere tmak
 SFX ≚ tmak dabileceklerde tmak
 SFX ≚ tmak dabileceklerden tmak
+SFX ≚ tmak dabileceklerle tmak
 SFX ≚ tmak dabilecekleriyle tmak
 SFX ≚ tmak dabilerek tmak
 SFX ≚ tmak dabilip tmak
@@ -30424,6 +30784,7 @@ SFX ≚ tmak dılabilir/⊭ tmak
 SFX ≚ tmak dılabilir tmak
 SFX ≚ tmak dılabiliyor tmak
 SFX ≚ tmak dılabildi tmak
+SFX ≚ tmak dılabilecek/⊰ tmak
 SFX ≚ tmak dılabilecek tmak
 SFX ≚ tmak dılabilmesi/⊶ tmak
 SFX ≚ tmak dılabilmesi tmak
@@ -30444,6 +30805,7 @@ SFX ≚ tmak dılamaz/⊬ tmak
 SFX ≚ tmak dılamaz tmak
 SFX ≚ tmak dılamıyor tmak
 SFX ≚ tmak dılamadı tmak
+SFX ≚ tmak dılamayacak/≴ tmak
 SFX ≚ tmak dılamayacak tmak
 SFX ≚ tmak dılamaması/⊵ tmak
 SFX ≚ tmak dılamaması tmak
@@ -30451,7 +30813,7 @@ SFX ≚ tmak dılamadığı/⊵ tmak
 SFX ≚ tmak dılamadığı tmak
 SFX ≚ tmak dılamayan tmak
 
-SFX ≜ Y 1404
+SFX ≜ Y 1409
 SFX ≜ tmek diyor/⊮ tmek
 SFX ≜ tmek diyorken tmek
 SFX ≜ tmek diyor tmek
@@ -31070,6 +31432,7 @@ SFX ≜ mek meyebilirler mek
 SFX ≜ mek meyebiliyor mek
 SFX ≜ mek meyebiliyoruz mek
 SFX ≜ mek meyebiliyorlar mek
+SFX ≜ mek meyebilecek/⊰ mek
 SFX ≜ mek meyebilecek mek
 SFX ≜ mek meyebileceği/⊶ mek
 SFX ≜ mek meyebileceği mek
@@ -31321,6 +31684,7 @@ SFX ≜ tmek demeyebilirler tmek
 SFX ≜ tmek demeyebiliyor tmek
 SFX ≜ tmek demeyebileceği/⊶ tmek
 SFX ≜ tmek demeyebileceği tmek
+SFX ≜ tmek demeyebilecek/⊰ tmek
 SFX ≜ tmek demeyebilecek tmek
 SFX ≜ tmek debilir/⊭ tmek
 SFX ≜ tmek debilir tmek
@@ -31531,6 +31895,7 @@ SFX ≜ tmek debilenyle tmek
 SFX ≜ tmek debileceklere tmek
 SFX ≜ tmek debileceklerde tmek
 SFX ≜ tmek debileceklerden tmek
+SFX ≜ tmek debileceklerle tmek
 SFX ≜ tmek debilecekleriyle tmek
 SFX ≜ tmek debilerek tmek
 SFX ≜ tmek debilip tmek
@@ -31830,6 +32195,7 @@ SFX ≜ tmek dilebilir/⊭ tmek
 SFX ≜ tmek dilebilir tmek
 SFX ≜ tmek dilebiliyor tmek
 SFX ≜ tmek dilebildi tmek
+SFX ≜ tmek dilebilecek/⊰ tmek
 SFX ≜ tmek dilebilecek tmek
 SFX ≜ tmek dilebilmesi/⊶ tmek
 SFX ≜ tmek dilebilmesi tmek
@@ -31850,6 +32216,7 @@ SFX ≜ tmek dilemez/⊭ tmek
 SFX ≜ tmek dilemez tmek
 SFX ≜ tmek dilemiyor tmek
 SFX ≜ tmek dilemedi tmek
+SFX ≜ tmek dilemeyecek/⊰ tmek
 SFX ≜ tmek dilemeyecek tmek
 SFX ≜ tmek dilememesi/⊶ tmek
 SFX ≜ tmek dilememesi tmek
@@ -31857,7 +32224,7 @@ SFX ≜ tmek dilemediği/⊶ tmek
 SFX ≜ tmek dilemediği tmek
 SFX ≜ tmek dilemeyen tmek
 
-SFX ≝ Y 1415
+SFX ≝ Y 1420
 SFX ≝ tmek düyor/⊮ tmek
 SFX ≝ tmek düyorken tmek
 SFX ≝ tmek düyor tmek
@@ -32487,6 +32854,7 @@ SFX ≝ mek meyebilirler mek
 SFX ≝ mek meyebiliyor mek
 SFX ≝ mek meyebiliyoruz mek
 SFX ≝ mek meyebiliyorlar mek
+SFX ≝ mek meyebilecek/⊰ mek
 SFX ≝ mek meyebilecek mek
 SFX ≝ mek meyebileceği/⊶ mek
 SFX ≝ mek meyebileceği mek
@@ -32738,6 +33106,7 @@ SFX ≝ tmek demeyebilirler tmek
 SFX ≝ tmek demeyebiliyor tmek
 SFX ≝ tmek demeyebileceği/⊶ tmek
 SFX ≝ tmek demeyebileceği tmek
+SFX ≝ tmek demeyebilecek/⊰ tmek
 SFX ≝ tmek demeyebilecek tmek
 SFX ≝ tmek debilir/⊭ tmek
 SFX ≝ tmek debilir tmek
@@ -32948,6 +33317,7 @@ SFX ≝ tmek debilenyle tmek
 SFX ≝ tmek debileceklere tmek
 SFX ≝ tmek debileceklerde tmek
 SFX ≝ tmek debileceklerden tmek
+SFX ≝ tmek debileceklerle tmek
 SFX ≝ tmek debilecekleriyle tmek
 SFX ≝ tmek debilerek tmek
 SFX ≝ tmek debilip tmek
@@ -33247,6 +33617,7 @@ SFX ≝ tmek dülebilir/⊭ tmek
 SFX ≝ tmek dülebilir tmek
 SFX ≝ tmek dülebiliyor tmek
 SFX ≝ tmek dülebildi tmek
+SFX ≝ tmek dülebilecek/⊰ tmek
 SFX ≝ tmek dülebilecek tmek
 SFX ≝ tmek dülebilmesi/⊶ tmek
 SFX ≝ tmek dülebilmesi tmek
@@ -33267,6 +33638,7 @@ SFX ≝ tmek dülemez/⊭ tmek
 SFX ≝ tmek dülemez tmek
 SFX ≝ tmek dülemiyor tmek
 SFX ≝ tmek dülemedi tmek
+SFX ≝ tmek dülemeyecek/⊰ tmek
 SFX ≝ tmek dülemeyecek tmek
 SFX ≝ tmek dülememesi/⊶ tmek
 SFX ≝ tmek dülememesi tmek
@@ -33274,7 +33646,7 @@ SFX ≝ tmek dülemediği/⊶ tmek
 SFX ≝ tmek dülemediği tmek
 SFX ≝ tmek dülemeyen tmek
 
-SFX ≞ Y 1451
+SFX ≞ Y 1456
 SFX ≞ mak uyor/⊮ mak
 SFX ≞ mak uyorken mak
 SFX ≞ mak uyor mak
@@ -33937,6 +34309,7 @@ SFX ≞ mak mayabilirler mak
 SFX ≞ mak mayabiliyor mak
 SFX ≞ mak mayabiliyoruz mak
 SFX ≞ mak mayabiliyorlar mak
+SFX ≞ mak mayabilecek/⊰ mak
 SFX ≞ mak mayabilecek mak
 SFX ≞ mak mayabileceği/⊶ mak
 SFX ≞ mak mayabileceği mak
@@ -34188,6 +34561,7 @@ SFX ≞ mak amayabilirler mak
 SFX ≞ mak amayabiliyor mak
 SFX ≞ mak amayabileceği/⊶ mak
 SFX ≞ mak amayabileceği mak
+SFX ≞ mak amayabilecek/⊰ mak
 SFX ≞ mak amayabilecek mak
 SFX ≞ mak abilir/⊭ mak
 SFX ≞ mak abilir mak
@@ -34398,6 +34772,7 @@ SFX ≞ mak abilenyle mak
 SFX ≞ mak abileceklere mak
 SFX ≞ mak abileceklerde mak
 SFX ≞ mak abileceklerden mak
+SFX ≞ mak abileceklerle mak
 SFX ≞ mak abilecekleriyle mak
 SFX ≞ mak abilerek mak
 SFX ≞ mak abilip mak
@@ -34697,6 +35072,7 @@ SFX ≞ mak ulabilir/⊭ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulabilir [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulabiliyor [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulabildi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
+SFX ≞ mak ulabilecek/⊰ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulabilecek [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulabilmesi/⊶ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulabilmesi [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
@@ -34717,6 +35093,7 @@ SFX ≞ mak ulamaz/⊬ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulamaz [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulamıyor [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulamadı [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
+SFX ≞ mak ulamayacak/≴ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulamayacak [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulamaması/⊵ [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak ulamaması [^lAEIOUaeiouÂÎÖÛÜâîöûüİı]mak
@@ -34727,7 +35104,7 @@ SFX ≞ mak ayım [^AEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak asın [^AEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 SFX ≞ mak alım [^AEIOUaeiouÂÎÖÛÜâîöûüİı]mak
 
-SFX ≟ Y 1468
+SFX ≟ Y 1471
 SFX ≟ amak uyor/⊮ amak
 SFX ≟ amak uyorken amak
 SFX ≟ amak uyor amak
@@ -35538,6 +35915,7 @@ SFX ≟ mak mayabilirler mak
 SFX ≟ mak mayabiliyor mak
 SFX ≟ mak mayabiliyoruz mak
 SFX ≟ mak mayabiliyorlar mak
+SFX ≟ mak mayabilecek/⊰ mak
 SFX ≟ mak mayabilecek mak
 SFX ≟ mak mayabileceği/⊶ mak
 SFX ≟ mak mayabileceği mak
@@ -35789,6 +36167,7 @@ SFX ≟ mak yamayabilirler mak
 SFX ≟ mak yamayabiliyor mak
 SFX ≟ mak yamayabileceği/⊶ mak
 SFX ≟ mak yamayabileceği mak
+SFX ≟ mak yamayabilecek/⊰ mak
 SFX ≟ mak yamayabilecek mak
 SFX ≟ mak yabilir/⊭ mak
 SFX ≟ mak yabilir mak
@@ -35999,6 +36378,7 @@ SFX ≟ mak yabilenyle mak
 SFX ≟ mak yabileceklere mak
 SFX ≟ mak yabileceklerde mak
 SFX ≟ mak yabileceklerden mak
+SFX ≟ mak yabileceklerle mak
 SFX ≟ mak yabilecekleriyle mak
 SFX ≟ mak yabilerek mak
 SFX ≟ mak yabilip mak
@@ -36197,7 +36577,7 @@ SFX ≟ mak yuversin umak
 SFX ≟ mak yuverin umak
 SFX ≟ mak yuveriniz umak
 
-SFX ≠ Y 1261
+SFX ≠ Y 1264
 SFX ≠ emek iyor/⊮ [dy]emek
 SFX ≠ emek iyorken [dy]emek
 SFX ≠ emek iyor [dy]emek
@@ -36834,6 +37214,7 @@ SFX ≠ mek meyebilirler mek
 SFX ≠ mek meyebiliyor mek
 SFX ≠ mek meyebiliyoruz mek
 SFX ≠ mek meyebiliyorlar mek
+SFX ≠ mek meyebilecek/⊰ mek
 SFX ≠ mek meyebilecek mek
 SFX ≠ mek meyebileceği/⊶ mek
 SFX ≠ mek meyebileceği mek
@@ -37085,6 +37466,7 @@ SFX ≠ emek iyemeyebilirler [dy]emek
 SFX ≠ emek iyemeyebiliyor [dy]emek
 SFX ≠ emek iyemeyebileceği/⊶ [dy]emek
 SFX ≠ emek iyemeyebileceği [dy]emek
+SFX ≠ emek iyemeyebilecek/⊰ [dy]emek
 SFX ≠ emek iyemeyebilecek [dy]emek
 SFX ≠ emek iyebilir/⊭ [dy]emek
 SFX ≠ emek iyebilir [dy]emek
@@ -37295,6 +37677,7 @@ SFX ≠ emek iyebilenyle [dy]emek
 SFX ≠ emek iyebileceklere [dy]emek
 SFX ≠ emek iyebileceklerde [dy]emek
 SFX ≠ emek iyebileceklerden [dy]emek
+SFX ≠ emek iyebileceklerle [dy]emek
 SFX ≠ emek iyebilecekleriyle [dy]emek
 SFX ≠ emek iyebilerek [dy]emek
 SFX ≠ emek iyebilip [dy]emek
@@ -37879,7 +38262,7 @@ SFX ≯ 0 nünkiydi .
 SFX ≯ 0 nünkiymiş .
 SFX ≯ 0 nünkiyken .
 
-SFX ≴ Y 24
+SFX ≴ Y 80
 SFX ≴ 0 tı .
 SFX ≴ 0 tım .
 SFX ≴ 0 tın .
@@ -37904,6 +38287,62 @@ SFX ≴ 0 larmış .
 SFX ≴ 0 lardı .
 SFX ≴ 0 larsa .
 SFX ≴ 0 ken .
+SFX ≴ 0 lar .
+SFX ≴ 0 lara .
+SFX ≴ 0 ları .
+SFX ≴ 0 larda .
+SFX ≴ 0 lardan .
+SFX ≴ 0 ların .
+SFX ≴ 0 larla .
+SFX ≴ 0 larıyla .
+SFX ≴ 0 lardaki .
+SFX ≴ 0 lardakiler .
+SFX ≴ 0 lardakini .
+SFX ≴ 0 lardakine .
+SFX ≴ 0 lardakinde .
+SFX ≴ 0 lardakinden .
+SFX ≴ 0 lardakinin .
+SFX ≴ 0 lardakiyle .
+SFX ≴ 0 lardır .
+SFX ≴ 0 lardandı .
+SFX ≴ 0 lardandır .
+SFX ≴ 0 lardaydı .
+SFX ≴ 0 lardaymış .
+SFX ≴ 0 lardaysa .
+SFX ≴ k ğa k
+SFX ≴ k ğı k
+SFX ≴ k ğın k
+SFX ≴ 0 ta k
+SFX ≴ 0 tan k
+SFX ≴ 0 la k
+SFX ≴ 0 taki k
+SFX ≴ 0 takiler k
+SFX ≴ 0 takini k
+SFX ≴ 0 takine k
+SFX ≴ 0 takinde k
+SFX ≴ 0 takinden k
+SFX ≴ 0 takinin k
+SFX ≴ 0 takiyle k
+SFX ≴ 0 taydı k
+SFX ≴ 0 taymış k
+SFX ≴ 0 taysa k
+SFX ≴ 0 a ş
+SFX ≴ 0 ı ş
+SFX ≴ 0 ın ş
+SFX ≴ 0 ta ş
+SFX ≴ 0 tan ş
+SFX ≴ 0 la ş
+SFX ≴ 0 taki ş
+SFX ≴ 0 takiler ş
+SFX ≴ 0 takini ş
+SFX ≴ 0 takine ş
+SFX ≴ 0 takinde ş
+SFX ≴ 0 takinden ş
+SFX ≴ 0 takinin ş
+SFX ≴ 0 takiyle ş
+SFX ≴ 0 taydı ş
+SFX ≴ 0 taymış ş
+SFX ≴ 0 taysa ş
 
 SFX ≽ Y 24
 SFX ≽ 0 im [eiîaâEİÎAÂ][^aeıioöuüâîûAEIİOÖUÜÂÎÛ]
@@ -44080,7 +44519,7 @@ SFX ⊯ 0 lerdi .
 SFX ⊯ 0 lerse .
 SFX ⊯ 0 lerken .
 
-SFX ⊰ Y 24
+SFX ⊰ Y 80
 SFX ⊰ 0 ti .
 SFX ⊰ 0 tim .
 SFX ⊰ 0 tin .
@@ -44105,8 +44544,64 @@ SFX ⊰ 0 lermiş .
 SFX ⊰ 0 lerdi .
 SFX ⊰ 0 lerse .
 SFX ⊰ 0 ken .
+SFX ⊰ 0 ler .
+SFX ⊰ 0 lere .
+SFX ⊰ 0 leri .
+SFX ⊰ 0 lerde .
+SFX ⊰ 0 lerden .
+SFX ⊰ 0 lerin .
+SFX ⊰ 0 lerle .
+SFX ⊰ 0 leriyle .
+SFX ⊰ 0 lerdeki .
+SFX ⊰ 0 lerdekiler .
+SFX ⊰ 0 lerdekini .
+SFX ⊰ 0 lerdekine .
+SFX ⊰ 0 lerdekinde .
+SFX ⊰ 0 lerdekinden .
+SFX ⊰ 0 lerdekinin .
+SFX ⊰ 0 lerdekiyle .
+SFX ⊰ 0 lerdir .
+SFX ⊰ 0 lerdendi .
+SFX ⊰ 0 lerdendir .
+SFX ⊰ 0 lerdeydi .
+SFX ⊰ 0 lerdeymiş .
+SFX ⊰ 0 lerdeyse .
+SFX ⊰ k ğe k
+SFX ⊰ k ği k
+SFX ⊰ k ğin k
+SFX ⊰ 0 te k
+SFX ⊰ 0 ten k
+SFX ⊰ 0 le k
+SFX ⊰ 0 teki k
+SFX ⊰ 0 tekiler k
+SFX ⊰ 0 tekini k
+SFX ⊰ 0 tekine k
+SFX ⊰ 0 tekinde k
+SFX ⊰ 0 tekinden k
+SFX ⊰ 0 tekinin k
+SFX ⊰ 0 tekiyle k
+SFX ⊰ 0 teydi k
+SFX ⊰ 0 teymiş k
+SFX ⊰ 0 teyse k
+SFX ⊰ 0 e ş
+SFX ⊰ 0 i ş
+SFX ⊰ 0 in ş
+SFX ⊰ 0 te ş
+SFX ⊰ 0 ten ş
+SFX ⊰ 0 le ş
+SFX ⊰ 0 teki ş
+SFX ⊰ 0 tekiler ş
+SFX ⊰ 0 tekini ş
+SFX ⊰ 0 tekine ş
+SFX ⊰ 0 tekinde ş
+SFX ⊰ 0 tekinden ş
+SFX ⊰ 0 tekinin ş
+SFX ⊰ 0 tekiyle ş
+SFX ⊰ 0 teydi ş
+SFX ⊰ 0 teymiş ş
+SFX ⊰ 0 teyse ş
 
-SFX ⊱ Y 32
+SFX ⊱ Y 71
 SFX ⊱ 0 tu .
 SFX ⊱ 0 tum .
 SFX ⊱ 0 tun .
@@ -44139,8 +44634,47 @@ SFX ⊱ 0 larmış .
 SFX ⊱ 0 lardı .
 SFX ⊱ 0 larsa .
 SFX ⊱ 0 ken .
+SFX ⊱ 0 lar .
+SFX ⊱ 0 lara .
+SFX ⊱ 0 ları .
+SFX ⊱ 0 larda .
+SFX ⊱ 0 lardan .
+SFX ⊱ 0 ların .
+SFX ⊱ 0 larla .
+SFX ⊱ 0 larıyla .
+SFX ⊱ 0 lardaki .
+SFX ⊱ 0 lardakiler .
+SFX ⊱ 0 lardakini .
+SFX ⊱ 0 lardakine .
+SFX ⊱ 0 lardakinde .
+SFX ⊱ 0 lardakinden .
+SFX ⊱ 0 lardakinin .
+SFX ⊱ 0 lardakiyle .
+SFX ⊱ 0 lardır .
+SFX ⊱ 0 lardandı .
+SFX ⊱ 0 lardandır .
+SFX ⊱ 0 lardaydı .
+SFX ⊱ 0 lardaymış .
+SFX ⊱ 0 lardaysa .
+SFX ⊱ 0 a ş
+SFX ⊱ 0 u ş
+SFX ⊱ 0 un ş
+SFX ⊱ 0 ta ş
+SFX ⊱ 0 tan ş
+SFX ⊱ 0 la ş
+SFX ⊱ 0 taki ş
+SFX ⊱ 0 takiler ş
+SFX ⊱ 0 takini ş
+SFX ⊱ 0 takine ş
+SFX ⊱ 0 takinde ş
+SFX ⊱ 0 takinden ş
+SFX ⊱ 0 takinin ş
+SFX ⊱ 0 takiyle ş
+SFX ⊱ 0 taydı ş
+SFX ⊱ 0 taymış ş
+SFX ⊱ 0 taysa ş
 
-SFX ⊲ Y 32
+SFX ⊲ Y 71
 SFX ⊲ 0 tü .
 SFX ⊲ 0 tüm .
 SFX ⊲ 0 tün .
@@ -44173,6 +44707,45 @@ SFX ⊲ 0 lermiş .
 SFX ⊲ 0 lerdi .
 SFX ⊲ 0 lerse .
 SFX ⊲ 0 ken .
+SFX ⊲ 0 ler .
+SFX ⊲ 0 lere .
+SFX ⊲ 0 leri .
+SFX ⊲ 0 lerde .
+SFX ⊲ 0 lerden .
+SFX ⊲ 0 lerin .
+SFX ⊲ 0 lerle .
+SFX ⊲ 0 leriyle .
+SFX ⊲ 0 lerdeki .
+SFX ⊲ 0 lerdekiler .
+SFX ⊲ 0 lerdekini .
+SFX ⊲ 0 lerdekine .
+SFX ⊲ 0 lerdekinde .
+SFX ⊲ 0 lerdekinden .
+SFX ⊲ 0 lerdekinin .
+SFX ⊲ 0 lerdekiyle .
+SFX ⊲ 0 lerdir .
+SFX ⊲ 0 lerdendi .
+SFX ⊲ 0 lerdendir .
+SFX ⊲ 0 lerdeydi .
+SFX ⊲ 0 lerdeymiş .
+SFX ⊲ 0 lerdeyse .
+SFX ⊲ 0 e ş
+SFX ⊲ 0 ü ş
+SFX ⊲ 0 ün ş
+SFX ⊲ 0 te ş
+SFX ⊲ 0 ten ş
+SFX ⊲ 0 le ş
+SFX ⊲ 0 teki ş
+SFX ⊲ 0 tekiler ş
+SFX ⊲ 0 tekini ş
+SFX ⊲ 0 tekine ş
+SFX ⊲ 0 tekinde ş
+SFX ⊲ 0 tekinden ş
+SFX ⊲ 0 tekinin ş
+SFX ⊲ 0 tekiyle ş
+SFX ⊲ 0 teydi ş
+SFX ⊲ 0 teymiş ş
+SFX ⊲ 0 teyse ş
 
 SFX ⊳ Y 24
 SFX ⊳ 0 ydı .

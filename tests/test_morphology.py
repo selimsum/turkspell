@@ -1184,6 +1184,42 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         acc_inv, _ = check_words(invalid_words)
         self.assertEqual(acc_inv, [], f"Step 13 illegal forms leaked: {acc_inv}")
 
+    def test_substantivized_participle_cases(self):
+        """Verifies substantivized -acak/-ecek and -mış/-miş/-muş/-müş participle plural and singular inflections."""
+        valid = [
+            # Plural substantivized future participles (-acaklar / -ecekler + cases & -ki)
+            "yapılacak", "yapılacaklar", "yapılacaklara", "yapılacakları", "yapılacaklarda",
+            "yapılacaklardan", "yapılacakların", "yapılacaklarla", "yapılacaklarıyla",
+            "yapılacaklardaki", "yapılacaklardakiler", "yapılacaklardandır",
+            "yapacaklarla", "edeceklerle", "gideceklerle", "bekleneceklerle", "kovalanacaklarla",
+            "görüleceklerle", "yapılmayacaklarla", "yapmayacaklarla", "olmayacaklarla",
+            "yapabileceklerle", "yapılabileceklerle", "edebileceklerle", "yapamayacaklarla",
+            "edemeyeceklerle", "yapılamayacaklarla", "yapmayabileceklerle", "yapamayabileceklerle",
+            # Singular substantivized future participles (k -> ğ voicing and t devoicing)
+            "yapılacağa", "yapılacağı", "yapılacakta", "yapılacaktan", "yapılacağın", "yapılacakla",
+            "yapılacaktaki", "yapılacaktakiler", "yapılacaktaysa",
+            "edeceğe", "edecekte", "edecekten", "edecekle",
+            "gideceğe", "gidecekte", "gidecekten", "görüleceğe", "yapabileceğe", "yapılmayacağa",
+            # Substantivized -mış/-miş/-muş/-müş participles across stem & aspect classes
+            "yapılmışlarla", "yapılmışla", "yapılmışa", "yapılmışta", "yapılmıştan",
+            "edilmişlerle", "edilmişle", "edilmişe", "edilmişte", "edilmişten",
+            "okunmuşlarla", "okunmuşla", "okunmuşa", "okunmuşta", "okunmuştan", "okunmuştaydı",
+            "görülmüşlerle", "görülmüşle", "görülmüşe", "görülmüşte", "görülmüşten", "görülmüşteydi",
+            "büyümüşlerle", "uyumuşlarla", "yapmamışlarla", "yapamamışlarla", "yapabilmişlerle",
+        ]
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Valid substantivized participle forms failing: {rejected}")
+
+        invalid = [
+            "yapılacaka", "yapılacakı", "yapılacakın", "yapılacakda", "yapılacakdan",
+            "yapılacaktaydu", "okunmuştaydu", "görülmüşteydü", "okunmuşlaru", "görülmüşlerü",
+            "yapılacakler", "yapılacaklerla", "edeceklarla", "edeceka",
+            "yapılmışlaru", "yapılmışe", "yapılmışte", "yapılacağda",
+            "alılacaklarla", "debileceklerle", "yebileceklerle",
+        ]
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Illegal substantivized participle forms leaked: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()
