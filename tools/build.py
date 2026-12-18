@@ -1027,7 +1027,7 @@ def _root_proper_flags(head: str, existing_flags: str) -> str:
     return clean_fl
 
 
-def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig, bilim_sanat_lexicon=None, bilim_sanat_words=None, modern_lexicon=None, modern_words_all=None, modern_words_tdk=None, lower_common_authority=None, upper_only_authority=None, profile="tdk", raw_lines=None):
+def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig, custom_names, custom_names_orig, bilim_sanat_lexicon=None, bilim_sanat_words=None, modern_lexicon=None, modern_words_all=None, modern_words_tdk=None, lower_common_authority=None, upper_only_authority=None, profile="tdk", raw_lines=None, aff_content=None, prune_multiword=False):
     print(f"Sanitizing .dic file for profile [{profile}]...")
     lower_common_authority = lower_common_authority or set()
     upper_only_authority = upper_only_authority or {}
@@ -1774,16 +1774,49 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
     valid_dic_flags = (set(UTF8_TO_LONG.keys()) - DEAD_FLAG_CHARS - {
         LONG_TO_UTF8[f] for f in ('u1', 'u2', 'u3', 'u4', 'uC', 'uI', 'uL', 'uN', 'uP', 'uQ', 'uR', 'uY') if f in LONG_TO_UTF8
     }) | _SPECIAL_EXTRA_CHARS
+
+    rep_keep_multi = set()
+    custom_multi_exact = set()
+    custom_multi_folded = set()
+    if prune_multiword:
+        rep_multi_targets = {
+            rhs.replace("_", " ")
+            for rhs in re.findall(r'^REP\s+\S+\s+(\S+)\s*$', aff_content or "", re.MULTILINE)
+            if "_" in rhs
+        }
+        single_heads = {h for h in merged_heads if " " not in h}
+        rep_keep_multi = {
+            h for h in rep_multi_targets
+            if h in merged_heads and any(t not in single_heads for t in h.split())
+        }
+        custom_multi_exact = {w for w in (custom_names_orig | custom_abbrevs_orig) if " " in w}
+        custom_multi_folded = {tr_lower(w) for w in custom_multi_exact}
+
+    pruned_multiword = 0
+    kept_custom_multi = 0
+    kept_rep_multi = 0
     deduped_entries = []
     for h in sorted(merged_heads.keys()):
         fl_set = merged_heads[h] & valid_dic_flags
+        if prune_multiword and " " in h:
+            if h in rep_keep_multi:
+                kept_rep_multi += 1
+            elif h in custom_multi_exact or tr_lower(h) in custom_multi_folded:
+                kept_custom_multi += 1
+                if NS_FLAG and "X" not in fl_set:
+                    fl_set.add(NS_FLAG)
+            else:
+                pruned_multiword += 1
+                continue
         if h in ("co", "Co"):
             fl_set.discard(_CK_CHAR)
-        if NS_FLAG and h in globals().get("NOSUGGEST_EXACT_HEADS", set()) and "X" not in fl_set:
+        if NS_FLAG and h in globals().get("NOSUGGEST_EXACT_HEADS", set()) and h not in rep_keep_multi and "X" not in fl_set:
             fl_set.add(NS_FLAG)
         fl_combined = "".join(sorted(fl_set))
         deduped_entries.append(f"{h}/{fl_combined}" if fl_combined else h)
 
+    if prune_multiword:
+        print(f"  Pruned {pruned_multiword:,} compositional/non-custom multi-word entries (kept {kept_custom_multi:,} custom [NoSuggest] + {kept_rep_multi:,} REP-backing).")
     print(f"  Clean entries before dedup: {len(clean_entries):,} -> after dedup: {len(deduped_entries):,}")
     return deduped_entries
 
@@ -1837,7 +1870,7 @@ def compile_v06(deploy_profile="universal", compile_base=False, skip_tests=False
             bilim_sanat_lexicon=bilim_sanat_lexicon, bilim_sanat_words=bilim_sanat_words,
             modern_lexicon=modern_lexicon, modern_words_all=modern_words_all, modern_words_tdk=modern_words_tdk,
             lower_common_authority=lower_common_authority, upper_only_authority=upper_only_authority,
-            profile=prof, raw_lines=base_lines
+            profile=prof, raw_lines=base_lines, aff_content=aff_content, prune_multiword=True
         )
         dic_out = prof_dir / "tr.dic"
         with open(dic_out, "w", encoding="utf-8") as f:

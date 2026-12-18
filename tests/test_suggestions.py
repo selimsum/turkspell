@@ -598,5 +598,34 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_step15_multiword_pruning_and_joined_compound_splits(self):
+        """Step 15: multi-word pruning preserves REP splits while guarded joined-compound REPs rank cleanly."""
+        test_pairs = [
+            # Joined-compound splits recovered by Step 15 REPs
+            ("herneyse", "her neyse", 1),
+            ("herhangibir", "herhangi bir", 1),
+            ("anamuhalefet", "ana muhalefet", 1),
+            ("birsürü", "bir sürü", 1),
+            ("kremşanti", "krem şanti", 1),
+            ("birtane", "bir tane", 1),
+            ("dişhekimi", "diş hekimi", 1),
+            ("anaakım", "ana akım", 1),
+            ("allahaşkına", "allah aşkına", 1),
+            ("yaşgünü", "yaş günü", 1),
+            ("özbakım", "öz bakım", 1),
+            ("busefer", "bu sefer", 1),
+            ("sıksık", "sık sık", 1),
+            ("omuzomuza", "omuz omuza", 1),
+            ("dahada", "daha da", 1),
+            ("arkaplan", "arka plan", 1),
+            ("evsahibi", "ev sahibi", 1),
+            # Edit-1 single-word place name Enez may rank 1 ahead of split
+            ("enaz", "en az", 2),
+            # Proper-noun & 1-char diacritic guards must not be hijacked
+            ("akyazılı", "Akyazılı", 2 if is_tdk_profile() else 1),
+            ("taki", "takı", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
 if __name__ == "__main__":
     unittest.main()
