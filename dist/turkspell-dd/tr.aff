@@ -3,6 +3,7 @@ SET UTF-8
 FLAG UTF-8
 NOSUGGEST ∰
 KEEPCASE ∥
+FORBIDDENWORD ⋌
 NEEDAFFIX X
 LANG tr
 NOSPLITSUGS
@@ -33,7 +34,7 @@ MAP '’‘
 MAXDIFF 10
 MAXNGRAMSUGS 8
 
-REP 8538
+REP 8549
 REP sından$ 'sından
 REP sinden$ 'sinden
 REP sundan$ 'sundan
@@ -6628,6 +6629,17 @@ REP ^yazyağmuru$ yaz_yağmuru
 REP ^yeniyazı$ yeni_yazı
 REP ^yolayrımı$ yol_ayrımı
 REP ^özelkalem$ özel_kalem
+REP T.C.' T.C.
+REP Dr.' Dr.
+REP Prof.' Prof.
+REP Doç.' Doç.
+REP yy.' yy.
+REP a.g.e.' a.g.e.
+REP vb.' vb.
+REP vs.' vs.
+REP Alm.' Alm.
+REP İng.' İng.
+REP Av.' Av.
 REP dâhilî dahili
 REP hâkî haki
 REP î i

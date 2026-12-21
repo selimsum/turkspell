@@ -627,5 +627,28 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_step17_proper_and_dotted_abbrev_suggestions(self):
+        """Step 17B: dotted-abbrev false apostrophes & lowercase-clone hijacks rank gold at Top-1 (Top-2 where Hunspell twowords/capchars precedes REP)."""
+        test_pairs = [
+            ("Dr.'a", "Dr.a", 1),
+            ("yy.'da", "yy.da", 1),
+            ("a.g.e.'de", "a.g.e.de", 1),
+            ("ATMda", "ATM'da", 1),
+            ("ATMde", "ATM'de", 1),
+            ("iPadda", "iPad'da", 1),
+            ("iCloudda", "iCloud'da", 1),
+            ("BMWda", "BMW'da", 1),
+            # Hunspell 1.7.0 twowords/capchars runs before REP (lowercase TDK words exist for NATO/TÜFE/MOBESE, T. splits T.C.)
+            ("T.C.'de", "T.C.de", 2),
+            ("NATOya", "NATO'ya", 2),
+            ("TÜFEde", "TÜFE'de", 2),
+            ("MOBESEde", "MOBESE'de", 2),
+            # Forbidden ALL-CAPS dotted abbreviations suggest lowercase Top-1
+            ("BKZ.", "bkz.", 1),
+            ("ÇEV.", "çev.", 1),
+            ("SF.", "sf.", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
 if __name__ == "__main__":
     unittest.main()

@@ -52,6 +52,9 @@ NUMERAL_FLAGS = [
 # Acronym/unit apostrophe-inflection flags for plural & derivational suffixes (e.g. ABD'li, KDV'siz, TL'lik)
 ACRONYM_DERIV_FLAGS = ["aBC", "aOC", "aFC", "aUC"]
 
+# Special Hunspell control flags (appended at end to preserve frozen codepoints)
+FORBIDDEN_FLAGS = ["FB"]
+
 # Map each flag to a unique Mathematical Operator codepoint starting at \u2200 (8704)
 LONG_TO_UTF8 = {}
 for idx, flag in enumerate(ALL_FLAGS):
@@ -69,6 +72,9 @@ for idx, flag in enumerate(NUMERAL_FLAGS):
 _offset_acro = _offset_num + len(NUMERAL_FLAGS)
 for idx, flag in enumerate(ACRONYM_DERIV_FLAGS):
     LONG_TO_UTF8[flag] = chr(8704 + _offset_acro + idx)
+_offset_fb = _offset_acro + len(ACRONYM_DERIV_FLAGS)
+for idx, flag in enumerate(FORBIDDEN_FLAGS):
+    LONG_TO_UTF8[flag] = chr(8704 + _offset_fb + idx)
 
 # Override NE to ASCII 'X' to guarantee correct NEEDAFFIX parsing by Hunspell
 LONG_TO_UTF8["NE"] = "X"

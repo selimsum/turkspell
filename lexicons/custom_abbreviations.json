@@ -360,6 +360,13 @@
     "attributes": []
   },
   {
+    "lemma": "ABC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ABD",
     "pos": "ProperNoun",
     "attributes": []
@@ -380,9 +387,23 @@
     "attributes": []
   },
   {
+    "lemma": "ABTTF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ABÖ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ACM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ACU",
@@ -400,6 +421,13 @@
     "attributes": []
   },
   {
+    "lemma": "ADC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ADD",
     "pos": "ProperNoun",
     "attributes": [
@@ -412,14 +440,42 @@
     "attributes": []
   },
   {
+    "lemma": "ADHD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ADKF",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
+    "lemma": "ADP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ADR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ADSL",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ADX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ADYÜ",
@@ -624,17 +680,7 @@
     ]
   },
   {
-    "lemma": "AESOB'a",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "AET",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "AET'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -709,6 +755,20 @@
     ]
   },
   {
+    "lemma": "AGÜ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AGİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "AGİK",
     "pos": "ProperNoun",
     "attributes": []
@@ -717,6 +777,13 @@
     "lemma": "AGİT",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "AHBAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "AI",
@@ -889,6 +956,13 @@
   },
   {
     "lemma": "AIP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AIPAC",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -1100,7 +1174,28 @@
     "attributes": []
   },
   {
+    "lemma": "AKEL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "AKKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKKM",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -1112,6 +1207,13 @@
     "attributes": []
   },
   {
+    "lemma": "AKOM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "AKP",
     "pos": "ProperNoun",
     "attributes": []
@@ -1120,6 +1222,27 @@
     "lemma": "AKPM",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "AKSA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKTAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AKTS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "AKUT",
@@ -1137,6 +1260,13 @@
     "attributes": []
   },
   {
+    "lemma": "AKİB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ALADI",
     "pos": "ProperNoun",
     "attributes": []
@@ -1147,9 +1277,35 @@
     "attributes": []
   },
   {
+    "lemma": "ALS",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "ALTSO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AMATEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "AMB",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "AMC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "AMEX",
@@ -1162,9 +1318,23 @@
     "attributes": []
   },
   {
+    "lemma": "AMG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "AMK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "AMP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ANAM",
@@ -1182,6 +1352,27 @@
     "lemma": "ANAÜ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ANF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ANHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ANKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ANT",
@@ -1306,11 +1497,6 @@
     ]
   },
   {
-    "lemma": "AOSB'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "AOSM",
     "pos": "ProperNoun",
     "attributes": [
@@ -1337,27 +1523,7 @@
     "attributes": []
   },
   {
-    "lemma": "AOÇ'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "AOÇ'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "AP",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "AP'deki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "AP'ler",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -1525,16 +1691,6 @@
     "attributes": []
   },
   {
-    "lemma": "API'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "API'ı",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "APIC",
     "pos": "ProperNoun",
     "attributes": [
@@ -1568,11 +1724,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "APK'yı",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "APL",
@@ -1829,9 +1980,30 @@
     "attributes": []
   },
   {
+    "lemma": "ARM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ASAL",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ASALA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ASAT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ASEAN",
@@ -1849,9 +2021,23 @@
     "attributes": []
   },
   {
+    "lemma": "ASIC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ASK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ASKF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ASKİ",
@@ -1872,6 +2058,13 @@
     "lemma": "ASTB",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ASUS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ASÜ",
@@ -1923,9 +2116,7 @@
   {
     "lemma": "ATM",
     "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
+    "attributes": []
   },
   {
     "lemma": "ATO",
@@ -1934,6 +2125,20 @@
   },
   {
     "lemma": "ATP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ATS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ATSO",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -2019,6 +2224,20 @@
   },
   {
     "lemma": "AUX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AVAX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "AVEA",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -2166,6 +2385,13 @@
     "attributes": []
   },
   {
+    "lemma": "AYT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "AYİM",
     "pos": "ProperNoun",
     "attributes": []
@@ -2222,6 +2448,11 @@
   },
   {
     "lemma": "Ar.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Arap.",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -2317,16 +2548,6 @@
     "attributes": []
   },
   {
-    "lemma": "AÖF'te",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "AÖF'ten",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "AÖK",
     "pos": "ProperNoun",
     "attributes": [
@@ -2339,11 +2560,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "AÖL'de",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "AÖO",
@@ -2459,6 +2675,13 @@
     ]
   },
   {
+    "lemma": "AİDS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "AİFD",
     "pos": "ProperNoun",
     "attributes": [
@@ -2497,17 +2720,7 @@
     "attributes": []
   },
   {
-    "lemma": "AİHM'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "AİHS",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "AİHS'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -2707,6 +2920,13 @@
     ]
   },
   {
+    "lemma": "BAKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "BAKB",
     "pos": "ProperNoun",
     "attributes": []
@@ -2764,6 +2984,20 @@
     "lemma": "BASAGM",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "BASF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BASKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "BAT",
@@ -2981,16 +3215,6 @@
     ]
   },
   {
-    "lemma": "BBP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BBP'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BBR",
     "pos": "ProperNoun",
     "attributes": [
@@ -3143,6 +3367,13 @@
     "attributes": []
   },
   {
+    "lemma": "BCH",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "BCI",
     "pos": "ProperNoun",
     "attributes": [
@@ -3230,11 +3461,6 @@
     "attributes": []
   },
   {
-    "lemma": "BD'li",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BDA",
     "pos": "ProperNoun",
     "attributes": [
@@ -3257,21 +3483,6 @@
   },
   {
     "lemma": "BDDK",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDDK'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDDK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDDK'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -3367,41 +3578,6 @@
     ]
   },
   {
-    "lemma": "BDP'Lİ",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDP'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDP'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDP'dir",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDP'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDP'yle",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BDR",
     "pos": "ProperNoun",
     "attributes": [
@@ -3429,11 +3605,6 @@
   },
   {
     "lemma": "BDT",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BDT'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -3514,6 +3685,13 @@
   },
   {
     "lemma": "BEA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BEDAŞ",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -3780,6 +3958,13 @@
     ]
   },
   {
+    "lemma": "BGB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "BI",
     "pos": "ProperNoun",
     "attributes": [
@@ -3885,11 +4070,6 @@
     ]
   },
   {
-    "lemma": "BIM'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BIMAS",
     "pos": "ProperNoun",
     "attributes": [
@@ -3981,16 +4161,6 @@
     ]
   },
   {
-    "lemma": "BIOS'ta",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BIOS'tan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BIOSIS",
     "pos": "ProperNoun",
     "attributes": [
@@ -4043,26 +4213,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "BIST'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BIST'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BIST'te",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BIST'teki",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "BISTECH",
@@ -4163,12 +4313,14 @@
     ]
   },
   {
-    "lemma": "BM",
+    "lemma": "BKM",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
-    "lemma": "BM'ye",
+    "lemma": "BM",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -4211,16 +4363,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "BMC'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BMC'yi",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "BMD",
@@ -4275,36 +4417,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "BMGK'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BMGK'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BMGK'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BMGK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BMGK'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BMGK'yı",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "BMGS",
@@ -4370,21 +4482,11 @@
     ]
   },
   {
-    "lemma": "BMM'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BMMYK",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "BMMYK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "BMO",
@@ -4517,6 +4619,13 @@
     ]
   },
   {
+    "lemma": "BNB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "BNC",
     "pos": "ProperNoun",
     "attributes": [
@@ -4529,11 +4638,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "BND'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "BNEF",
@@ -4730,6 +4834,13 @@
     ]
   },
   {
+    "lemma": "BOP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "BOREN",
     "pos": "ProperNoun",
     "attributes": []
@@ -4773,11 +4884,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "BPA'ya",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "BPAP",
@@ -5067,11 +5173,6 @@
     ]
   },
   {
-    "lemma": "BRICS'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BRIO",
     "pos": "ProperNoun",
     "attributes": [
@@ -5168,11 +5269,6 @@
     "attributes": []
   },
   {
-    "lemma": "BRT'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BRTK",
     "pos": "ProperNoun",
     "attributes": [
@@ -5222,9 +5318,30 @@
     ]
   },
   {
+    "lemma": "BSC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "BSEC",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "BSH",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BSMV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "BSTDB",
@@ -5258,11 +5375,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "BTC'lik",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "BTCB",
@@ -5371,11 +5483,6 @@
     "attributes": []
   },
   {
-    "lemma": "BTK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BTL",
     "pos": "ProperNoun",
     "attributes": [
@@ -5438,6 +5545,13 @@
   },
   {
     "lemma": "BTS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BTSO",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -5526,11 +5640,6 @@
     ]
   },
   {
-    "lemma": "BTÖ'nün",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "BTÜ",
     "pos": "ProperNoun",
     "attributes": []
@@ -5553,6 +5662,20 @@
     "lemma": "BUE",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "BUSD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BUSKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "BV",
@@ -5904,6 +6027,11 @@
     "attributes": []
   },
   {
+    "lemma": "Blv.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Bn.",
     "pos": "ProperNoun",
     "attributes": []
@@ -5959,11 +6087,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "BÇG'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "BÇS",
@@ -6087,7 +6210,35 @@
     "attributes": []
   },
   {
+    "lemma": "BİLSEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BİMER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "BİO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BİP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "BİST",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -6106,21 +6257,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "BŞB'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BŞB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "BŞB'yi",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "BŞEÜ",
@@ -6259,6 +6395,13 @@
   },
   {
     "lemma": "CAG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CAGR",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -6436,7 +6579,35 @@
     ]
   },
   {
+    "lemma": "CBC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "CBD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CBDC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CBOE",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CBS",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -6453,6 +6624,20 @@
     "attributes": []
   },
   {
+    "lemma": "CCD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CCTV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "CD",
     "pos": "ProperNoun",
     "attributes": []
@@ -6463,9 +6648,37 @@
     "attributes": []
   },
   {
+    "lemma": "CDC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "CDH",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "CDN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CDS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CDU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "CE",
@@ -6532,7 +6745,35 @@
     ]
   },
   {
+    "lemma": "CES",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CFD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "CFO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CFR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CFTC",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -6819,11 +7060,6 @@
   },
   {
     "lemma": "CHP'YE",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "CHP'yle",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -7424,6 +7660,20 @@
     ]
   },
   {
+    "lemma": "CMC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CME",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "CMEA",
     "pos": "ProperNoun",
     "attributes": []
@@ -7432,6 +7682,13 @@
     "lemma": "CMK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "CMS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "CMUK",
@@ -7472,11 +7729,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "CNC'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "CND",
@@ -7561,11 +7813,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "CNN'e",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "CNNC",
@@ -7925,6 +8172,13 @@
   },
   {
     "lemma": "CONTRA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "COO",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -8370,16 +8624,6 @@
     ]
   },
   {
-    "lemma": "CRM'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "CRM'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "CRN",
     "pos": "ProperNoun",
     "attributes": [
@@ -8436,9 +8680,30 @@
     ]
   },
   {
+    "lemma": "CSC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "CSKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "CSO",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "CSS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "CT",
@@ -8561,16 +8826,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "CTP'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "CTP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "CTR",
@@ -8902,6 +9157,13 @@
     ]
   },
   {
+    "lemma": "CYY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "CZK",
     "pos": "ProperNoun",
     "attributes": [
@@ -9030,6 +9292,13 @@
     "attributes": []
   },
   {
+    "lemma": "CİMER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "CİTÖK",
     "pos": "ProperNoun",
     "attributes": [
@@ -9049,9 +9318,35 @@
     "attributes": []
   },
   {
+    "lemma": "DAB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DAEŞ",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "DAF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DAGM",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "DAHOT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "DAKB",
@@ -9059,12 +9354,52 @@
     "attributes": []
   },
   {
+    "lemma": "DAO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DAP",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
+    "lemma": "DARPA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DASK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DAT",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "DATÜB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DAÜ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DAİŞ",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -9079,16 +9414,18 @@
     "attributes": []
   },
   {
-    "lemma": "DC",
+    "lemma": "DBP",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
   },
   {
-    "lemma": "DC'ler",
+    "lemma": "DC",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "DCA",
@@ -9461,6 +9798,34 @@
     ]
   },
   {
+    "lemma": "DEAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DEDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DEHAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DEHB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DEM",
     "pos": "ProperNoun",
     "attributes": []
@@ -9471,9 +9836,23 @@
     "attributes": []
   },
   {
+    "lemma": "DEVA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DEÜ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "DEİK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "DF",
@@ -9681,11 +10060,6 @@
     ]
   },
   {
-    "lemma": "DHA'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "DHB",
     "pos": "ProperNoun",
     "attributes": [
@@ -9698,11 +10072,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "DHBT'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "DHC",
@@ -10123,6 +10492,13 @@
     ]
   },
   {
+    "lemma": "DK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DKK",
     "pos": "ProperNoun",
     "attributes": []
@@ -10133,9 +10509,30 @@
     "attributes": []
   },
   {
+    "lemma": "DLC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DLH",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "DLL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "DMA",
@@ -10227,11 +10624,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "DMD'li",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "DME",
@@ -10543,11 +10935,6 @@
     ]
   },
   {
-    "lemma": "DNS'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "DNSSEC",
     "pos": "ProperNoun",
     "attributes": [
@@ -10586,6 +10973,20 @@
     "lemma": "DOBGM",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "DOGE",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DOKAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "DOÜ",
@@ -10753,11 +11154,6 @@
   },
   {
     "lemma": "DPT",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "DPT'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -11083,11 +11479,6 @@
     ]
   },
   {
-    "lemma": "DSG'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "DSGL",
     "pos": "ProperNoun",
     "attributes": [
@@ -11151,6 +11542,13 @@
     ]
   },
   {
+    "lemma": "DSLR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DSM",
     "pos": "ProperNoun",
     "attributes": [
@@ -11182,21 +11580,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "DSP'li",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "DSP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "DSP'yi",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "DSPli",
@@ -11305,11 +11688,6 @@
     "attributes": []
   },
   {
-    "lemma": "DSİ'ce",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "DSİP",
     "pos": "ProperNoun",
     "attributes": [
@@ -11404,6 +11782,13 @@
     ]
   },
   {
+    "lemma": "DTK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DTL",
     "pos": "ProperNoun",
     "attributes": [
@@ -11444,31 +11829,11 @@
     ]
   },
   {
-    "lemma": "DTO'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "DTO'nun",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "DTP",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "DTP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "DTP'yi",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "DTPA",
@@ -12035,11 +12400,6 @@
     ]
   },
   {
-    "lemma": "DYS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "DYT",
     "pos": "ProperNoun",
     "attributes": [
@@ -12287,6 +12647,20 @@
     ]
   },
   {
+    "lemma": "DİHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DİKO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DİM",
     "pos": "ProperNoun",
     "attributes": [
@@ -12308,7 +12682,21 @@
     ]
   },
   {
+    "lemma": "DİSİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "DİSİAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "DİTİB",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -12332,11 +12720,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "DİİB'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "Dışiş.",
@@ -12577,11 +12960,6 @@
     ]
   },
   {
-    "lemma": "EBBL'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "EBC",
     "pos": "ProperNoun",
     "attributes": [
@@ -12646,11 +13024,6 @@
   },
   {
     "lemma": "EBK",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "EBK'ya",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -13222,6 +13595,20 @@
   },
   {
     "lemma": "EDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EDF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EDHO",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -13821,9 +14208,30 @@
     ]
   },
   {
+    "lemma": "EKAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "EKG",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "EKPSS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ELAM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ELSA",
@@ -13840,6 +14248,34 @@
     ]
   },
   {
+    "lemma": "EMC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EMDR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EMEA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EMEP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "EMG",
     "pos": "ProperNoun",
     "attributes": []
@@ -13850,14 +14286,35 @@
     "attributes": []
   },
   {
+    "lemma": "EMITT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "EMK",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
+    "lemma": "EMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "EMU",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ENKS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ENMG",
@@ -13895,11 +14352,6 @@
     ]
   },
   {
-    "lemma": "EOKA'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "EORI",
     "pos": "ProperNoun",
     "attributes": [
@@ -13908,6 +14360,13 @@
   },
   {
     "lemma": "EORTC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EOS",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -13933,11 +14392,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "EP'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "EPA",
@@ -14015,11 +14469,6 @@
     ]
   },
   {
-    "lemma": "EPD'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "EPDAD",
     "pos": "ProperNoun",
     "attributes": [
@@ -14028,16 +14477,6 @@
   },
   {
     "lemma": "EPDK",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "EPDK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "EPDK'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -14075,11 +14514,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "EPGİS'ten",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "EPH",
@@ -14318,6 +14752,13 @@
     ]
   },
   {
+    "lemma": "EPİAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "EQ",
     "pos": "ProperNoun",
     "attributes": [
@@ -14384,6 +14825,13 @@
     "attributes": []
   },
   {
+    "lemma": "ERP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ERÜ",
     "pos": "ProperNoun",
     "attributes": []
@@ -14399,6 +14847,20 @@
     "lemma": "ESA",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ESC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ESET",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ESF",
@@ -14421,9 +14883,58 @@
     "attributes": []
   },
   {
+    "lemma": "ESP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ESPN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ET",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ETA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETBİS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETH",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ETKB",
@@ -14436,9 +14947,30 @@
     "attributes": []
   },
   {
+    "lemma": "ETTK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ETÜ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "EU",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "EUR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "EURATOM",
@@ -14454,6 +14986,13 @@
   },
   {
     "lemma": "EUROSPACE",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "EURUSD",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -14605,9 +15144,23 @@
     ]
   },
   {
+    "lemma": "EXXEN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "EXİMBANK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "EYT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Ebiz",
@@ -14760,11 +15313,6 @@
     ]
   },
   {
-    "lemma": "EİB'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "EİBKT",
     "pos": "ProperNoun",
     "attributes": []
@@ -14858,6 +15406,13 @@
     "attributes": []
   },
   {
+    "lemma": "FA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "FAB",
     "pos": "ProperNoun",
     "attributes": []
@@ -14871,6 +15426,27 @@
     "lemma": "FAO",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "FARC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FATF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FAVÖK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "FB",
@@ -15007,11 +15583,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "FBTV'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "FBU",
@@ -15236,7 +15807,49 @@
     "attributes": []
   },
   {
+    "lemma": "FDA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "FDD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FDP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FED",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FEMA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FETO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FETÖ",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -15481,12 +16094,14 @@
     ]
   },
   {
-    "lemma": "FIA'ya",
+    "lemma": "FIAP",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
-    "lemma": "FIAP",
+    "lemma": "FIAT",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -16414,6 +17029,20 @@
     ]
   },
   {
+    "lemma": "FOMC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FOMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "FOPS",
     "pos": "ProperNoun",
     "attributes": [
@@ -16470,16 +17099,18 @@
     ]
   },
   {
-    "lemma": "FP",
+    "lemma": "FOX",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
   },
   {
-    "lemma": "FP'li",
+    "lemma": "FP",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "FPA",
@@ -16538,11 +17169,6 @@
     ]
   },
   {
-    "lemma": "FPGA'lar",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "FPI",
     "pos": "ProperNoun",
     "attributes": [
@@ -16597,11 +17223,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "FPS'e",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "FPT",
@@ -16707,11 +17328,6 @@
     ]
   },
   {
-    "lemma": "FSEK'te",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "FSF",
     "pos": "ProperNoun",
     "attributes": [
@@ -16776,6 +17392,13 @@
   },
   {
     "lemma": "FSLN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FSM",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -16878,9 +17501,37 @@
     ]
   },
   {
+    "lemma": "FT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "FTAA",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "FTC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FTP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "FTX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "FUCİTEC",
@@ -17245,6 +17896,13 @@
     ]
   },
   {
+    "lemma": "FİFA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "FİSKOBİRLİK",
     "pos": "ProperNoun",
     "attributes": []
@@ -17349,16 +18007,6 @@
     "attributes": []
   },
   {
-    "lemma": "GAP'taki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GAP'tan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GAPAS",
     "pos": "ProperNoun",
     "attributes": [
@@ -17425,6 +18073,13 @@
     ]
   },
   {
+    "lemma": "GATOB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "GATT",
     "pos": "ProperNoun",
     "attributes": [
@@ -17457,6 +18112,13 @@
   },
   {
     "lemma": "GAÜ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GAÜN",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -17560,11 +18222,6 @@
   },
   {
     "lemma": "GBP",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GBP'dir",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -17778,7 +18435,35 @@
     ]
   },
   {
+    "lemma": "GDPR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GEKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GES",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "GESAM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GESTAŞ",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -18140,11 +18825,6 @@
     ]
   },
   {
-    "lemma": "GIF'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GIFA",
     "pos": "ProperNoun",
     "attributes": [
@@ -18257,11 +18937,6 @@
     ]
   },
   {
-    "lemma": "GKD'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GKF",
     "pos": "ProperNoun",
     "attributes": [
@@ -18339,6 +19014,13 @@
     ]
   },
   {
+    "lemma": "GKRY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "GKS",
     "pos": "ProperNoun",
     "attributes": [
@@ -18358,16 +19040,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "GKV'DE",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GKV'Lİ",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "GKY",
@@ -18697,16 +19369,6 @@
     ]
   },
   {
-    "lemma": "GMKA'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GMKA'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GMKP",
     "pos": "ProperNoun",
     "attributes": [
@@ -18735,11 +19397,6 @@
     ]
   },
   {
-    "lemma": "GMP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GMPCS",
     "pos": "ProperNoun",
     "attributes": [
@@ -18766,11 +19423,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "GMSİ'de",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "GMT",
@@ -18813,11 +19465,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "GMİS'e",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "GOBI",
@@ -19047,6 +19694,13 @@
     ]
   },
   {
+    "lemma": "GPU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "GPX",
     "pos": "ProperNoun",
     "attributes": [
@@ -19155,11 +19809,6 @@
     "attributes": []
   },
   {
-    "lemma": "GSGM'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GSH",
     "pos": "ProperNoun",
     "attributes": [
@@ -19195,6 +19844,13 @@
     ]
   },
   {
+    "lemma": "GSLB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "GSM",
     "pos": "ProperNoun",
     "attributes": []
@@ -19215,26 +19871,6 @@
   },
   {
     "lemma": "GSMH",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSMH'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSMH'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSMH'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSMH'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -19288,16 +19924,6 @@
     ]
   },
   {
-    "lemma": "GSS'li",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GSSK",
     "pos": "ProperNoun",
     "attributes": [
@@ -19336,16 +19962,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "GSTV'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSTV'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "GSU",
@@ -19402,21 +20018,6 @@
     "attributes": []
   },
   {
-    "lemma": "GSYH'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSYH'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSYH'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GSYIH",
     "pos": "ProperNoun",
     "attributes": [
@@ -19443,26 +20044,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "GSYİH'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSYİH'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSYİH'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GSYİH'yi",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "GSi",
@@ -19520,11 +20101,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "GTB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "GTBA",
@@ -19703,21 +20279,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "GTİP'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GTİP'i",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GTİP'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "GUAM",
@@ -19910,11 +20471,6 @@
     ]
   },
   {
-    "lemma": "GYF'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GYG",
     "pos": "ProperNoun",
     "attributes": [
@@ -19937,6 +20493,20 @@
   },
   {
     "lemma": "GYKA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GYO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "GYODER",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -20146,6 +20716,13 @@
     "attributes": []
   },
   {
+    "lemma": "GÜBRETAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "GÜBİS",
     "pos": "ProperNoun",
     "attributes": [
@@ -20210,16 +20787,6 @@
     ]
   },
   {
-    "lemma": "GİAD'a",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GİAD'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GİB",
     "pos": "ProperNoun",
     "attributes": []
@@ -20263,16 +20830,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "GİK'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "GİK'te",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "GİKAD",
@@ -20331,11 +20888,6 @@
     ]
   },
   {
-    "lemma": "GİP'te",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "GİS",
     "pos": "ProperNoun",
     "attributes": [
@@ -20391,6 +20943,13 @@
     "attributes": []
   },
   {
+    "lemma": "HAARP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "HABITAT",
     "pos": "ProperNoun",
     "attributes": []
@@ -20408,6 +20967,27 @@
     "attributes": []
   },
   {
+    "lemma": "HADEP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HAGB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HAMAS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "HAVAŞ",
     "pos": "ProperNoun",
     "attributes": []
@@ -20416,6 +20996,20 @@
     "lemma": "HAVELSAN",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "HAYTAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HBB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "HC",
@@ -20706,11 +21300,6 @@
     ]
   },
   {
-    "lemma": "HDL'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "HDLC",
     "pos": "ProperNoun",
     "attributes": [
@@ -20756,22 +21345,12 @@
     "attributes": []
   },
   {
-    "lemma": "HDP'NİN",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "HDP'YE",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
     "lemma": "HDP'Yİ",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "HDP'dir",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -20825,11 +21404,6 @@
     ]
   },
   {
-    "lemma": "HDTV'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "HDV",
     "pos": "ProperNoun",
     "attributes": [
@@ -20864,6 +21438,13 @@
   },
   {
     "lemma": "HDÖ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HES",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -21221,16 +21802,6 @@
     "attributes": []
   },
   {
-    "lemma": "HIV'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "HIV'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "HJC",
     "pos": "ProperNoun",
     "attributes": [
@@ -21376,11 +21947,6 @@
     ]
   },
   {
-    "lemma": "HKP'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "HKS",
     "pos": "ProperNoun",
     "attributes": [
@@ -21430,16 +21996,6 @@
     ]
   },
   {
-    "lemma": "HKÜ'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "HKÜ'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "HKİ",
     "pos": "ProperNoun",
     "attributes": [
@@ -21450,6 +22006,13 @@
     "lemma": "HM",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "HMK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "HMUK",
@@ -21530,6 +22093,20 @@
     "lemma": "HO",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "HPG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "HPV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "HQ",
@@ -21738,11 +22315,6 @@
     ]
   },
   {
-    "lemma": "HTC'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "HTFF",
     "pos": "ProperNoun",
     "attributes": [
@@ -21872,21 +22444,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "HTŞ'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "HTŞ'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "HTŞ'yi",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "HU",
@@ -22295,21 +22852,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "HÖH'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "HÖH'ü",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "HÖH'ün",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "HÜ",
@@ -23268,11 +23810,6 @@
     ]
   },
   {
-    "lemma": "ICO'lara",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ICOM",
     "pos": "ProperNoun",
     "attributes": [
@@ -23503,6 +24040,13 @@
     "attributes": []
   },
   {
+    "lemma": "IDC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "IDD",
     "pos": "ProperNoun",
     "attributes": [
@@ -23522,11 +24066,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "IDE'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "IDEAS",
@@ -23849,26 +24388,11 @@
     ]
   },
   {
-    "lemma": "IFA'da",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "IFA'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "IFAB",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "IFAB'ın",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "IFAC",
@@ -24346,6 +24870,13 @@
     ]
   },
   {
+    "lemma": "IGTV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "IGZO",
     "pos": "ProperNoun",
     "attributes": [
@@ -24526,31 +25057,6 @@
     ]
   },
   {
-    "lemma": "IKBY'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "IKBY'deki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "IKBY'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "IKBY'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "IKBY'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "IKD",
     "pos": "ProperNoun",
     "attributes": [
@@ -24566,6 +25072,13 @@
   },
   {
     "lemma": "IKE",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "IKEA",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -24850,6 +25363,13 @@
     ]
   },
   {
+    "lemma": "IMDB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "IMDG",
     "pos": "ProperNoun",
     "attributes": [
@@ -24936,16 +25456,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "IMKB'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "IMKB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "IML",
@@ -25233,11 +25743,6 @@
     ]
   },
   {
-    "lemma": "INF'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "INFINITEX",
     "pos": "ProperNoun",
     "attributes": [
@@ -25260,6 +25765,13 @@
   },
   {
     "lemma": "INFORMS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ING",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -25528,16 +26040,6 @@
     "attributes": []
   },
   {
-    "lemma": "IOC'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "IOC'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "IOF",
     "pos": "ProperNoun",
     "attributes": [
@@ -25627,11 +26129,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "IP'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "IPA",
@@ -25992,9 +26489,30 @@
     ]
   },
   {
+    "lemma": "IRNA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "IRO",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "IRS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ISAF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ISBN",
@@ -26010,6 +26528,20 @@
     "lemma": "ISO",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ISP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "ISS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ISSN",
@@ -26181,11 +26713,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ITMA'da",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "ITMF",
@@ -26708,16 +27235,18 @@
     ]
   },
   {
-    "lemma": "IŞİD",
+    "lemma": "IŞID",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
   },
   {
-    "lemma": "IŞİD'dir",
+    "lemma": "IŞİD",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "J",
@@ -26836,11 +27365,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "JASAT'tan",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "JASO",
@@ -27376,11 +27900,6 @@
     "attributes": []
   },
   {
-    "lemma": "JPG'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "JPI",
     "pos": "ProperNoun",
     "attributes": [
@@ -27779,6 +28298,20 @@
     ]
   },
   {
+    "lemma": "KADEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KADES",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "KAE",
     "pos": "ProperNoun",
     "attributes": [
@@ -27808,6 +28341,13 @@
   },
   {
     "lemma": "KAFZ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KAGİDER",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -27849,9 +28389,23 @@
     ]
   },
   {
+    "lemma": "KAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "KARDEMİR",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "KASKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "KASTB",
@@ -27860,6 +28414,13 @@
   },
   {
     "lemma": "KAU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KAYSO",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -27886,16 +28447,6 @@
   },
   {
     "lemma": "KB",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KB'lik",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KB'lık",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -28015,11 +28566,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "KBS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "KBSB",
@@ -28165,16 +28711,6 @@
     ]
   },
   {
-    "lemma": "KCK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KCK'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "KCM",
     "pos": "ProperNoun",
     "attributes": [
@@ -28304,16 +28840,6 @@
     ]
   },
   {
-    "lemma": "KDK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KDK'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "KDL",
     "pos": "ProperNoun",
     "attributes": [
@@ -28340,21 +28866,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "KDP'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KDP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KDP'yi",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "KDR",
@@ -28407,16 +28918,6 @@
   },
   {
     "lemma": "KDV",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KDV'li",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KDV'yi",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -28630,9 +29131,30 @@
     ]
   },
   {
+    "lemma": "KG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "KGB",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "KGF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KGK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "KGM",
@@ -28697,51 +29219,6 @@
   },
   {
     "lemma": "KHK",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KHK'da",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KHK'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KHK'lar",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KHK'larla",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KHK'ları",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KHK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KHK'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KHK'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KHK'yle",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -28880,11 +29357,6 @@
     "attributes": []
   },
   {
-    "lemma": "KKB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "KKBS",
     "pos": "ProperNoun",
     "attributes": [
@@ -28904,11 +29376,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "KKD'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "KKDF",
@@ -28991,11 +29458,6 @@
     ]
   },
   {
-    "lemma": "KKM'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "KKMM",
     "pos": "ProperNoun",
     "attributes": [
@@ -29051,16 +29513,6 @@
   },
   {
     "lemma": "KKTC'Yİ",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KKTC'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KKTC'yle",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -29381,9 +29833,37 @@
     ]
   },
   {
+    "lemma": "KOAH",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "KOBİ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "KOEP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KONDA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KOSB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "KOSGEB",
@@ -29406,11 +29886,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "KP'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "KPA",
@@ -29448,17 +29923,7 @@
     ]
   },
   {
-    "lemma": "KPDK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "KPDS",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KPDS'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -29489,16 +29954,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "KPI'lar",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KPI'lara",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "KPJ",
@@ -29570,31 +30025,6 @@
   },
   {
     "lemma": "KPSS'DE",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KPSS'li",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KPSS'siz",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KPSS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KPSS'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KPSS'yle",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -29728,16 +30158,6 @@
     ]
   },
   {
-    "lemma": "KSK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KSK'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "KSL",
     "pos": "ProperNoun",
     "attributes": [
@@ -29785,16 +30205,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "KSS'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KSS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "KST",
@@ -29905,11 +30315,6 @@
     ]
   },
   {
-    "lemma": "KTC'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "KTE",
     "pos": "ProperNoun",
     "attributes": [
@@ -29936,11 +30341,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "KTFD'de",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "KTFF",
@@ -30053,11 +30453,6 @@
     ]
   },
   {
-    "lemma": "KTO'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "KTO-KÜ",
     "pos": "ProperNoun",
     "attributes": []
@@ -30104,6 +30499,13 @@
   },
   {
     "lemma": "KTSK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KTSO",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -30366,11 +30768,6 @@
     "attributes": []
   },
   {
-    "lemma": "KVK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "KVKK",
     "pos": "ProperNoun",
     "attributes": []
@@ -30416,21 +30813,18 @@
     ]
   },
   {
-    "lemma": "KYB",
+    "lemma": "KW",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
   },
   {
-    "lemma": "KYB'den",
+    "lemma": "KYB",
     "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KYB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "KYC",
@@ -30464,21 +30858,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "KYK'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KYK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "KYK'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "KYM",
@@ -30538,6 +30917,13 @@
   },
   {
     "lemma": "KYÇ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "KYÖD",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -30722,6 +31108,13 @@
     "attributes": []
   },
   {
+    "lemma": "KİPTAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "KİT",
     "pos": "ProperNoun",
     "attributes": []
@@ -30769,6 +31162,13 @@
     "lemma": "LASTB",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "LAÜ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "LBA",
@@ -30923,16 +31323,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "LCD'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "LCD'lere",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "LCF",
@@ -31122,11 +31512,6 @@
     ]
   },
   {
-    "lemma": "LDL'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "LDLC",
     "pos": "ProperNoun",
     "attributes": [
@@ -31244,11 +31629,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "LED'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "LEDA",
@@ -31490,16 +31870,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "LGBTİ'lere",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "LGBTİ'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "LGBTİQ",
@@ -32217,16 +32587,6 @@
     ]
   },
   {
-    "lemma": "LNG'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "LNG'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "LNK",
     "pos": "ProperNoun",
     "attributes": [
@@ -32331,11 +32691,6 @@
   },
   {
     "lemma": "LPG",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "LPG'yi",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -32585,11 +32940,6 @@
     ]
   },
   {
-    "lemma": "LSE'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "LSF",
     "pos": "ProperNoun",
     "attributes": [
@@ -32737,11 +33087,6 @@
     ]
   },
   {
-    "lemma": "LTB'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "LTC",
     "pos": "ProperNoun",
     "attributes": [
@@ -32761,11 +33106,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "LTE'yi",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "LTF",
@@ -33369,6 +33709,13 @@
     "attributes": []
   },
   {
+    "lemma": "LÖSEV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "LÜ",
     "pos": "ProperNoun",
     "attributes": [
@@ -33458,14 +33805,42 @@
     "attributes": []
   },
   {
+    "lemma": "MACD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "MAKÜ",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
+    "lemma": "MAN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "MASAK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "MASKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MAZLUMDER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "MAÖ",
@@ -33479,11 +33854,6 @@
   },
   {
     "lemma": "MB",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MB'lik",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -33941,11 +34311,6 @@
     ]
   },
   {
-    "lemma": "MCT'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MCTS",
     "pos": "ProperNoun",
     "attributes": [
@@ -33968,6 +34333,13 @@
   },
   {
     "lemma": "MCW",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MDF",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -34007,6 +34379,13 @@
     ]
   },
   {
+    "lemma": "MEBBİS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "MEBET",
     "pos": "ProperNoun",
     "attributes": [
@@ -34022,6 +34401,13 @@
   },
   {
     "lemma": "MEBYA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MEDAŞ",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -34133,6 +34519,13 @@
     ]
   },
   {
+    "lemma": "MENA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "MEP",
     "pos": "ProperNoun",
     "attributes": [
@@ -34203,11 +34596,6 @@
     ]
   },
   {
-    "lemma": "MERS'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MES",
     "pos": "ProperNoun",
     "attributes": [
@@ -34237,6 +34625,13 @@
   },
   {
     "lemma": "MESKOM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MESKİ",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -34388,11 +34783,6 @@
     ]
   },
   {
-    "lemma": "MFP'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MFR",
     "pos": "ProperNoun",
     "attributes": [
@@ -34438,11 +34828,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "MFÖ'den",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "MFİB",
@@ -34530,26 +34915,6 @@
   },
   {
     "lemma": "MGK",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MGK'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MGK'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MGK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MGK'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -34753,21 +35118,6 @@
     ]
   },
   {
-    "lemma": "MHK'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MHK'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MHK'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MHL",
     "pos": "ProperNoun",
     "attributes": [
@@ -34828,16 +35178,6 @@
     ]
   },
   {
-    "lemma": "MHRS'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MHRS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MHS",
     "pos": "ProperNoun",
     "attributes": [
@@ -34869,6 +35209,13 @@
     "lemma": "MHz",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "MIT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "MJ",
@@ -34977,16 +35324,6 @@
     ]
   },
   {
-    "lemma": "MKK'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MKK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MKL",
     "pos": "ProperNoun",
     "attributes": [
@@ -35067,21 +35404,6 @@
     "attributes": []
   },
   {
-    "lemma": "MKYK'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MKYK'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MKYK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MKYS",
     "pos": "ProperNoun",
     "attributes": [
@@ -35102,6 +35424,13 @@
   },
   {
     "lemma": "MKÜD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MKİ",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -35176,11 +35505,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "MLKP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "MLL",
@@ -35261,6 +35585,27 @@
   },
   {
     "lemma": "MLY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MMORPG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MMU",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -35639,16 +35984,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "MP'li",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MP'lik",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "MPAA",
@@ -36136,16 +36471,6 @@
     ]
   },
   {
-    "lemma": "MSF'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MSF'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MSFT",
     "pos": "ProperNoun",
     "attributes": [
@@ -36277,11 +36602,6 @@
     ]
   },
   {
-    "lemma": "MSN'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MSNBC",
     "pos": "ProperNoun",
     "attributes": [
@@ -36301,11 +36621,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "MSP'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "MSQRD",
@@ -36486,16 +36801,6 @@
     ]
   },
   {
-    "lemma": "MTAL'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MTAL'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MTB",
     "pos": "ProperNoun",
     "attributes": [
@@ -36587,11 +36892,6 @@
     ]
   },
   {
-    "lemma": "MTK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MTL",
     "pos": "ProperNoun",
     "attributes": [
@@ -36639,11 +36939,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "MTOSB'de",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "MTP",
@@ -36695,16 +36990,6 @@
     ]
   },
   {
-    "lemma": "MTSO'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MTSO'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MTT",
     "pos": "ProperNoun",
     "attributes": [
@@ -36717,26 +37002,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "MTTB'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MTTB'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MTTB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MTTB'yi",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "MTTR",
@@ -36758,11 +37023,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "MTV'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "MTX",
@@ -36793,17 +37053,14 @@
     ]
   },
   {
-    "lemma": "MTÜ'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MTÜ'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MTİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MUÇEV",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -36836,11 +37093,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "MVC'de",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "MVD",
@@ -36948,6 +37200,13 @@
     ]
   },
   {
+    "lemma": "MWC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "MWD",
     "pos": "ProperNoun",
     "attributes": [
@@ -37031,16 +37290,6 @@
   },
   {
     "lemma": "MYK",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MYK'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "MYK'dan",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -37216,11 +37465,6 @@
     ]
   },
   {
-    "lemma": "MÇP'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "MÖ",
     "pos": "ProperNoun",
     "attributes": []
@@ -37313,11 +37557,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "MŞÜ'de",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "NAB",
@@ -37456,6 +37695,13 @@
     "attributes": []
   },
   {
+    "lemma": "NASDAQ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "NAT",
     "pos": "ProperNoun",
     "attributes": [
@@ -37508,6 +37754,13 @@
     "attributes": []
   },
   {
+    "lemma": "NBC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "NC",
     "pos": "ProperNoun",
     "attributes": [
@@ -37522,16 +37775,18 @@
     ]
   },
   {
-    "lemma": "NCAP",
+    "lemma": "NCAA",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
   },
   {
-    "lemma": "NCAP'ten",
+    "lemma": "NCAP",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "NCB",
@@ -37896,11 +38151,6 @@
     ]
   },
   {
-    "lemma": "NFL'e",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "NFLTR",
     "pos": "ProperNoun",
     "attributes": [
@@ -37950,9 +38200,11 @@
     ]
   },
   {
-    "lemma": "NFT'ler",
+    "lemma": "NFT",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "NFV",
@@ -38088,11 +38340,6 @@
     ]
   },
   {
-    "lemma": "NGS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "NGT",
     "pos": "ProperNoun",
     "attributes": [
@@ -38178,6 +38425,13 @@
   },
   {
     "lemma": "NHRA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NHS",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -38560,6 +38814,13 @@
     ]
   },
   {
+    "lemma": "NLP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "NLR",
     "pos": "ProperNoun",
     "attributes": [
@@ -38782,6 +39043,20 @@
     "attributes": []
   },
   {
+    "lemma": "NPC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NPT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "NR",
     "pos": "ProperNoun",
     "attributes": [
@@ -38916,6 +39191,13 @@
   },
   {
     "lemma": "NSAI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NSAID",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -39102,16 +39384,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "NST'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "NST'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "NSTE",
@@ -39471,6 +39743,13 @@
     ]
   },
   {
+    "lemma": "NVIDIA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "NVIVO",
     "pos": "ProperNoun",
     "attributes": [
@@ -39557,6 +39836,13 @@
   },
   {
     "lemma": "NXP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "NXT",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -40131,11 +40417,6 @@
     ]
   },
   {
-    "lemma": "OBS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "OBSS",
     "pos": "ProperNoun",
     "attributes": [
@@ -40425,16 +40706,6 @@
     ]
   },
   {
-    "lemma": "OEM'lere",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OEM'lerin",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "OEP",
     "pos": "ProperNoun",
     "attributes": [
@@ -40445,6 +40716,13 @@
     "lemma": "OGM",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "OGS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "OHAL",
@@ -40560,6 +40838,20 @@
     "attributes": []
   },
   {
+    "lemma": "OKB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "OKX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "OKÖNEGM",
     "pos": "ProperNoun",
     "attributes": []
@@ -40568,6 +40860,13 @@
     "lemma": "OKÜ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "OLED",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "OMC",
@@ -40670,11 +40969,6 @@
   },
   {
     "lemma": "OPEC",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OPEC'ten",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -41051,51 +41345,6 @@
     "attributes": []
   },
   {
-    "lemma": "OSB'DE",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'DEN",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'LERDE",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'LERE",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'LERİN",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'dir",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'lerdeki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'leri",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "OSB'lerimiz",
     "pos": "ProperNoun",
     "attributes": []
@@ -41121,21 +41370,6 @@
     "attributes": []
   },
   {
-    "lemma": "OSB'lerle",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSB'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "OSBDER",
     "pos": "ProperNoun",
     "attributes": [
@@ -41148,21 +41382,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "OSBÜK'te",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSBÜK'ten",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSBÜK'ü",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "OSC",
@@ -41240,16 +41459,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "OSGB'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "OSGB'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "OSINT",
@@ -41357,6 +41566,13 @@
     ]
   },
   {
+    "lemma": "OSTİM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "OSV",
     "pos": "ProperNoun",
     "attributes": [
@@ -41418,6 +41634,13 @@
     ]
   },
   {
+    "lemma": "OTP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "OUA",
     "pos": "ProperNoun",
     "attributes": []
@@ -41431,6 +41654,13 @@
   },
   {
     "lemma": "OUP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "OVP",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -41663,6 +41893,11 @@
     "attributes": []
   },
   {
+    "lemma": "P.tesi",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "PAA",
     "pos": "ProperNoun",
     "attributes": [
@@ -41838,6 +42073,13 @@
     ]
   },
   {
+    "lemma": "PAOK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "PAOSB",
     "pos": "ProperNoun",
     "attributes": [
@@ -41874,6 +42116,20 @@
   },
   {
     "lemma": "PAPS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PARİBU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PASOK",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -42098,16 +42354,6 @@
     "attributes": []
   },
   {
-    "lemma": "PC'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PC'lerdeki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "PCA",
     "pos": "ProperNoun",
     "attributes": [
@@ -42134,11 +42380,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "PCB'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "PCC",
@@ -42404,11 +42645,6 @@
     "attributes": []
   },
   {
-    "lemma": "PDF'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "PDFCreator",
     "pos": "ProperNoun",
     "attributes": []
@@ -42575,11 +42811,6 @@
     ]
   },
   {
-    "lemma": "PDU'lar",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "PDVSA",
     "pos": "ProperNoun",
     "attributes": [
@@ -42608,16 +42839,6 @@
     ]
   },
   {
-    "lemma": "PDY'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PDY'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "PDÖ",
     "pos": "ProperNoun",
     "attributes": [
@@ -42625,14 +42846,37 @@
     ]
   },
   {
-    "lemma": "PDÖ'de",
+    "lemma": "PEGIDA",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "PEN",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "PEROP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PESCO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PET",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "PETKİM",
@@ -42687,26 +42931,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "PFDK'ca",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PFDK'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PFDK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PFDK'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "PFE",
@@ -43139,6 +43363,13 @@
     ]
   },
   {
+    "lemma": "PISA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "PIV",
     "pos": "ProperNoun",
     "attributes": [
@@ -43165,21 +43396,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "PJAK'a",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PJAK'ı",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PJAK'ın",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "PJC",
@@ -43290,32 +43506,12 @@
     "attributes": []
   },
   {
-    "lemma": "PKK'LI",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "PKK'YA",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
     "lemma": "PKK'YI",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PKK'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PKK'dır",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PKK'lılar",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -43425,26 +43621,6 @@
     ]
   },
   {
-    "lemma": "PLC'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PLC'leri",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PLC'lerin",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PLC'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "PLD",
     "pos": "ProperNoun",
     "attributes": [
@@ -43550,9 +43726,32 @@
     ]
   },
   {
-    "lemma": "PLUS'ı",
+    "lemma": "PM",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PMI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PMS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PMYO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "PN",
@@ -43581,11 +43780,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "PNAS'ta",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "PNB",
@@ -43729,6 +43923,20 @@
     "attributes": []
   },
   {
+    "lemma": "POMEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "POS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "PP",
     "pos": "ProperNoun",
     "attributes": [
@@ -43814,6 +44022,13 @@
   },
   {
     "lemma": "PPI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PPK",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -44870,26 +45085,18 @@
     ]
   },
   {
-    "lemma": "PYD",
+    "lemma": "PYBS",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
   },
   {
-    "lemma": "PYD'den",
+    "lemma": "PYD",
     "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PYD'dir",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "PYD'ye",
-    "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "PYE",
@@ -45016,11 +45223,6 @@
     "attributes": []
   },
   {
-    "lemma": "PwC'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Pzt",
     "pos": "ProperNoun",
     "attributes": []
@@ -45119,6 +45321,13 @@
   },
   {
     "lemma": "PİO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "PİRHA",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -45367,6 +45576,13 @@
   },
   {
     "lemma": "QSAR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "QSD",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -45866,6 +46082,13 @@
   },
   {
     "lemma": "RDÜN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "RES",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -46444,6 +46667,13 @@
     ]
   },
   {
+    "lemma": "RMMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "RMON",
     "pos": "ProperNoun",
     "attributes": [
@@ -46547,6 +46777,13 @@
     ]
   },
   {
+    "lemma": "ROI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ROKETSAN",
     "pos": "ProperNoun",
     "attributes": []
@@ -46620,16 +46857,6 @@
     ]
   },
   {
-    "lemma": "RP'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "RP'yle",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "RPA",
     "pos": "ProperNoun",
     "attributes": [
@@ -46677,11 +46904,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "RPG'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "RPI",
@@ -46880,11 +47102,6 @@
     ]
   },
   {
-    "lemma": "RSF'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "RSFSR",
     "pos": "ProperNoun",
     "attributes": [
@@ -47042,11 +47259,6 @@
     ]
   },
   {
-    "lemma": "RT'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "RTA",
     "pos": "ProperNoun",
     "attributes": [
@@ -47117,21 +47329,6 @@
     ]
   },
   {
-    "lemma": "RTE'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "RTE'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "RTE'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "RTESİ",
     "pos": "ProperNoun",
     "attributes": [
@@ -47144,11 +47341,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "RTEÜ'de",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "RTF",
@@ -47353,11 +47545,6 @@
   },
   {
     "lemma": "RTÜK",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "RTÜK'te",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -47701,9 +47888,23 @@
     ]
   },
   {
+    "lemma": "SARS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "SAS",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "SASKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SAT",
@@ -47714,6 +47915,13 @@
     "lemma": "SATEM",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "SATSO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SAÜ",
@@ -47729,6 +47937,20 @@
     "lemma": "SBF",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "SBK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SBKP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SBS",
@@ -48079,11 +48301,6 @@
     ]
   },
   {
-    "lemma": "SDG'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SDH",
     "pos": "ProperNoun",
     "attributes": [
@@ -48122,11 +48339,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "SDK'lar",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "SDKM",
@@ -48183,11 +48395,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "SDP'li",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "SDR",
@@ -48307,9 +48514,25 @@
     ]
   },
   {
-    "lemma": "SDŞ'ler",
+    "lemma": "SEAT",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SEC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SEDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SEFD",
@@ -48324,6 +48547,20 @@
     "attributes": []
   },
   {
+    "lemma": "SEGA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SEGBİS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "SEK",
     "pos": "ProperNoun",
     "attributes": []
@@ -48334,9 +48571,23 @@
     "attributes": []
   },
   {
+    "lemma": "SEO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "SES-DER",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "SETA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SG",
@@ -48394,11 +48645,6 @@
     "attributes": []
   },
   {
-    "lemma": "SHGM'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SHL",
     "pos": "ProperNoun",
     "attributes": [
@@ -48421,16 +48667,6 @@
   },
   {
     "lemma": "SHP'DE",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SHP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SHP'yi",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -48464,6 +48700,13 @@
     "lemma": "SHÖ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "SIM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SIU",
@@ -48506,11 +48749,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "SKA'lar",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "SKAL",
@@ -48590,11 +48828,6 @@
     ]
   },
   {
-    "lemma": "SKH'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SKI",
     "pos": "ProperNoun",
     "attributes": [
@@ -48665,11 +48898,6 @@
     ]
   },
   {
-    "lemma": "SKS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SKT",
     "pos": "ProperNoun",
     "attributes": []
@@ -48724,11 +48952,6 @@
     ]
   },
   {
-    "lemma": "SLA'lar",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SLAC",
     "pos": "ProperNoun",
     "attributes": [
@@ -48769,11 +48992,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "SLE'li",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "SLES",
@@ -48888,9 +49106,51 @@
     ]
   },
   {
+    "lemma": "SMA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SMDK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SMMM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SMMMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SMS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "SMWK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "SNP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SNÜ",
@@ -48898,7 +49158,28 @@
     "attributes": []
   },
   {
+    "lemma": "SOCAR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "SODER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SOLOTÜRK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SONAR",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -48910,9 +49191,30 @@
     "attributes": []
   },
   {
+    "lemma": "SP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "SPA",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "SPD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SPF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SPK",
@@ -49142,11 +49444,6 @@
     ]
   },
   {
-    "lemma": "SS'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SSA",
     "pos": "ProperNoun",
     "attributes": [
@@ -49175,11 +49472,6 @@
     ]
   },
   {
-    "lemma": "SSB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SSBF",
     "pos": "ProperNoun",
     "attributes": [
@@ -49201,27 +49493,7 @@
     ]
   },
   {
-    "lemma": "SSC'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SSCB",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SSCB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SSCB'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SSCB'yle",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -49322,11 +49594,6 @@
     ]
   },
   {
-    "lemma": "SSGSS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SSH",
     "pos": "ProperNoun",
     "attributes": [
@@ -49367,21 +49634,6 @@
     "attributes": []
   },
   {
-    "lemma": "SSK'LI",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SSK'daki",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SSK'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "SSL",
     "pos": "ProperNoun",
     "attributes": [
@@ -49397,11 +49649,6 @@
   },
   {
     "lemma": "SSM",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SSM'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -49757,16 +50004,6 @@
     "attributes": []
   },
   {
-    "lemma": "STK'LARA",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "STK'LARDAN",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "STKB",
     "pos": "ProperNoun",
     "attributes": [
@@ -49936,6 +50173,13 @@
     "lemma": "SUGES",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "SUV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SV",
@@ -50247,14 +50491,11 @@
     "attributes": []
   },
   {
-    "lemma": "SYDV'den",
+    "lemma": "SYDV",
     "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SYDV'ye",
-    "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "SYF",
@@ -50371,6 +50612,11 @@
     "attributes": []
   },
   {
+    "lemma": "St.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "StGB",
     "pos": "ProperNoun",
     "attributes": []
@@ -50397,6 +50643,13 @@
   },
   {
     "lemma": "SÇS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SÖGİAD",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -50430,6 +50683,13 @@
   },
   {
     "lemma": "SİHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "SİP",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -50471,6 +50731,13 @@
     "attributes": []
   },
   {
+    "lemma": "TANAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TAO",
     "pos": "ProperNoun",
     "attributes": [
@@ -50481,6 +50748,20 @@
     "lemma": "TAPDK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TARKEM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TARSİM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TARİŞ",
@@ -50498,22 +50779,26 @@
     "attributes": []
   },
   {
+    "lemma": "TAV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TAYAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TAŞ",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
     "lemma": "TB",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TB'lik",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TB'lık",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -50540,16 +50825,6 @@
   },
   {
     "lemma": "TBB",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TBB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TBB'yi",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -50631,11 +50906,6 @@
     ]
   },
   {
-    "lemma": "TBF'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TBG",
     "pos": "ProperNoun",
     "attributes": [
@@ -50671,11 +50941,6 @@
     ]
   },
   {
-    "lemma": "TBL'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TBM",
     "pos": "ProperNoun",
     "attributes": [
@@ -50683,17 +50948,7 @@
     ]
   },
   {
-    "lemma": "TBM'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TBMM",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TBMM'ce",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -50855,12 +51110,26 @@
     ]
   },
   {
+    "lemma": "TCL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TCMB",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
     "lemma": "TCTİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TCY",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -51017,21 +51286,6 @@
     ]
   },
   {
-    "lemma": "TDP'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TDP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TDP'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TDR",
     "pos": "ProperNoun",
     "attributes": [
@@ -51151,9 +51405,30 @@
     "attributes": []
   },
   {
+    "lemma": "TEGV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TEK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TEKEL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TEKNOFEST",
@@ -51182,9 +51457,51 @@
     ]
   },
   {
+    "lemma": "TEMAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEMSA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TEMSAN",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TENAA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEOG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TEPAV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TESEV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TESK",
@@ -51194,9 +51511,23 @@
     ]
   },
   {
+    "lemma": "TESKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TETAŞ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TEU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TEV",
@@ -51273,16 +51604,6 @@
   },
   {
     "lemma": "TFF'DEN",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TFF'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TFF'yi",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -51453,26 +51774,6 @@
     ]
   },
   {
-    "lemma": "TGB'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TGB'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TGB'leri",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TGB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TGBD",
     "pos": "ProperNoun",
     "attributes": [
@@ -51481,11 +51782,6 @@
   },
   {
     "lemma": "TGC",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TGC'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -51572,21 +51868,6 @@
     ]
   },
   {
-    "lemma": "TGRT'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TGRT'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TGRT'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TGS",
     "pos": "ProperNoun",
     "attributes": []
@@ -51670,6 +51951,13 @@
     "lemma": "THK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "THODEX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "THP",
@@ -51873,11 +52161,6 @@
     "attributes": []
   },
   {
-    "lemma": "TKB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TKBB",
     "pos": "ProperNoun",
     "attributes": [
@@ -52063,16 +52346,6 @@
     ]
   },
   {
-    "lemma": "TKP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TKP'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TKR",
     "pos": "ProperNoun",
     "attributes": [
@@ -52174,6 +52447,20 @@
     "attributes": []
   },
   {
+    "lemma": "TLC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TLD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TM",
     "pos": "ProperNoun",
     "attributes": []
@@ -52204,6 +52491,20 @@
     "lemma": "TMSK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TMT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TMZ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TN",
@@ -52376,9 +52677,23 @@
     "attributes": []
   },
   {
+    "lemma": "TOFAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TOKİ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TOMA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TP",
@@ -53026,6 +53341,13 @@
     ]
   },
   {
+    "lemma": "TRY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TRYP",
     "pos": "ProperNoun",
     "attributes": [
@@ -53219,17 +53541,7 @@
     "attributes": []
   },
   {
-    "lemma": "TSK'dır",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TSKB",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TSKB'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -53291,6 +53603,13 @@
   },
   {
     "lemma": "TSN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TSO",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -53421,16 +53740,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "TSYD'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TSYD'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "TSÇV",
@@ -53607,16 +53916,6 @@
     "attributes": []
   },
   {
-    "lemma": "TTK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "TTK'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TTKB",
     "pos": "ProperNoun",
     "attributes": []
@@ -53718,11 +54017,6 @@
     ]
   },
   {
-    "lemma": "TTSG'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TTSM",
     "pos": "ProperNoun",
     "attributes": [
@@ -53735,11 +54029,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "TTSO'dan",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "TTSİS",
@@ -53824,6 +54113,27 @@
     "attributes": []
   },
   {
+    "lemma": "TUI",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TURDER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TURKOVAC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TURKSTAT",
     "pos": "ProperNoun",
     "attributes": []
@@ -53837,6 +54147,20 @@
     "lemma": "TUSAŞ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TUSKON",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TUİK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TV",
@@ -53905,11 +54229,6 @@
     ]
   },
   {
-    "lemma": "TVF'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TVG",
     "pos": "ProperNoun",
     "attributes": [
@@ -53971,11 +54290,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "TVNET'te",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "TVO",
@@ -54109,11 +54423,6 @@
     ]
   },
   {
-    "lemma": "TYB'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "TYBB",
     "pos": "ProperNoun",
     "attributes": [
@@ -54168,9 +54477,11 @@
     ]
   },
   {
-    "lemma": "TYP'den",
+    "lemma": "TYP",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TYS",
@@ -54213,11 +54524,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "TYÇ'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "TYÇP",
@@ -54339,6 +54645,11 @@
   },
   {
     "lemma": "TkMM",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Tlf.",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -54531,6 +54842,13 @@
     "attributes": []
   },
   {
+    "lemma": "TÜBİSAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TÜBİTAK",
     "pos": "ProperNoun",
     "attributes": []
@@ -54551,12 +54869,40 @@
     "attributes": []
   },
   {
+    "lemma": "TÜGVA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜGİAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TÜLOMSAŞ",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
+    "lemma": "TÜMKAYDER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TÜMOSAN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜMSİAD",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -54573,6 +54919,13 @@
     "attributes": []
   },
   {
+    "lemma": "TÜRGEV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TÜRKAK",
     "pos": "ProperNoun",
     "attributes": []
@@ -54581,6 +54934,20 @@
     "lemma": "TÜRKKOOP",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TÜRKONFED",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜRKPA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TÜRKPATENT",
@@ -54612,9 +54979,37 @@
     "attributes": []
   },
   {
+    "lemma": "TÜRMOB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TÜRSAB",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TÜRSAV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜSEB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜSİAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TÜTAV",
@@ -54625,6 +55020,20 @@
     "lemma": "TÜVASAŞ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TÜVTÜRK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TÜYAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TÜİK",
@@ -54647,14 +55056,40 @@
     "attributes": []
   },
   {
+    "lemma": "Tümh.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Tğm.",
     "pos": "ProperNoun",
     "attributes": []
   },
   {
+    "lemma": "TİAK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TİB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TİGEM",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TİHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TİHV",
@@ -54681,9 +55116,30 @@
     ]
   },
   {
+    "lemma": "TİS",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "TİSK",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "TİSKİ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "TİTCK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "TŞ",
@@ -54877,11 +55333,6 @@
     ]
   },
   {
-    "lemma": "UAÖ'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "UAÜ",
     "pos": "ProperNoun",
     "attributes": [
@@ -55017,21 +55468,6 @@
     ]
   },
   {
-    "lemma": "UBP'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "UBP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "UBP'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "UBS",
     "pos": "ProperNoun",
     "attributes": [
@@ -55047,6 +55483,13 @@
   },
   {
     "lemma": "UBYT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UCLA",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -55185,6 +55628,13 @@
     ]
   },
   {
+    "lemma": "UETD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "UETHF",
     "pos": "ProperNoun",
     "attributes": []
@@ -55207,6 +55657,13 @@
     "lemma": "UEİBB",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "UFC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "UFF",
@@ -55711,6 +56168,27 @@
     ]
   },
   {
+    "lemma": "UMH",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UMKE",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UML",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "UMT",
     "pos": "ProperNoun",
     "attributes": []
@@ -55798,6 +56276,13 @@
     "attributes": []
   },
   {
+    "lemma": "UNIFIL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "UNITAR",
     "pos": "ProperNoun",
     "attributes": [
@@ -55820,6 +56305,13 @@
     "lemma": "UNRRA",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "UNRWA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "UOB",
@@ -56003,11 +56495,6 @@
     ]
   },
   {
-    "lemma": "UPS'i",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "UPSC",
     "pos": "ProperNoun",
     "attributes": [
@@ -56067,6 +56554,11 @@
     ]
   },
   {
+    "lemma": "URL",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "US",
     "pos": "ProperNoun",
     "attributes": [
@@ -56091,9 +56583,42 @@
     "attributes": []
   },
   {
+    "lemma": "USD",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "USDC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "USDT",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "USDTRY",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "USF",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "USG",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "USHÖ",
@@ -56111,6 +56636,13 @@
     "lemma": "USÖ",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "UTC",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "UTKF",
@@ -56177,16 +56709,6 @@
     ]
   },
   {
-    "lemma": "UUİ'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "UUİ'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "UV",
     "pos": "ProperNoun",
     "attributes": [
@@ -56206,11 +56728,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "UVB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "UVC",
@@ -56339,6 +56856,20 @@
     ]
   },
   {
+    "lemma": "UX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "UYAP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "UYAÇM",
     "pos": "ProperNoun",
     "attributes": []
@@ -56410,11 +56941,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "UÖMO'da",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "UÜ",
@@ -56598,6 +57124,13 @@
     ]
   },
   {
+    "lemma": "VAR",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "VAS",
     "pos": "ProperNoun",
     "attributes": [
@@ -56606,6 +57139,13 @@
   },
   {
     "lemma": "VASER",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "VASKİ",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -56748,11 +57288,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "VC'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "VCA",
@@ -57011,6 +57546,13 @@
   },
   {
     "lemma": "VDW",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "VERBİS",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -57389,11 +57931,6 @@
     "attributes": []
   },
   {
-    "lemma": "VIP'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "VIPER",
     "pos": "ProperNoun",
     "attributes": [
@@ -57744,11 +58281,6 @@
     ]
   },
   {
-    "lemma": "VM'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "VMA",
     "pos": "ProperNoun",
     "attributes": [
@@ -57999,11 +58531,6 @@
     ]
   },
   {
-    "lemma": "VOC'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "VOD",
     "pos": "ProperNoun",
     "attributes": [
@@ -58159,16 +58686,6 @@
   },
   {
     "lemma": "VPN",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "VPN'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "VPN'lere",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -58395,11 +58912,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "VSD'ler",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "VSDC",
@@ -58708,16 +59220,6 @@
     ]
   },
   {
-    "lemma": "VUK'a",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "VUK'ta",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "VUL",
     "pos": "ProperNoun",
     "attributes": [
@@ -58938,6 +59440,13 @@
     ]
   },
   {
+    "lemma": "VİOP",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "VİR",
     "pos": "ProperNoun",
     "attributes": [
@@ -59011,6 +59520,13 @@
     "attributes": []
   },
   {
+    "lemma": "WAFA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "WAGO",
     "pos": "ProperNoun",
     "attributes": [
@@ -59072,11 +59588,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "WAN'ı",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "WANG",
@@ -59629,11 +60140,6 @@
     ]
   },
   {
-    "lemma": "WLTP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "WM",
     "pos": "ProperNoun",
     "attributes": [
@@ -59905,11 +60411,6 @@
     ]
   },
   {
-    "lemma": "WRC'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "WRF",
     "pos": "ProperNoun",
     "attributes": [
@@ -59964,11 +60465,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "WSJ'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "WSK",
@@ -61200,6 +61696,13 @@
     "attributes": []
   },
   {
+    "lemma": "YARSAV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "YAŞ",
     "pos": "ProperNoun",
     "attributes": [
@@ -61305,11 +61808,6 @@
     ]
   },
   {
-    "lemma": "YBO'da",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YBP",
     "pos": "ProperNoun",
     "attributes": [
@@ -61364,11 +61862,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "YBÜ'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "YBŞ",
@@ -61491,11 +61984,6 @@
     "attributes": []
   },
   {
-    "lemma": "YDK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YDKT",
     "pos": "ProperNoun",
     "attributes": [
@@ -61531,11 +62019,6 @@
     ]
   },
   {
-    "lemma": "YDP'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YDR",
     "pos": "ProperNoun",
     "attributes": [
@@ -61560,16 +62043,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "YDT'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "YDT'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "YDU",
@@ -61621,11 +62094,6 @@
     ]
   },
   {
-    "lemma": "YDÜ'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YDİK",
     "pos": "ProperNoun",
     "attributes": [
@@ -61634,6 +62102,20 @@
   },
   {
     "lemma": "YDİL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "YEDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "YEKDEM",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -61736,11 +62218,6 @@
     ]
   },
   {
-    "lemma": "YGM'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YGP",
     "pos": "ProperNoun",
     "attributes": [
@@ -61756,11 +62233,6 @@
   },
   {
     "lemma": "YGS'DE",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "YGS'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -61863,11 +62335,6 @@
     ]
   },
   {
-    "lemma": "YK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YKA",
     "pos": "ProperNoun",
     "attributes": [
@@ -61950,11 +62417,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "YKP'den",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "YKS",
@@ -62168,26 +62630,6 @@
     ]
   },
   {
-    "lemma": "YMM'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "YMM'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "YMM'lere",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "YMM'lik",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YMS",
     "pos": "ProperNoun",
     "attributes": [
@@ -62251,16 +62693,18 @@
     ]
   },
   {
-    "lemma": "YPJ",
+    "lemma": "YPG",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
   },
   {
-    "lemma": "YPJ'ye",
+    "lemma": "YPJ",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "YPK",
@@ -62377,11 +62821,6 @@
   },
   {
     "lemma": "YSK'YA",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "YSK'dır",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -62524,11 +62963,6 @@
     ]
   },
   {
-    "lemma": "YTM'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YTMK",
     "pos": "ProperNoun",
     "attributes": [
@@ -62555,11 +62989,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "YTP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "YTR",
@@ -62724,6 +63153,13 @@
     "attributes": []
   },
   {
+    "lemma": "YZ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "YZB",
     "pos": "ProperNoun",
     "attributes": [
@@ -62883,6 +63319,13 @@
     ]
   },
   {
+    "lemma": "YÖREX",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "YÖRSİAD",
     "pos": "ProperNoun",
     "attributes": [
@@ -62966,11 +63409,6 @@
     ]
   },
   {
-    "lemma": "YİBO'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "YİE",
     "pos": "ProperNoun",
     "attributes": [
@@ -63016,6 +63454,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Z",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "ZA",
@@ -63156,11 +63599,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ZDF'de",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "ZDHC",
@@ -63686,7 +64124,9 @@
   {
     "lemma": "atm",
     "pos": "Noun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "atm.",
@@ -63741,11 +64181,6 @@
   {
     "lemma": "bl.",
     "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "bmw",
-    "pos": "ProperNoun",
     "attributes": []
   },
   {
@@ -64009,6 +64444,11 @@
     "attributes": []
   },
   {
+    "lemma": "felse.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "fil",
     "pos": "Noun",
     "attributes": []
@@ -64235,16 +64675,6 @@
   },
   {
     "lemma": "kVA",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "kVA'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "kVA'ya",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -64484,6 +64914,11 @@
     "attributes": []
   },
   {
+    "lemma": "md.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "mec.",
     "pos": "Noun",
     "attributes": []
@@ -64591,6 +65026,11 @@
   {
     "lemma": "nm",
     "pos": "Noun",
+    "attributes": []
+  },
+  {
+    "lemma": "no.",
+    "pos": "ProperNoun",
     "attributes": []
   },
   {
@@ -65043,6 +65483,13 @@
     "attributes": []
   },
   {
+    "lemma": "ÇATES",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ÇAY-KUR",
     "pos": "ProperNoun",
     "attributes": []
@@ -65297,36 +65744,11 @@
     ]
   },
   {
-    "lemma": "ÇHC'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÇHC'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÇHC'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÇHC'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ÇHD",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ÇHD'li",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "ÇHGM",
@@ -65392,31 +65814,11 @@
     ]
   },
   {
-    "lemma": "ÇKP'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÇKP'yi",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ÇKS",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ÇKS'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÇKS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "ÇKYS",
@@ -65621,11 +66023,6 @@
     ]
   },
   {
-    "lemma": "ÇSM'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ÇSS",
     "pos": "ProperNoun",
     "attributes": [
@@ -65673,31 +66070,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ÇTSO'NUN",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÇTSO'YU",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÇTSO'da",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÇTSO'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÇTSO'ya",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "ÇTV",
@@ -65782,11 +66154,6 @@
     ]
   },
   {
-    "lemma": "ÇYDD'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ÇYE",
     "pos": "ProperNoun",
     "attributes": [
@@ -65818,11 +66185,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "Çev.",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "Çvş.",
@@ -65894,16 +66256,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ÖABT'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖABT'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "ÖDP",
@@ -66032,36 +66384,11 @@
     ]
   },
   {
-    "lemma": "ÖKC'den",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖKC'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖKC'lerin",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖKC'lerle",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ÖKK",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ÖKK'ya",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "ÖKM",
@@ -66186,26 +66513,6 @@
     ]
   },
   {
-    "lemma": "ÖSO'dan",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖSO'ya",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖSO'yla",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖSO'yu",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ÖSP",
     "pos": "ProperNoun",
     "attributes": [
@@ -66214,16 +66521,6 @@
   },
   {
     "lemma": "ÖSS",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖSS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖSS'yi",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -66254,26 +66551,11 @@
     "attributes": []
   },
   {
-    "lemma": "ÖSYM'ce",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ÖSYS",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ÖSYS'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖSYS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "ÖTV",
@@ -66307,16 +66589,6 @@
     ]
   },
   {
-    "lemma": "ÖYM'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖYM'lerin",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ÖYP",
     "pos": "ProperNoun",
     "attributes": [
@@ -66325,11 +66597,6 @@
   },
   {
     "lemma": "ÖYS",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "ÖYS'ye",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -66430,11 +66697,6 @@
     "attributes": []
   },
   {
-    "lemma": "ÖİB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ÖİBS",
     "pos": "ProperNoun",
     "attributes": [
@@ -66447,11 +66709,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ÖİDB'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "ÖİK",
@@ -66473,11 +66730,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "ÖİV'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "Ü",
@@ -66978,11 +67230,6 @@
     ]
   },
   {
-    "lemma": "İEF'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "İEGM",
     "pos": "ProperNoun",
     "attributes": []
@@ -67103,11 +67350,6 @@
     ]
   },
   {
-    "lemma": "İFM'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "İFMİB",
     "pos": "ProperNoun",
     "attributes": [
@@ -67150,16 +67392,6 @@
     ]
   },
   {
-    "lemma": "İFSAK'ta",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "İFSAK'ın",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "İG",
     "pos": "ProperNoun",
     "attributes": [
@@ -67172,11 +67404,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "İGA'ya",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "İGAM",
@@ -67334,11 +67561,6 @@
     ]
   },
   {
-    "lemma": "İGİAD'ın",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "İH",
     "pos": "ProperNoun",
     "attributes": [
@@ -67347,6 +67569,13 @@
   },
   {
     "lemma": "İHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İHAM",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -67377,11 +67606,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "İHD'ye",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "İHE",
@@ -67426,11 +67650,6 @@
     ]
   },
   {
-    "lemma": "İHH'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "İHK",
     "pos": "ProperNoun",
     "attributes": [
@@ -67450,16 +67669,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "İHL'ler",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "İHL'lere",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "İHM",
@@ -67687,6 +67896,13 @@
     ]
   },
   {
+    "lemma": "İKSV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "İKT",
     "pos": "ProperNoun",
     "attributes": [
@@ -67803,9 +68019,44 @@
     ]
   },
   {
+    "lemma": "İLKHA",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İLKSAN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İMF",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "İMKB",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "İMO",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İMSAD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "İO",
@@ -67978,9 +68229,37 @@
     "attributes": []
   },
   {
+    "lemma": "İSMEK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "İSO",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "İSPARK",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İSTAB",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İSU",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "İTB",
@@ -68099,16 +68378,6 @@
     ]
   },
   {
-    "lemma": "İYS'de",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "İYS'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "İYSAD",
     "pos": "ProperNoun",
     "attributes": [
@@ -68143,6 +68412,27 @@
   },
   {
     "lemma": "İYV",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İZAYDAŞ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İZBAN",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İZFAŞ",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -68202,6 +68492,11 @@
   },
   {
     "lemma": "İt.",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "İtal.",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -68305,9 +68600,11 @@
     ]
   },
   {
-    "lemma": "İİBF'de",
+    "lemma": "İİK",
     "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "İİP",
@@ -68338,14 +68635,11 @@
     ]
   },
   {
-    "lemma": "İİT'den",
+    "lemma": "İŞGEM",
     "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "İİT'ye",
-    "pos": "ProperNoun",
-    "attributes": []
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "İŞKUR",
@@ -68356,6 +68650,13 @@
     "lemma": "İŞOT",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "İŞİD",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "İşl.",
@@ -68406,6 +68707,13 @@
     "lemma": "ŞEHİR",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "ŞENEL",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "ŞFC",
@@ -68605,6 +68913,13 @@
     ]
   },
   {
+    "lemma": "ŞÖNİM",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "ŞÜ",
     "pos": "ProperNoun",
     "attributes": []
@@ -68631,1320 +68946,6 @@
     ]
   },
   {
-    "lemma": "şbu",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Tümh.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "İtal.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Arap.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "md.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "felse.",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "FETÖ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "YPG",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "URL",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "DEAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SEO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NFT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FED",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "VİOP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "USD",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "SMS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EYT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ETF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GPU",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HES",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SEC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KAP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CFD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BİST",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GYO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ETH",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜSİAD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FTX",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SUV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TEOG",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "VAR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DBP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TOMA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ABC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FOX",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SÖGİAD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ISS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EUR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TİB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DAÜ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KOAH",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HMK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SPD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KAYSO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CBDC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DLC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TSO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FDA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MIT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KOSB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İİK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SMA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NVIDIA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CİMER",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DAO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DOGE",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ASUS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BKM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EKAP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "IKEA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "IMDB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AKEL",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İKSV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DEHB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "OVP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜGVA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ANKA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "LÖSEV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "POS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "USDT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BOP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ANF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GKRY",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HPV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İŞİD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CDU",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NBC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ERP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TANAP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İZBAN",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜRGEV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "COO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MMO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AKOM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TOFAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "YZ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UFC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DEDAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DASK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MACD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HPG",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HAMAS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜYAP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TAYAD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CES",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ESPN",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CDC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ETA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BNB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TAV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TRY",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UYAP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "RES",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SEDAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GES",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DİTİB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AYT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UNRWA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CBS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SEAT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FARC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ATSO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CDS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "USDC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BİMER",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BTSO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CME",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İSPARK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NSAID",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NPC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NLP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İLKHA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "OKB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TCY",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KADEM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CSS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EOS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KGF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CSKA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DTK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İSU",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "IDC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TARSİM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ING",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "OKX",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KİPTAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "VERBİS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MASKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BSMV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DİHA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "IRNA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "OLED",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GDPR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ETBİS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UMH",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "IRS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CDN",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SASKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PAOK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "LAÜ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İZAYDAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ESP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DEVA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TİTCK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GATOB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TUSKON",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DEİK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AMG",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PMI",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "OSTİM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "POMEM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CMS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SOCAR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ARM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TMT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TESEV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ESET",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ASALA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İLKSAN",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FDP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FAVÖK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜMKAYDER",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GYODER",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İMF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HAARP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FİFA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AMATEM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "IŞID",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İMO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ASIC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TEKEL",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İMSAD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TEGV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AKSA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UTC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BCH",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GSLB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
     "lemma": "ŞİÖ",
     "pos": "ProperNoun",
     "attributes": [
@@ -69952,1498 +68953,7 @@
     ]
   },
   {
-    "lemma": "AMC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TENAA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FOMC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "WAFA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SATSO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EDHO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MAN",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AVAX",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜMSİAD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MEDAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ADR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PISA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "YÖREX",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TCL",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BUSKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TEU",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HADEP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CFTC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TURKOVAC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DSLR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EMDR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TİS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EMC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "IGTV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DİSİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ŞENEL",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SETA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TEMSA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İSMEK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ETÜ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜRKONFED",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "QSD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UMKE",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "YARSAV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KYÖD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KASKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FETO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EMEP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BEDAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TYP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AKTS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "USDTRY",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜVTÜRK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TEMAD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NHS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EMEA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EURUSD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FTP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MWC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CCD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MDF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KONDA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EKPSS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DİKO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KGK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SBK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TUİK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DAF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GEKA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MESKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ALTSO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ENKS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ASKF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MEBBİS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PİRHA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AMP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SIM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BİP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CFR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ETTK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TMZ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CYY",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CBOE",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AGİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PPK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UX",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TESKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CSC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ISP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TUI",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CMC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SYDV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TEI",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GAÜN",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EMITT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FOMO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PEROP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ADP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ÇATES",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BASF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SİP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TLD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BİLSEM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AHBAP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "YEKDEM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AKKM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SARS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KAGİDER",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ADX",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UCLA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ESC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FATF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SMMM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ETHA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AİDS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KW",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TİHA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ASAT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AKTAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PET",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SMDK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DAHOT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SEGBİS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TURDER",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "YEDAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ELAM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜSEB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BAKA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GESTAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜRMOB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PMS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DAB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DARPA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MMU",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İŞGEM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PASOK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AIPAC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EMO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FSM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CAGR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TLC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HBB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FTC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "RMMO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MENA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BASKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UETD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "GÜBRETAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NXT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NASDAQ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HAGB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PMYO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KADES",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ŞÖNİM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TİAK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ANHA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AGÜ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "OTP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "OGS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İHAM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "USG",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NCAA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KOEP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ISAF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UNIFIL",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜGİAD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ADC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "HAYTAP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KG",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DLL",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MAZLUMDER",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SONAR",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PARİBU",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BSC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EPİAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DEHAP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TEPAV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CBC",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AKK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MMORPG",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SEGA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ATS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DOKAP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BSH",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "DATÜB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AVEA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TİSKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EXXEN",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PEGIDA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SPF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İSTAB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SBKP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SMMMO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BGB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "İZFAŞ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PESCO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "UML",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "PYBS",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SOLOTÜRK",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜBİSAD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "SNP",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "KTSO",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ACM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "THODEX",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "MUÇEV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TARKEM",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "VASKİ",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FEMA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜRSAV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "BUSD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ADHD",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "NPT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "CCTV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ROI",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "AKİB",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "FIAT",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "EDF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "ABTTF",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "TÜRKPA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "Z",
+    "lemma": "şbu",
     "pos": "ProperNoun",
     "attributes": []
   }

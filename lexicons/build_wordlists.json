@@ -5943,7 +5943,7 @@
     "bağ.": "KC NB",
     "biy.": "KC N6",
     "bk.": "KC",
-    "bkz.": "KC NC",
+    "bkz.": "NC",
     "Bl.": "KC N7",
     "bl.": "KC N5",
     "Bld.": "KC N6",
@@ -6058,7 +6058,7 @@
     "Mür.": "KC NB",
     "müz.": "KC N8",
     "No.": "N9",
-    "no.": "KC N9",
+    "no.": "N9",
     "Nö.": "KC N6",
     "Nöb.": "KC ND",
     "Odt.": "KC NB",
@@ -6085,7 +6085,7 @@
     "sa.": "KC N8",
     "sat.": "KC NB",
     "Sb.": "KC NC",
-    "sf.": "KC N9",
+    "sf.": "N9",
     "Sl.": "KC N9",
     "Sn.": "KC NC",
     "sn.": "KC N6",
@@ -6141,14 +6141,13 @@
     "zm.": "KC N5",
     "Zool.": "KC N6",
     "zool.": "KC N6",
-    "Çev.": "KC",
-    "çev.": "KC N5",
+    "çev.": "N5",
     "çoğ.": "KC NA",
     "Çvş.": "KC NB",
     "öl.": "KC N6",
     "ölm.": "KC ND",
     "ör.": "KC N8",
-    "örn.": "KC N8",
+    "örn.": "N8",
     "öz.": "KC N5",
     "Öğr.": "KC ND",
     "Üni.": "KC N6",
@@ -6162,7 +6161,11 @@
     "İtal.": "KC N9",
     "Arap.": "KC N9 NB",
     "md.": "KC N6",
-    "felse.": "KC N6"
+    "felse.": "KC N6",
+    "Tlf.": "KC NA",
+    "Blv.": "KC NC",
+    "St.": "KC NB",
+    "P.tesi": "KC N6"
   },
   "proper_harmony_overrides": {
     "Trump": "B",
@@ -6624,6 +6627,9 @@
     "ADHD": "F",
     "ROI": "F",
     "FIAT": "B",
-    "ABTTF": "F"
+    "ABTTF": "F",
+    "DAEŞ": "F",
+    "DAİŞ": "F",
+    "ALS": "F"
   }
 }

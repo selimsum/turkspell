@@ -154,8 +154,9 @@ _V3_CHAR = LONG_TO_UTF8["V3"]
 _ING_FRONT_FLAGS = remap_flag_string("F1 A3 Y2 L2 R2 N3 I2 Q2 PF PU P3 P7 PP PW cl LI LK SZ CI CK SL".replace(" ", ""))
 _D2_CHAR = LONG_TO_UTF8["D2"]
 _CK_CHAR = LONG_TO_UTF8["CK"]
-_SPECIAL_EXTRA_CHARS = {LONG_TO_UTF8[f] for f in ("NE", "KC", "NS") if f in LONG_TO_UTF8}
+_SPECIAL_EXTRA_CHARS = {LONG_TO_UTF8[f] for f in ("NE", "KC", "NS", "FB") if f in LONG_TO_UTF8}
 NS_FLAG = LONG_TO_UTF8.get("NS", "")
+FB_FLAG = LONG_TO_UTF8.get("FB", "")
 _DERIV_STRIP_ON_DOTTED = {
     LONG_TO_UTF8[f]
     for f in ("LI", "LF", "LK", "LFK", "CI", "LCI", "SZ", "LSZ", "DL", "DT", "DE", "CK", "SL", "VC", "vc")
@@ -816,7 +817,7 @@ _PF_CHAR = LONG_TO_UTF8["PF"]
 UNIT_FLAG_MAP = {
     "cm": ACRO_F, "mm": ACRO_F, "km": ACRO_F, "dm": ACRO_F, "nm": ACRO_F,
     "ml": ACRO_F, "mL": ACRO_F, "cl": ACRO_F, "dl": ACRO_F, "hl": ACRO_F,
-    "lt": ACRO_F, "sn": ACRO_F,
+    "lt": ACRO_F, "sn": ACRO_F, "atm": ACRO_F,
     "kg": ACRO_B, "gr": ACRO_B, "mg": ACRO_B, "dg": ACRO_B, "cg": ACRO_B,
     "dk": ACRO_B, "yy": ACRO_B,
     "kr": ACRO_O, "krş": ACRO_O,
@@ -1163,6 +1164,8 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
 
     virtual_stem_heads = {w.split("/")[0] for w in VIRTUAL_STEMS}
     for head, flags in parsed_lines:
+        if FB_FLAG and FB_FLAG in flags:
+            continue
         head_lower = tr_lower(head)
         if head in virtual_stem_heads or " (" in head:
             continue
@@ -1686,7 +1689,7 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                 entry_n = f"{n}/{fl_al}"
             elif _is_derived_proper_noun(n, root_proper_set) and n not in custom_abbrevs_orig:
                 entry_n = f"{n}/{_derived_proper_flags(n, n_lower)}"
-            elif n and (n[0].isupper() or any(c.isupper() for c in n)) and not any(c in n for c in "0123456789."):
+            elif n and (n[0].isupper() or any(c.isupper() for c in n)) and not any(c in n for c in "0123456789.'"):
                 _p_ovr = PROPER_HARMONY_OVERRIDES.get(n)
                 if _p_ovr == "B":
                     proper_flags = remap_flag_string("CK CL pBN pBL pBR pBY pBA pBI pBP pBC".replace(" ", ""))
@@ -1754,6 +1757,12 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
         seen_head_words.add(_cap)
         added_compound_caps += 1
             
+    if FB_FLAG:
+        for _fb_word in ("BKZ.", "ÇEV.", "ÖRN.", "SF.", "NO."):
+            if _fb_word not in seen_head_words:
+                clean_entries.append(f"{_fb_word}/{FB_FLAG}")
+                seen_head_words.add(_fb_word)
+
     print(f"  Injected: {added_legit} legitimate missed words, {added_abbrevs} missing abbrevs, {added_names} missing names, {added_compound_caps} compound proper heads.")
     
     # 7. Deduplicate multi-line heads in .dic

@@ -89,7 +89,7 @@ def check_aff(path, errors, warnings, dic_body=None):
     header = {}
     for l in lines[:60]:
         p = l.split()
-        if len(p) == 2 and p[0] in ('SET', 'FLAG', 'NOSUGGEST', 'KEEPCASE', 'NEEDAFFIX', 'LANG'):
+        if len(p) == 2 and p[0] in ('SET', 'FLAG', 'NOSUGGEST', 'KEEPCASE', 'NEEDAFFIX', 'FORBIDDENWORD', 'LANG'):
             header[p[0]] = p[1]
 
     if header.get('SET') != 'UTF-8':
@@ -159,6 +159,7 @@ def check_aff(path, errors, warnings, dic_body=None):
             header.get('NOSUGGEST', ''),
             header.get('KEEPCASE', ''),
             header.get('NEEDAFFIX', ''),
+            header.get('FORBIDDENWORD', ''),
         } - {''}
         valid_flags = sfx_flags | special_flags
         dic_flags = set()

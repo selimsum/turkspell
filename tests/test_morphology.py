@@ -1280,6 +1280,39 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         accepted_inv, _ = check_words(invalid)
         self.assertEqual(accepted_inv, [], f"Step 16B illegal forms leaked: {accepted_inv}")
 
+    def test_step17_proper_nouns_and_abbreviations(self):
+        """Step 17B: P1 double-apostrophe fix, P2 dotted abbrevs, P3 clone purge, P4 acronyms & proper nouns."""
+        valid = [
+            # P2: standard dotted abbreviations (lowercase without KC accepts both lower & Title-case)
+            "no.", "No.", "no.lu", "bkz.", "Bkz.", "çev.", "Çev.", "örn.", "Örn.", "sf.", "Sf.",
+            "Tlf.", "Blv.", "St.", "Şb.", "P.tesi",
+            # P4: new verified acronyms & front-unrounded harmony (Bilge + FW2)
+            "DAEŞ", "DAEŞ'in", "DAEŞ'e", "DAEŞ'ten",
+            "DAİŞ", "DAİŞ'in", "DAİŞ'e",
+            "ALS", "ALS'nin", "ALS'ye", "ALS'de",
+            # P4: curated Track 5 proper nouns
+            "Forex'te", "Fed'in", "Hamas'ın", "Sputnik'in", "Excel'de", "Abdülhamid'in", "Telekom'un",
+            # Preserved genuine brand apostrophes, SI unit, dynamic Anıtkabir'i, & TDK homonyms
+            "Colin's", "Domino's", "McDonald's", "Kur'an", "Kur'an'da", "Anıtkabir'i", "atm", "mü", "fa", "be", "nato", "tüfe",
+        ]
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 17B valid forms rejected: {rejected}")
+
+        invalid = [
+            # P1: double-apostrophe leaks must remain 100% purged
+            "Aassm'de'de", "Aassm'de'ye", "Aet'ye'ye", "Aihm'ye'de", "Anıtkabir'i'de", "Aosb'de'de",
+            # P4: wrong acronym harmony
+            "DAEŞ'ta", "DAEŞ'tan", "DAİŞ'ta", "DAİŞ'tan", "ALS'da", "ALS'nın",
+            # P3: purged non-TDK, non-DD lowercase brand clones
+            "ipad", "icloud", "bmw",
+            # Forbidden ALL-CAPS dotted abbreviations (FORBIDDENWORD FB) & TDK-rejected Mehmed voicing
+            "BKZ.", "ÇEV.", "ÖRN.", "SF.", "NO.", "Mehmed'e", "Mehmed'i", "Mehmed'in",
+            # TDK-excluded dotted acronyms
+            "A.Ş.", "M.Ö.",
+        ]
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Step 17B illegal forms leaked: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()
