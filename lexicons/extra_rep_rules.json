@@ -6592,5 +6592,16 @@
   "REP ^yazyağmuru$ yaz_yağmuru",
   "REP ^yeniyazı$ yeni_yazı",
   "REP ^yolayrımı$ yol_ayrımı",
-  "REP ^özelkalem$ özel_kalem"
+  "REP ^özelkalem$ özel_kalem",
+  "REP T.C.' T.C.",
+  "REP Dr.' Dr.",
+  "REP Prof.' Prof.",
+  "REP Doç.' Doç.",
+  "REP yy.' yy.",
+  "REP a.g.e.' a.g.e.",
+  "REP vb.' vb.",
+  "REP vs.' vs.",
+  "REP Alm.' Alm.",
+  "REP İng.' İng.",
+  "REP Av.' Av."
 ]

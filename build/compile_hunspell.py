@@ -1465,9 +1465,9 @@ def compile_dictionary():
             new_dic_entries.append("T.C./KC")
             continue
 
-        # Dotted abbreviations and superscripts never take apostrophe proper-noun flags
-        if lkey.endswith('.') or any(c in SUPERSCRIPT_DIGITS for c in lkey):
-            if lkey in proper_nouns_to_flag:
+        # Dotted abbreviations, superscripts, and apostrophe-bearing lemmas never take apostrophe proper-noun flags
+        if lkey.endswith('.') or "'" in lkey or any(c in SUPERSCRIPT_DIGITS for c in lkey):
+            if lkey in proper_nouns_to_flag and "'" not in lkey:
                 cap_lemma = capitalize_word(lkey, lkey)
                 new_dic_entries.append(f"{cap_lemma}/KC")
             else:
@@ -1558,6 +1558,8 @@ def compile_dictionary():
         content = content.replace("NEEDAFFIX NE", f"NEEDAFFIX {LONG_TO_UTF8['NE']}")
     if "KEEPCASE KC" in content:
         content = content.replace("KEEPCASE KC", f"KEEPCASE {LONG_TO_UTF8['KC']}")
+    if "FORBIDDENWORD FB" in content:
+        content = content.replace("FORBIDDENWORD FB", f"FORBIDDENWORD {LONG_TO_UTF8['FB']}")
     lines = content.split('\n')
     new_lines = []
     for line in lines:

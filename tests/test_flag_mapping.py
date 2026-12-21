@@ -30,7 +30,7 @@ class TestFlagMappingStability(unittest.TestCase):
 
     def test_flag_count_and_uniqueness(self):
         """All long flags must map to unique UTF-8 characters."""
-        self.assertEqual(len(LONG_TO_UTF8), 204, f"Expected 204 flags, got {len(LONG_TO_UTF8)}")
+        self.assertEqual(len(LONG_TO_UTF8), 205, f"Expected 205 flags, got {len(LONG_TO_UTF8)}")
         # All flags except NE->X should have unique codepoints
         non_ne_values = [v for k, v in LONG_TO_UTF8.items() if k != "NE"]
         self.assertEqual(
