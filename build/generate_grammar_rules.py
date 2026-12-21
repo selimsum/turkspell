@@ -173,12 +173,32 @@ def sfx_copula(flag: str, strip: str, add: str, cond: str, rules: list):
         rules.append(sfx(flag, strip, add, cond))
         rules.append(sfx(flag, strip, f"{add}/{cop_flag}", cond))
 
-def sfx_ki(flag: str, strip: str, add: str, cond: str, rules: list, chain_copula: bool = True):
-    ki_inflections = [
-        '', 'ler', 'lerin', 'lere', 'lerde', 'lerden', 'lerle', 'lerce',
-        'leri', 'lerini', 'lerine', 'lerinde', 'lerinden', 'leriyle', 'lerinin',
-        'ni', 'ne', 'nde', 'nden', 'nin', 'yle', 'yse', 'dir', 'ydi', 'ymiş', 'yken',
-    ]
+KI_BASE_INFLECTIONS = [
+    '', 'ler', 'lerin', 'lere', 'lerde', 'lerden', 'lerle', 'lerce',
+    'leri', 'lerini', 'lerine', 'lerinde', 'lerinden', 'leriyle', 'lerinin',
+    'ni', 'ne', 'nde', 'nden', 'nin', 'yle', 'yse', 'dir', 'ydi', 'ymiş', 'yken',
+    'ndendir', 'lerdendir',
+    'lerimiz', 'lerimizi', 'lerimize', 'lerimizde', 'lerimizden', 'lerimizin', 'lerimizle',
+]
+KI_UNROUNDED_POSS = ['miz', 'mizin', 'mize', 'mizde', 'mizden', 'mizi', 'mizle']
+KI_ROUNDED_POSS = ['müz', 'müzün', 'müze', 'müzde', 'müzden', 'müzü', 'müzle']
+KEN_KI_SUFFIXES = ("", "ki", "kiler", "kini", "kine", "kinde", "kinden", "kinin", "kiyle")
+
+
+def sfx_ki(flag: str, strip: str, add: str, cond: str, rules: list, chain_copula: bool = True, use_ki_flag: bool = False):
+    if use_ki_flag and not add.endswith(('ki', 'kü')):
+        if chain_copula:
+            sfx_copula(flag, strip, add, cond, rules)
+            # sfx_copula's last emitted rule carries /{cop_flag}; append KI so both CL/cl and KI chain
+            last_parts = rules[-1].split()
+            last_parts[3] = last_parts[3] + "KI"
+            rules[-1] = " ".join(last_parts)
+        else:
+            rules.append(sfx(flag, strip, add, cond))
+            rules.append(sfx(flag, strip, f"{add}/KI", cond))
+        return
+
+    ki_inflections = KI_BASE_INFLECTIONS + (KI_ROUNDED_POSS if add.endswith('kü') else KI_UNROUNDED_POSS)
     
     if chain_copula:
         sfx_copula(flag, strip, add, cond, rules)
@@ -323,7 +343,7 @@ def gen_stem_flag(flag: str) -> str:
                 cond_str = voiced + strip_v
                 strip_str = voiced + strip_v
                 if is_ki:
-                    sfx_ki(flag, strip_str, add_base, cond_str, rules, chain_copula=True)
+                    sfx_ki(flag, strip_str, add_base, cond_str, rules, chain_copula=True, use_ki_flag=True)
                 else:
                     sfx_copula(flag, strip_str, add_base, cond_str, rules)
 
@@ -331,24 +351,24 @@ def gen_stem_flag(flag: str) -> str:
                 # Disjoint d->t vs intrinsic keep_d (soyadı/yeradı/göbekadı/özadı keep d; kanadı/tadı/kâğıdı devoice)
                 for cond_dev_d in ("[^a]dı", "[nt]adı"):
                     if is_ki:
-                        sfx_ki(flag, "dı", "t" + s, cond_dev_d, rules, chain_copula=True)
+                        sfx_ki(flag, "dı", "t" + s, cond_dev_d, rules, chain_copula=True, use_ki_flag=True)
                     else:
                         sfx_copula(flag, "dı", "t" + s, cond_dev_d, rules)
                 for cond_keep_d in ("soyadı", "yeradı", "göbekadı", "özadı"):
                     if is_ki:
-                        sfx_ki(flag, strip_v, s, cond_keep_d, rules, chain_copula=True)
+                        sfx_ki(flag, strip_v, s, cond_keep_d, rules, chain_copula=True, use_ki_flag=True)
                     else:
                         sfx_copula(flag, strip_v, s, cond_keep_d, rules)
 
                 # Disjoint ğ->k vs intrinsic keep_ğ (-yağı/-bağı/-dağı keep ğ; -ayağı/-kabağı/-dudağı/-odağı devoice)
                 for cond_dev_g in ("[^a]ğı", "[^ybd]ağı", "[^m]ayağı", "[ou]dağı", "[kt]abağı", "mbağı"):
                     if is_ki:
-                        sfx_ki(flag, "ğı", "k" + s, cond_dev_g, rules, chain_copula=True)
+                        sfx_ki(flag, "ğı", "k" + s, cond_dev_g, rules, chain_copula=True, use_ki_flag=True)
                     else:
                         sfx_copula(flag, "ğı", "k" + s, cond_dev_g, rules, )
                 for cond_keep_g in ("[^a]yağı", "mayağı", "[^ou]dağı", "[^am]bağı", "nabağı", "rabağı"):
                     if is_ki:
-                        sfx_ki(flag, strip_v, s, cond_keep_g, rules, chain_copula=True)
+                        sfx_ki(flag, strip_v, s, cond_keep_g, rules, chain_copula=True, use_ki_flag=True)
                     else:
                         sfx_copula(flag, strip_v, s, cond_keep_g, rules)
             
@@ -356,7 +376,7 @@ def gen_stem_flag(flag: str) -> str:
             add_base = s
             strip_str = strip_v
             if is_ki:
-                sfx_ki(flag, strip_str, add_base, cond_neg, rules, chain_copula=True)
+                sfx_ki(flag, strip_str, add_base, cond_neg, rules, chain_copula=True, use_ki_flag=True)
             else:
                 sfx_copula(flag, strip_str, add_base, cond_neg, rules)
                 
@@ -1051,13 +1071,7 @@ def gen_copula_plural_front(flag: str = "CV") -> str:
 
 def gen_ki_flag(flag: str = "KI") -> str:
     """Relative -ki clitic + its inflections"""
-    ki_inflections = [
-        '',   # bare -ki
-        'ler', 'lerin', 'lere', 'lerde', 'lerden', 'lerle', 'lerce',
-        'leri', 'lerini', 'lerine', 'lerinde', 'lerinden', 'leriyle', 'lerinin',
-        'ni', 'ne', 'nde', 'nden', 'nin', 'yle', 'yse', 'dir',
-        'ydi', 'ymiş', 'yken',
-    ]
+    ki_inflections = KI_BASE_INFLECTIONS + KI_UNROUNDED_POSS
     rules = []
     for infl in ki_inflections:
         rules.append(sfx(flag, "0", "ki" + infl, "."))
@@ -2642,30 +2656,30 @@ def gen_proper_flags() -> list[str]:
     ):
         # --- Genitive flag ---
         rules_N = []
-        sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   CONS_RE, rules_N)
-        sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}",  VOWEL_RE,  rules_N)
+        sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   CONS_RE, rules_N, use_ki_flag=True)
+        sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}",  VOWEL_RE,  rules_N, use_ki_flag=True)
         if flag_prefix in ("pB", "pO"):
-            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   "[eıiEİ]", rules_N)
+            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   "[eıiEİ]", rules_N, use_ki_flag=True)
         if flag_prefix == "pF":
-            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   ".", rules_N)
-            sfx_ki(f"{flag_prefix}N", "0", f"'ın",          ".", rules_N)
-            sfx_ki(f"{flag_prefix}N", "0", f"'un",          ".", rules_N)
-            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}",  "tl",          rules_N)
-            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}",  "TL",          rules_N)
+            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   ".", rules_N, use_ki_flag=True)
+            sfx_ki(f"{flag_prefix}N", "0", f"'ın",          ".", rules_N, use_ki_flag=True)
+            sfx_ki(f"{flag_prefix}N", "0", f"'un",          ".", rules_N, use_ki_flag=True)
+            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}",  "tl",          rules_N, use_ki_flag=True)
+            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}",  "TL",          rules_N, use_ki_flag=True)
         for cond_pattern in VOWEL_UNIT_CONDS:
-            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}", cond_pattern, rules_N)
+            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}", cond_pattern, rules_N, use_ki_flag=True)
         blocks.append(make_flag_block(f"{flag_prefix}N", unique(rules_N)))
 
         # --- Locative flag ---
         rules_L = []
-        sfx_ki(f"{flag_prefix}L", "0", f"'{loc_soft}", "[^çfhkpsştx]", rules_L)
-        sfx_ki(f"{flag_prefix}L", "0", f"'{loc_hard}", "[çfhkpsştxÇFHKPSŞTXC]", rules_L)
+        sfx_ki(f"{flag_prefix}L", "0", f"'{loc_soft}", "[^çfhkpsştx]", rules_L, use_ki_flag=True)
+        sfx_ki(f"{flag_prefix}L", "0", f"'{loc_hard}", "[çfhkpsştxÇFHKPSŞTXC]", rules_L, use_ki_flag=True)
         if flag_prefix == "pB":
             for byte_unit in ("GB", "MB", "TB", "KB", "PB"):
-                sfx_ki(f"{flag_prefix}L", "0", f"'{loc_hard}", byte_unit, rules_L)
-        sfx_ki(f"{flag_prefix}L", "0", f"'n{loc_soft}", VOWEL_RE, rules_L)
+                sfx_ki(f"{flag_prefix}L", "0", f"'{loc_hard}", byte_unit, rules_L, use_ki_flag=True)
+        sfx_ki(f"{flag_prefix}L", "0", f"'n{loc_soft}", VOWEL_RE, rules_L, use_ki_flag=True)
         for cond_pattern in VOWEL_UNIT_CONDS:
-            sfx_ki(f"{flag_prefix}L", "0", f"'n{loc_soft}", cond_pattern, rules_L)
+            sfx_ki(f"{flag_prefix}L", "0", f"'n{loc_soft}", cond_pattern, rules_L, use_ki_flag=True)
         blocks.append(make_flag_block(f"{flag_prefix}L", unique(rules_L)))
 
         prop_cop = "CL" if flag_prefix in ("pB", "pO") else "cl"
@@ -2806,13 +2820,13 @@ def gen_proper_flags() -> list[str]:
             sfx(f"{flag_prefix}P", "p", f"b{c_loc_suf}",      "p"),
             sfx(f"{flag_prefix}P", "p", f"b{c_abl_suf}/{prop_cop}",   "p"),
         ]
-        sfx_ki(f"{flag_prefix}P", "0", f"'{poss3_loc}",    CONS_RE, rules_P)
-        sfx_ki(f"{flag_prefix}P", "0", f"'{poss3_gen}",    CONS_RE, rules_P)
-        sfx_ki(f"{flag_prefix}P", "0", f"'{poss3_v_loc}",  VOWEL_RE, rules_P)
-        sfx_ki(f"{flag_prefix}P", "0", f"'{poss3_v_gen}",  VOWEL_RE, rules_P)
-        sfx_ki(f"{flag_prefix}P", "0", c_loc_suf,          CONS_RE, rules_P)
-        sfx_ki(f"{flag_prefix}P", "0", v_loc_suf_inst,     VOWEL_RE, rules_P)
-        sfx_ki(f"{flag_prefix}P", "k", f"ğ{c_loc_suf}",    "k", rules_P)
+        sfx_ki(f"{flag_prefix}P", "0", f"'{poss3_loc}",    CONS_RE, rules_P, use_ki_flag=True)
+        sfx_ki(f"{flag_prefix}P", "0", f"'{poss3_gen}",    CONS_RE, rules_P, use_ki_flag=True)
+        sfx_ki(f"{flag_prefix}P", "0", f"'{poss3_v_loc}",  VOWEL_RE, rules_P, use_ki_flag=True)
+        sfx_ki(f"{flag_prefix}P", "0", f"'{poss3_v_gen}",  VOWEL_RE, rules_P, use_ki_flag=True)
+        sfx_ki(f"{flag_prefix}P", "0", c_loc_suf,          CONS_RE, rules_P, use_ki_flag=True)
+        sfx_ki(f"{flag_prefix}P", "0", v_loc_suf_inst,     VOWEL_RE, rules_P, use_ki_flag=True)
+        sfx_ki(f"{flag_prefix}P", "k", f"ğ{c_loc_suf}",    "k", rules_P, use_ki_flag=True)
         if flag_prefix == "pF":
             rules_P.append(sfx(f"{flag_prefix}P", "0", f"'{poss3_vowel}/{prop_cop}", "tl"))
             rules_P.append(sfx(f"{flag_prefix}P", "0", f"'{poss3_vowel}/{prop_cop}", "TL"))
@@ -2981,7 +2995,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("cA", "0", "sak", "."), sfx("cA", "0", "sanız", "."), sfx("cA", "0", "salar", "."),
         sfx("cA", "0", "dır", "."), sfx("cA", "0", "dırlar", "."),
         sfx("cA", "0", "larmış", "."), sfx("cA", "0", "lardı", "."), sfx("cA", "0", "larsa", "."),
-        sfx("cA", "0", "larken", ".")
+        *[sfx("cA", "0", f"larken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ]
     blocks.append(make_verb_flag_block("cA", rules_cA))
 
@@ -2995,7 +3009,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("cE", "0", "sek", "."), sfx("cE", "0", "seniz", "."), sfx("cE", "0", "seler", "."),
         sfx("cE", "0", "dir", "."), sfx("cE", "0", "dirler", "."),
         sfx("cE", "0", "lermiş", "."), sfx("cE", "0", "lerdi", "."), sfx("cE", "0", "lerse", "."),
-        sfx("cE", "0", "lerken", ".")
+        *[sfx("cE", "0", f"lerken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ]
     blocks.append(make_verb_flag_block("cE", rules_cE))
 
@@ -3014,7 +3028,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("cU", "0", "dur", "."), sfx("cU", "0", "durlar", "."),
         sfx("cU", "0", "dır", "."), sfx("cU", "0", "dırlar", "."),
         sfx("cU", "0", "larmış", "."), sfx("cU", "0", "lardı", "."), sfx("cU", "0", "larsa", "."),
-        sfx("cU", "0", "larken", ".")
+        *[sfx("cU", "0", f"larken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ]
     blocks.append(make_verb_flag_block("cU", rules_cU))
 
@@ -3033,7 +3047,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("cI", "0", "dür", "."), sfx("cI", "0", "dürler", "."),
         sfx("cI", "0", "dir", "."), sfx("cI", "0", "dirler", "."),
         sfx("cI", "0", "lermiş", "."), sfx("cI", "0", "lerdi", "."), sfx("cI", "0", "lerse", "."),
-        sfx("cI", "0", "lerken", ".")
+        *[sfx("cI", "0", f"lerken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ]
     blocks.append(make_verb_flag_block("cI", rules_cI))
 
@@ -3071,12 +3085,19 @@ def generate_stage2_flags() -> list[str]:
                 extra.append(sfx(flag, "0", suf, "k"))
 
         # Singular substantivized forms for -mış/-miş/-muş/-müş (no k->ğ voicing)
+        s = sing_v_high
         for suf in (
-            v_low, sing_v_high, f"{sing_v_high}n",
+            v_low, s, f"{s}n",
             f"t{v_low}", f"t{v_low}n", f"l{v_low}",
             f"t{v_low}ki", f"t{v_low}kiler", f"t{v_low}kini", f"t{v_low}kine",
             f"t{v_low}kinde", f"t{v_low}kinden", f"t{v_low}kinin", f"t{v_low}kiyle",
             f"t{v_low}yd{pl_high}", f"t{v_low}ym{pl_high}ş", f"t{v_low}ys{v_low}",
+            # 3sg possessive case/copula chains (gelmişini, gelmişine, olmuşunu, görmüşünü)
+            f"{s}n{v_low}", f"{s}n{s}", f"{s}nd{v_low}", f"{s}nd{v_low}n",
+            f"{s}n{s}n", f"{s}yl{v_low}", f"{s}d{s}r",
+            # Plural-possessive case chains (yapılmışlarını, gelmişlerine)
+            f"{pl}{pl_high}n{v_low}", f"{pl}{pl_high}n{pl_high}", f"{pl}{pl_high}nd{v_low}",
+            f"{pl}{pl_high}nd{v_low}n", f"{pl}{pl_high}n{pl_high}n",
         ):
             extra.append(sfx(flag, "0", suf, "ş"))
 
@@ -3092,7 +3113,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("uA", "0", "sak", "."), sfx("uA", "0", "sanız", "."), sfx("uA", "0", "salar", "."),
         sfx("uA", "0", "tır", "."), sfx("uA", "0", "tırlar", "."),
         sfx("uA", "0", "larmış", "."), sfx("uA", "0", "lardı", "."), sfx("uA", "0", "larsa", "."),
-        sfx("uA", "0", "ken", ".")
+        *[sfx("uA", "0", f"ken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ] + _participle_substantive_rules("uA", is_back=True, has_k_part=True, sing_v_high="ı")
     blocks.append(make_verb_flag_block("uA", rules_uA))
 
@@ -3106,7 +3127,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("uE", "0", "sek", "."), sfx("uE", "0", "seniz", "."), sfx("uE", "0", "seler", "."),
         sfx("uE", "0", "tir", "."), sfx("uE", "0", "tirler", "."),
         sfx("uE", "0", "lermiş", "."), sfx("uE", "0", "lerdi", "."), sfx("uE", "0", "lerse", "."),
-        sfx("uE", "0", "ken", ".")
+        *[sfx("uE", "0", f"ken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ] + _participle_substantive_rules("uE", is_back=False, has_k_part=True, sing_v_high="i")
     blocks.append(make_verb_flag_block("uE", rules_uE))
 
@@ -3123,7 +3144,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("uO", "0", "tur", "."), sfx("uO", "0", "turlar", "."),
         sfx("uO", "0", "tır", "."), sfx("uO", "0", "tırlar", "."),
         sfx("uO", "0", "larmış", "."), sfx("uO", "0", "lardı", "."), sfx("uO", "0", "larsa", "."),
-        sfx("uO", "0", "ken", ".")
+        *[sfx("uO", "0", f"ken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ] + _participle_substantive_rules("uO", is_back=True, has_k_part=False, sing_v_high="u")
     blocks.append(make_verb_flag_block("uO", rules_uO))
 
@@ -3140,7 +3161,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("uU", "0", "tür", "."), sfx("uU", "0", "türler", "."),
         sfx("uU", "0", "tir", "."), sfx("uU", "0", "tirler", "."),
         sfx("uU", "0", "lermiş", "."), sfx("uU", "0", "lerdi", "."), sfx("uU", "0", "lerse", "."),
-        sfx("uU", "0", "ken", ".")
+        *[sfx("uU", "0", f"ken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ] + _participle_substantive_rules("uU", is_back=False, has_k_part=False, sing_v_high="ü")
     blocks.append(make_verb_flag_block("uU", rules_uU))
 
@@ -3154,7 +3175,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("vA", "0", "ysak", "."), sfx("vA", "0", "ysanız", "."), sfx("vA", "0", "ysalar", "."),
         sfx("vA", "0", "dır", "."), sfx("vA", "0", "dırlar", "."),
         sfx("vA", "0", "larmış", "."), sfx("vA", "0", "lardı", "."), sfx("vA", "0", "larsa", "."),
-        sfx("vA", "0", "yken", ".")
+        *[sfx("vA", "0", f"yken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ]
     blocks.append(make_verb_flag_block("vA", rules_vA))
 
@@ -3168,7 +3189,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("vE", "0", "ysek", "."), sfx("vE", "0", "yseniz", "."), sfx("vE", "0", "yseler", "."),
         sfx("vE", "0", "dir", "."), sfx("vE", "0", "dirler", "."),
         sfx("vE", "0", "lermiş", "."), sfx("vE", "0", "lerdi", "."), sfx("vE", "0", "lerse", "."),
-        sfx("vE", "0", "yken", ".")
+        *[sfx("vE", "0", f"yken{kki}", ".") for kki in KEN_KI_SUFFIXES]
     ]
     blocks.append(make_verb_flag_block("vE", rules_vE))
 
@@ -3180,6 +3201,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("pA", "0", "ndaki", "."), sfx("pA", "0", "ndakiler", "."), sfx("pA", "0", "ndakini", "."),
         sfx("pA", "0", "ndakine", "."), sfx("pA", "0", "ndakinde", "."), sfx("pA", "0", "ndakinden", "."),
         sfx("pA", "0", "ndakinin", "."), sfx("pA", "0", "ndakiyle", "."),
+        sfx("pA", "0", "ndandır", "."), sfx("pA", "0", "ndakindendir", "."), sfx("pA", "0", "ndakilerdendir", "."),
         sfx("pA", "0", "dır", "."), sfx("pA", "0", "ydı", "."), sfx("pA", "0", "ymış", "."), sfx("pA", "0", "ysa", "."),
         sfx("pA", "0", "ndaysa", ".")
     ]
@@ -3193,6 +3215,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("pE", "0", "ndeki", "."), sfx("pE", "0", "ndekiler", "."), sfx("pE", "0", "ndekini", "."),
         sfx("pE", "0", "ndekine", "."), sfx("pE", "0", "ndekinde", "."), sfx("pE", "0", "ndekinden", "."),
         sfx("pE", "0", "ndekinin", "."), sfx("pE", "0", "ndekiyle", "."),
+        sfx("pE", "0", "ndendir", "."), sfx("pE", "0", "ndekindendir", "."), sfx("pE", "0", "ndekilerdendir", "."),
         sfx("pE", "0", "dir", "."), sfx("pE", "0", "ydi", "."), sfx("pE", "0", "ymiş", "."), sfx("pE", "0", "yse", "."),
         sfx("pE", "0", "ndeyse", ".")
     ]
@@ -3206,6 +3229,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("pO", "0", "ndaki", "."), sfx("pO", "0", "ndakiler", "."), sfx("pO", "0", "ndakini", "."),
         sfx("pO", "0", "ndakine", "."), sfx("pO", "0", "ndakinde", "."), sfx("pO", "0", "ndakinden", "."),
         sfx("pO", "0", "ndakinin", "."), sfx("pO", "0", "ndakiyle", "."),
+        sfx("pO", "0", "ndandır", "."), sfx("pO", "0", "ndakindendir", "."), sfx("pO", "0", "ndakilerdendir", "."),
         sfx("pO", "0", "dur", "."), sfx("pO", "0", "dır", "."), sfx("pO", "0", "ydu", "."), sfx("pO", "0", "ydı", "."),
         sfx("pO", "0", "ymuş", "."), sfx("pO", "0", "ymış", "."), sfx("pO", "0", "ysa", "."),
         sfx("pO", "0", "ndaysa", ".")
@@ -3220,6 +3244,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("pU", "0", "ndeki", "."), sfx("pU", "0", "ndekiler", "."), sfx("pU", "0", "ndekini", "."),
         sfx("pU", "0", "ndekine", "."), sfx("pU", "0", "ndekinde", "."), sfx("pU", "0", "ndekinden", "."),
         sfx("pU", "0", "ndekinin", "."), sfx("pU", "0", "ndekiyle", "."),
+        sfx("pU", "0", "ndendir", "."), sfx("pU", "0", "ndekindendir", "."), sfx("pU", "0", "ndekilerdendir", "."),
         sfx("pU", "0", "dür", "."), sfx("pU", "0", "dir", "."), sfx("pU", "0", "ydü", "."), sfx("pU", "0", "ydi", "."),
         sfx("pU", "0", "ymüş", "."), sfx("pU", "0", "ymiş", "."), sfx("pU", "0", "yse", "."),
         sfx("pU", "0", "ndeyse", ".")
@@ -3234,6 +3259,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("qA", "0", "daki", "."), sfx("qA", "0", "dakiler", "."), sfx("qA", "0", "dakini", "."),
         sfx("qA", "0", "dakine", "."), sfx("qA", "0", "dakinde", "."), sfx("qA", "0", "dakinden", "."),
         sfx("qA", "0", "dakinin", "."), sfx("qA", "0", "dakiyle", "."),
+        sfx("qA", "0", "dandır", "."), sfx("qA", "0", "dakindendir", "."), sfx("qA", "0", "dakilerdendir", "."),
         sfx("qA", "0", "dır", "."), sfx("qA", "0", "dı", "."), sfx("qA", "0", "sa", "."),
         sfx("qA", "0", "daysa", ".")
     ]
@@ -3247,6 +3273,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("qE", "0", "deki", "."), sfx("qE", "0", "dekiler", "."), sfx("qE", "0", "dekini", "."),
         sfx("qE", "0", "dekine", "."), sfx("qE", "0", "dekinde", "."), sfx("qE", "0", "dekinden", "."),
         sfx("qE", "0", "dekinin", "."), sfx("qE", "0", "dekiyle", "."),
+        sfx("qE", "0", "dendir", "."), sfx("qE", "0", "dekindendir", "."), sfx("qE", "0", "dekilerdendir", "."),
         sfx("qE", "0", "dir", "."), sfx("qE", "0", "di", "."), sfx("qE", "0", "se", "."),
         sfx("qE", "0", "deyse", ".")
     ]
@@ -3260,6 +3287,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("qO", "0", "daki", "."), sfx("qO", "0", "dakiler", "."), sfx("qO", "0", "dakini", "."),
         sfx("qO", "0", "dakine", "."), sfx("qO", "0", "dakinde", "."), sfx("qO", "0", "dakinden", "."),
         sfx("qO", "0", "dakinin", "."), sfx("qO", "0", "dakiyle", "."),
+        sfx("qO", "0", "dandır", "."), sfx("qO", "0", "dakindendir", "."), sfx("qO", "0", "dakilerdendir", "."),
         sfx("qO", "0", "dur", "."), sfx("qO", "0", "dır", "."), sfx("qO", "0", "du", "."), sfx("qO", "0", "dı", "."),
         sfx("qO", "0", "sa", "."), sfx("qO", "0", "daysa", ".")
     ]
@@ -3273,6 +3301,7 @@ def generate_stage2_flags() -> list[str]:
         sfx("qU", "0", "deki", "."), sfx("qU", "0", "dekiler", "."), sfx("qU", "0", "dekini", "."),
         sfx("qU", "0", "dekine", "."), sfx("qU", "0", "dekinde", "."), sfx("qU", "0", "dekinden", "."),
         sfx("qU", "0", "dekinin", "."), sfx("qU", "0", "dekiyle", "."),
+        sfx("qU", "0", "dendir", "."), sfx("qU", "0", "dekindendir", "."), sfx("qU", "0", "dekilerdendir", "."),
         sfx("qU", "0", "dür", "."), sfx("qU", "0", "dir", "."), sfx("qU", "0", "dü", "."), sfx("qU", "0", "di", "."),
         sfx("qU", "0", "se", "."), sfx("qU", "0", "deyse", ".")
     ]
@@ -3330,24 +3359,27 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     def add_r(strip_str, add_str, cond_str):
         rules.append(sfx(flag, strip_str, add_str, cond_str))
 
-    p_pres = ["", "um", "sun", "uz", "sunuz", "lar", "lardır"]
+    p_pres = ["", "um", "sun", "uz", "sunuz", "sunuzdur", "lar", "lardır"]
 
     # 1. PRESENT CONTINUOUS: -ıyor / -iyor / -uyor / -üyor
     if is_narrow:
         add_r("emek", f"iyor/{cop_pres}", "[dy]emek")
-        add_r("emek", "iyorken", "[dy]emek")
+        for kki in KEN_KI_SUFFIXES:
+            add_r("emek", f"iyorken{kki}", "[dy]emek")
         for p in p_pres:
             add_r("emek", f"iyor{p}", "[dy]emek")
     elif flag == "VH":
         for v_s in ["emek", "ümek"]:
             add_r(v_s, f"üyor/{cop_pres}", v_s)
-            add_r(v_s, "üyorken", v_s)
+            for kki in KEN_KI_SUFFIXES:
+                add_r(v_s, f"üyorken{kki}", v_s)
             for p in p_pres:
                 add_r(v_s, f"üyor{p}", v_s)
     elif flag == "VS":
         for v_s in ["amak", "umak"]:
             add_r(v_s, f"uyor/{cop_pres}", v_s)
-            add_r(v_s, "uyorken", v_s)
+            for kki in KEN_KI_SUFFIXES:
+                add_r(v_s, f"uyorken{kki}", v_s)
             for p in p_pres:
                 add_r(v_s, f"uyor{p}", v_s)
     elif is_vowel_stem:
@@ -3355,17 +3387,20 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         for v_s in v_strip_list:
             v_h = "ı" if v_s in ("amak", "ımak") else "i"
             add_r(v_s, f"{v_h}yor/{cop_pres}", v_s)
-            add_r(v_s, f"{v_h}yorken", v_s)
+            for kki in KEN_KI_SUFFIXES:
+                add_r(v_s, f"{v_h}yorken{kki}", v_s)
             for p in p_pres:
                 add_r(v_s, f"{v_h}yor{p}", v_s)
     elif is_voicing:
         add_r(f"t{strip}", f"d{v_high}yor/{cop_pres}", f"t{strip}")
-        add_r(f"t{strip}", f"d{v_high}yorken", f"t{strip}")
+        for kki in KEN_KI_SUFFIXES:
+            add_r(f"t{strip}", f"d{v_high}yorken{kki}", f"t{strip}")
         for p in p_pres:
             add_r(f"t{strip}", f"d{v_high}yor{p}", f"t{strip}")
     else:
         add_r(strip, f"{v_high}yor/{cop_pres}", strip)
-        add_r(strip, f"{v_high}yorken", strip)
+        for kki in KEN_KI_SUFFIXES:
+            add_r(strip, f"{v_high}yorken{kki}", strip)
         for p in p_pres:
             add_r(strip, f"{v_high}yor{p}", strip)
 
@@ -3636,7 +3671,8 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     # 9. AORIST (for vowel stems, narrow verbs, and voicing stems)
     if is_narrow:
         add_r(strip, "r/cE", strip)
-        add_r(strip, "rken", strip)
+        for kki in KEN_KI_SUFFIXES:
+            add_r(strip, f"rken{kki}", strip)
         add_r(strip, f"rc{v_low}s{unrounded_high}n{v_low}", strip)
         for p in ["", "im", "sin", "iz", "siniz", "ler"]:
             add_r(strip, f"r{p}", strip)
@@ -3645,7 +3681,8 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         add_r(strip, "r/cI", "ümek")
         add_r(strip, "r", strip)
         add_r(strip, f"rl{v_low}r", strip)
-        add_r(strip, "rken", strip)
+        for kki in KEN_KI_SUFFIXES:
+            add_r(strip, f"rken{kki}", strip)
         add_r(strip, f"rc{v_low}s{unrounded_high}n{v_low}", strip)
         for v_h_curr, cond_curr in [("i", "emek"), ("ü", "ümek")]:
             add_r(strip, f"r{v_h_curr}m", cond_curr)
@@ -3657,7 +3694,8 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         add_r(strip, "r/cU", "umak")
         add_r(strip, "r", strip)
         add_r(strip, f"rl{v_low}r", strip)
-        add_r(strip, "rken", strip)
+        for kki in KEN_KI_SUFFIXES:
+            add_r(strip, f"rken{kki}", strip)
         add_r(strip, f"rc{v_low}s{unrounded_high}n{v_low}", strip)
         for v_h_curr, cond_curr in [("ı", "amak"), ("u", "umak")]:
             add_r(strip, f"r{v_h_curr}m", cond_curr)
@@ -3666,7 +3704,8 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
             add_r(strip, f"rs{v_h_curr}n{v_h_curr}z", cond_curr)
     elif is_vowel_stem:
         add_r(strip, f"r/{cop_aor}", strip)
-        add_r(strip, "rken", strip)
+        for kki in KEN_KI_SUFFIXES:
+            add_r(strip, f"rken{kki}", strip)
         add_r(strip, f"rc{v_low}s{unrounded_high}n{v_low}", strip)
         for p in ["", f"{v_high}m", f"s{v_high}n", f"{v_high}z", f"s{v_high}n{v_high}z", f"l{v_low}r"]:
             add_r(strip, f"r{p}", strip)
@@ -3674,7 +3713,8 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         aor_c_vow = "a" if back else "e"
         add_r(f"t{strip}", f"d{aor_c_vow}r/{neg_cop_aor}", f"t{strip}")
         add_r(f"t{strip}", f"d{aor_c_vow}r", f"t{strip}")
-        add_r(f"t{strip}", f"d{aor_c_vow}rken", f"t{strip}")
+        for kki in KEN_KI_SUFFIXES:
+            add_r(f"t{strip}", f"d{aor_c_vow}rken{kki}", f"t{strip}")
         add_r(f"t{strip}", f"d{aor_c_vow}rc{v_low}s{unrounded_high}n{v_low}", f"t{strip}")
         add_r(f"t{strip}", f"d{aor_c_vow}r{unrounded_high}m", f"t{strip}")
         add_r(f"t{strip}", f"d{aor_c_vow}rs{unrounded_high}n", f"t{strip}")
@@ -3706,7 +3746,13 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         f"m{unrounded_high}ş",
         f"d{unrounded_high}r",
         f"l{v_low}rd{unrounded_high}r",
-        f"l{v_low}rd{v_low}nd{unrounded_high}"
+        f"l{v_low}rd{v_low}nd{unrounded_high}",
+        f"l{v_low}",
+        f"d{v_low}ki",
+        f"d{v_low}kiler",
+        f"d{v_low}nd{unrounded_high}r",
+        f"l{v_low}rd{v_low}ki",
+        f"l{v_low}r{unrounded_high}nd{v_low}ki",
     ]
 
     # Subject Participle (-an / -en)
@@ -3777,14 +3823,23 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
             add_r(ici_strip, form, ici_cond)
 
     def add_pl_part_poss(s_strip: str, base_kl_r_i: str, s_cond: str):
+        q_flag = "qA" if back else "qE"
         for poss_p in [
             f"{base_kl_r_i}m",
             f"{base_kl_r_i}n",
             f"{base_kl_r_i}m{unrounded_high}z",
             f"{base_kl_r_i}n{unrounded_high}z",
         ]:
-            for c_p in ["", f"{unrounded_high}", f"{v_low}", f"d{v_low}", f"d{v_low}n", f"{unrounded_high}n", f"l{v_low}"]:
-                add_r(s_strip, f"{poss_p}{c_p}", s_cond)
+            if flag not in ("VB", "VF"):
+                add_r(s_strip, f"{poss_p}/{q_flag}", s_cond)
+                add_r(s_strip, poss_p, s_cond)
+            else:
+                for c_p in [
+                    "", f"{unrounded_high}", f"{v_low}", f"d{v_low}", f"d{v_low}n", f"{unrounded_high}n", f"l{v_low}",
+                    f"d{v_low}ki", f"d{v_low}kiler", f"d{v_low}kini", f"d{v_low}kine",
+                    f"d{v_low}kinde", f"d{v_low}kinden", f"d{v_low}kinin", f"d{v_low}kiyle",
+                ]:
+                    add_r(s_strip, f"{poss_p}{c_p}", s_cond)
 
     def add_is_verbal_noun(s_strip: str, is_base: str, s_cond: str, v_h: str):
         p3_f = "pO" if (back and v_h == "u") else ("pA" if back else ("pU" if v_h == "ü" else "pE"))
@@ -4089,13 +4144,15 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     neg_suf = f"m{v_low}"
     # Neg Pres Cont: yapmıyor, tutmuyor, tutmıyor
     add_r(strip, f"m{unrounded_high}yor/{cop_pres}", strip)
-    add_r(strip, f"m{unrounded_high}yorken", strip)
+    for kki in KEN_KI_SUFFIXES:
+        add_r(strip, f"m{unrounded_high}yorken{kki}", strip)
     for p in p_pres:
         add_r(strip, f"m{unrounded_high}yor{p}", strip)
 
     if round_v:
         add_r(strip, f"m{v_high}yor/{cop_pres}", strip)
-        add_r(strip, f"m{v_high}yorken", strip)
+        for kki in KEN_KI_SUFFIXES:
+            add_r(strip, f"m{v_high}yorken{kki}", strip)
         for p in p_pres:
             add_r(strip, f"m{v_high}yor{p}", strip)
         
@@ -4164,7 +4221,8 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     add_r(strip, f"{neg_suf}y{v_low}l{unrounded_high}", strip)
     add_r(strip, f"{neg_suf}ks{unrounded_high}z{unrounded_high}n", strip)
     add_r(strip, f"{neg_suf}s{unrounded_high}z{unrounded_high}n", strip)
-    add_r(strip, f"{neg_suf}zken", strip)
+    for kki in KEN_KI_SUFFIXES:
+        add_r(strip, f"{neg_suf}zken{kki}", strip)
 
     # Neg Progressive & Infinitives
     add_r(strip, f"{neg_suf}m{v_low}k", strip)
@@ -4274,7 +4332,8 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
 
     # Inab Pres Cont: yapamıyor, tutamıyor, anlatamıyorsak
     add_r(inab_strip, f"{inab_p}{unrounded_high}yor/{cop_pres}", inab_cond)
-    add_r(inab_strip, f"{inab_p}{unrounded_high}yorken", inab_cond)
+    for kki in KEN_KI_SUFFIXES:
+        add_r(inab_strip, f"{inab_p}{unrounded_high}yorken{kki}", inab_cond)
     for p in p_pres:
         add_r(inab_strip, f"{inab_p}{unrounded_high}yor{p}", inab_cond)
 
@@ -4315,7 +4374,8 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     add_r(inab_strip, f"{inab_p}{v_low}y{unrounded_high}z", inab_cond)
     add_r(inab_strip, f"{inab_p}{v_low}zs{unrounded_high}n{unrounded_high}z", inab_cond)
     add_r(inab_strip, f"{inab_p}{v_low}zl{v_low}r", inab_cond)
-    add_r(inab_strip, f"{inab_p}{v_low}zken", inab_cond)
+    for kki in KEN_KI_SUFFIXES:
+        add_r(inab_strip, f"{inab_p}{v_low}zken{kki}", inab_cond)
     add_r(inab_strip, f"{inab_p}{v_low}zc{v_low}s{unrounded_high}n{v_low}", inab_cond)
     for c_case in [f"{v_low}", f"{unrounded_high}", f"d{v_low}n", f"d{v_low}", f"{unrounded_high}n"]:
         add_r(inab_strip, f"{inab_p}{v_low}z{c_case}", inab_cond)
@@ -4364,6 +4424,9 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     add_r(inab_strip, f"{inab_p}{v_low}m{v_low}n{unrounded_high}n", inab_cond)
     for p in ["", f"y{unrounded_high}m", f"s{unrounded_high}n", f"y{unrounded_high}z", f"s{unrounded_high}n{unrounded_high}z", f"l{v_low}r"]:
         add_r(inab_strip, f"{inab_p}{v_low}m{v_low}kt{v_low}{p}", inab_cond)
+
+    # Inab Verbal Noun (-amayış / -emeyiş: olamayışı, olamayışımız, olamayışının)
+    add_is_verbal_noun(inab_strip, f"{inab_p}{v_low}y{unrounded_high}ş", inab_cond, unrounded_high)
 
     # Inab Participles & Converbs: geçemediğinin, bitirilemeyince
     add_r(inab_strip, f"{inab_p}{v_low}d{unrounded_high}ğ{unrounded_high}/{neg_part_3sg}", inab_cond)
@@ -4442,7 +4505,8 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     add_r(pot_strip, f"{pot_p}iriz", pot_cond)
     add_r(pot_strip, f"{pot_p}irsiniz", pot_cond)
     add_r(pot_strip, f"{pot_p}irler", pot_cond)
-    add_r(pot_strip, f"{pot_p}irken", pot_cond)
+    for kki in KEN_KI_SUFFIXES:
+        add_r(pot_strip, f"{pot_p}irken{kki}", pot_cond)
     add_r(pot_strip, f"{pot_p}ircesine", pot_cond)
     # Past
     add_r(pot_strip, f"{pot_p}di/sE", pot_cond)
@@ -4465,8 +4529,10 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     add_r(pot_strip, f"{pot_p}iyorsun", pot_cond)
     add_r(pot_strip, f"{pot_p}iyoruz", pot_cond)
     add_r(pot_strip, f"{pot_p}iyorsunuz", pot_cond)
+    add_r(pot_strip, f"{pot_p}iyorsunuzdur", pot_cond)
     add_r(pot_strip, f"{pot_p}iyorlar", pot_cond)
-    add_r(pot_strip, f"{pot_p}iyorken", pot_cond)
+    for kki in KEN_KI_SUFFIXES:
+        add_r(pot_strip, f"{pot_p}iyorken{kki}", pot_cond)
     # Future
     add_r(pot_strip, f"{pot_p}ecek/uE", pot_cond)
     add_r(pot_strip, f"{pot_p}ecek", pot_cond)
@@ -4554,8 +4620,12 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
     add_r(pot_strip, f"{pot_p}ecekleri", pot_cond)
     for base_pot_pl in [f"{pot_p}dikleri", f"{pot_p}ecekleri"]:
         for poss_p in [f"{base_pot_pl}m", f"{base_pot_pl}n", f"{base_pot_pl}miz", f"{base_pot_pl}niz"]:
-            for c_p in ["", "i", "e", "de", "den", "in", "le"]:
-                add_r(pot_strip, f"{poss_p}{c_p}", pot_cond)
+            if flag not in ("VB", "VF"):
+                add_r(pot_strip, f"{poss_p}/qE", pot_cond)
+                add_r(pot_strip, poss_p, pot_cond)
+            else:
+                for c_p in ["", "i", "e", "de", "den", "in", "le"]:
+                    add_r(pot_strip, f"{poss_p}{c_p}", pot_cond)
     for pe in [
         "", "ler", "leri", "lere", "lerde", "lerden", "lerin", "leriyle",
         "i", "e", "de", "den", "in", "yle"
@@ -4700,11 +4770,21 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         # Substantivized negative aorist participles (vazgeçilmezi, vazgeçilmezidir, vazgeçilmezleri, vazgeçilmezlerinden, vazgeçilmezlerindendir)
         for part_suf in [
             f"{unrounded_high}", f"{unrounded_high}d{unrounded_high}r",
+            f"{unrounded_high}m", f"{unrounded_high}n",
+            f"{unrounded_high}m{unrounded_high}z", f"{unrounded_high}n{unrounded_high}z",
             f"l{v_low}r{unrounded_high}", f"l{v_low}r{unrounded_high}n{v_low}",
             f"l{v_low}r{unrounded_high}nd{v_low}", f"l{v_low}r{unrounded_high}nd{v_low}n",
             f"l{v_low}r{unrounded_high}nd{v_low}nd{unrounded_high}r",
             f"l{v_low}r{unrounded_high}n", f"l{v_low}r{unrounded_high}n{unrounded_high}",
             f"l{v_low}r{unrounded_high}n{unrounded_high}n",
+            f"l{v_low}r{unrounded_high}m", f"l{v_low}r{unrounded_high}n",
+            f"l{v_low}r{unrounded_high}m{unrounded_high}z", f"l{v_low}r{unrounded_high}n{unrounded_high}z",
+            f"l{v_low}r{unrounded_high}m{unrounded_high}", f"l{v_low}r{unrounded_high}m{v_low}",
+            f"l{v_low}r{unrounded_high}md{v_low}", f"l{v_low}r{unrounded_high}md{v_low}n",
+            f"l{v_low}r{unrounded_high}m{unrounded_high}z{unrounded_high}",
+            f"l{v_low}r{unrounded_high}m{unrounded_high}z{v_low}",
+            f"l{v_low}r{unrounded_high}m{unrounded_high}zd{v_low}",
+            f"l{v_low}r{unrounded_high}m{unrounded_high}zd{v_low}n",
             f"{v_low}", f"d{v_low}", f"d{v_low}n", f"d{v_low}nd{unrounded_high}r",
         ]:
             add_r(pass_strip, f"{pass_p}m{v_low}z{part_suf}", pass_cond)
@@ -4720,7 +4800,9 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         for pe_pass in [
             "", f"l{v_low}r", f"l{v_low}r{unrounded_high}", f"l{v_low}r{v_low}",
             f"l{v_low}rd{v_low}", f"l{v_low}rd{v_low}n", f"l{v_low}r{unrounded_high}n",
-            f"{unrounded_high}", f"{v_low}", f"d{v_low}", f"d{v_low}n", f"{unrounded_high}n"
+            f"{unrounded_high}", f"{v_low}", f"d{v_low}", f"d{v_low}n", f"{unrounded_high}n",
+            f"l{v_low}", f"l{v_low}rl{v_low}", f"d{v_low}ki", f"d{v_low}kiler",
+            f"d{v_low}nd{unrounded_high}r", f"l{v_low}rd{v_low}ki",
         ]:
             add_r(pass_strip, f"{pass_p}{v_low}n{pe_pass}", pass_cond)
         add_r(pass_strip, f"{pass_p}d{v_high}ğ{v_high}/{part_3sg}", pass_cond)
@@ -4769,6 +4851,7 @@ def generate_verb_stage1_block(flag: str, back: bool, round_v: bool, is_vowel_st
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}y{v_low}c{v_low}k", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}m{v_low}s{unrounded_high}/{vn_part_3sg}", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}m{v_low}s{unrounded_high}", pass_cond)
+        add_is_verbal_noun(pass_strip, f"{pass_p}{v_low}m{v_low}y{unrounded_high}ş", pass_cond, unrounded_high)
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}d{unrounded_high}ğ{unrounded_high}/{neg_part_3sg}", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}d{unrounded_high}ğ{unrounded_high}", pass_cond)
         add_r(pass_strip, f"{pass_p}{v_low}m{v_low}y{v_low}n", pass_cond)
@@ -4794,7 +4877,8 @@ def generate_aorist_subflag_block(flag: str, aor_vowel: str, is_back: bool, stri
     # Positive Aorist
     rules.append(sfx(flag, strip, f"{aor_vowel}r/{cop_aor}", strip))
     rules.append(sfx(flag, strip, f"{aor_vowel}r", strip))
-    rules.append(sfx(flag, strip, f"{aor_vowel}rken", strip))
+    for kki in KEN_KI_SUFFIXES:
+        rules.append(sfx(flag, strip, f"{aor_vowel}rken{kki}", strip))
     rules.append(sfx(flag, strip, f"{aor_vowel}rc{v_low}s{neg_unrounded_high}n{v_low}", strip))
     rules.append(sfx(flag, strip, f"{aor_vowel}r{p_high}m", strip))
     rules.append(sfx(flag, strip, f"{aor_vowel}rs{p_high}n", strip))
@@ -4820,7 +4904,8 @@ def generate_aorist_subflag_block(flag: str, aor_vowel: str, is_back: bool, stri
     rules.append(sfx(flag, strip, f"{neg_suf}y{neg_unrounded_high}z", strip))
     rules.append(sfx(flag, strip, f"{neg_suf}zs{neg_unrounded_high}n{neg_unrounded_high}z", strip))
     rules.append(sfx(flag, strip, f"{neg_suf}zl{v_low}r", strip))
-    rules.append(sfx(flag, strip, f"{neg_suf}zken", strip))
+    for kki in KEN_KI_SUFFIXES:
+        rules.append(sfx(flag, strip, f"{neg_suf}zken{kki}", strip))
     rules.append(sfx(flag, strip, f"{neg_suf}zc{v_low}s{neg_unrounded_high}n{v_low}", strip))
     for c_case in [f"{v_low}", f"{neg_unrounded_high}", f"d{v_low}n", f"d{v_low}", f"{neg_unrounded_high}n"]:
         rules.append(sfx(flag, strip, f"{neg_suf}z{c_case}", strip))
