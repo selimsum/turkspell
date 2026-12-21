@@ -1220,6 +1220,66 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         accepted_inv, _ = check_words(invalid)
         self.assertEqual(accepted_inv, [], f"Illegal substantivized participle forms leaked: {accepted_inv}")
 
+    def test_step16_suffix_chains_and_participles(self):
+        """Step 16B: Verifies the 8 Track A Tier 1 suffix-chain/participle families and Bonus B1 (-iyorsunuzdur)."""
+        valid = [
+            # verb_kenki
+            "yaparkenki", "çalışırkenki", "alırkenki", "söylerkenki", "izlerkenki",
+            "olmuşkenki", "yapacakkenki", "geliyorkenki", "yaparkenkinden", "çalışırkenkiler",
+            # verb_an_instr_ki
+            "bitenle", "yapanla", "ölenle", "edilenle", "yapılanla",
+            "yapandaki", "bitendeki", "bitendekiler", "yapandandır",
+            "yapanlardaki", "yapanlarındaki", "edilenlerdeki",
+            # verb_dik_dandir_ki
+            "olduğundandır", "olduğumdandır", "geldiğindendir", "yapmadığındandır",
+            "bilmediğindendir", "gördüğündendir", "olduğundakindendir",
+            # verb_mis_poss_case
+            "gelmişini", "gelmişine", "eskimişine", "genişletilmişine",
+            "inmişini", "olmuşunu", "görmüşünü", "yapılmışlarını",
+            # verb_amayis
+            "olamayışı", "olamayışımız", "çıkamayışı", "edilemeyişi",
+            "olamayışının", "yapılamayışı", "görülemeyişi",
+            # verb_maz_poss (passive substantivized -mAz/-mEz)
+            "vazgeçilmezim", "vazgeçilmezimiz", "vazgeçilmezlerimiz",
+            "vazgeçilmezlerim", "vazgeçilmezlerimizi", "unutulmazım",
+            # verb_acak_poss_ki
+            "yapacaklarımdaki", "yapacaklarımızdaki", "edeceklerimdeki",
+            "göreceklerimizdeki", "yaptıklarımdaki", "bilmediklerimdeki",
+            # noun_daki_ext
+            "evdekindendir", "evdekilerdendir", "evdekimiz",
+            "evdekilerimiz", "evdekilerimizi", "dünkümüz", "dünkülerdendir",
+            # Bonus B1: -iyorsunuzdur
+            "biliyorsunuzdur", "edebiliyorsunuzdur", "seviyorsunuzdur",
+            "geçiriyorsunuzdur", "hissediyorsunuzdur", "bilmiyorsunuzdur", "yapamıyorsunuzdur",
+        ]
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 16B valid forms rejected: {rejected}")
+
+        invalid = [
+            # verb_kenki overgeneration canaries
+            "yaparkenkı", "yaparkenlar", "yaparkenkiya", "yaparkende",
+            # verb_an_instr_ki overgeneration canaries
+            "bitenla", "yapanle", "bitendaki", "edilenla",
+            # verb_dik_dandir_ki overgeneration canaries
+            "olduğundandir", "geldiğindendır", "olduğumdanlar",
+            # verb_mis_poss_case overgeneration canaries
+            "gelmişını", "olmuşine", "görmüşını", "gelmişinı",
+            # verb_amayis overgeneration canaries
+            "olamayışıne", "edilemayış", "yapamaya",
+            # verb_maz_poss overgeneration canaries (active non-substantive rejected)
+            "yapmazım", "gelmezimiz", "vazgeçilmezım",
+            # verb_acak_poss_ki overgeneration canaries
+            "yapacaklarımdakı", "edeceklerimdaki", "yapacaklarımdanler",
+            # noun_daki_ext overgeneration canaries
+            "evdekindendır", "evdekimız", "evdekilerdendır", "dünkimiz",
+            # Bonus B1 overgeneration canaries
+            "biliyorsunuzdır", "edebiliyorsunuzdür",
+            # Negative controls from Step 16A must remain rejected
+            "olaraktan", "etmeğe", "kullanılabilinir", "annemgil",
+        ]
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Step 16B illegal forms leaked: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()
