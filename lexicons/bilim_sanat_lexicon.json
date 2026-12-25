@@ -2286,12 +2286,6 @@
     "source": "llm_triage"
   },
   {
-    "lemma": "apityalizm",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
     "lemma": "aplastik",
     "pos": "Adjective",
     "attributes": [],
@@ -2622,12 +2616,6 @@
     "source": "llm_triage"
   },
   {
-    "lemma": "asarsör",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
     "lemma": "asbestozis",
     "pos": "Noun",
     "attributes": [],
@@ -2737,12 +2725,6 @@
   },
   {
     "lemma": "asidölçer",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
-    "lemma": "asimlasyon",
     "pos": "Noun",
     "attributes": [],
     "source": "deterministic_consonant"
@@ -4188,12 +4170,6 @@
     "source": "deterministic_consonant"
   },
   {
-    "lemma": "colesterol",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "llm_triage"
-  },
-  {
     "lemma": "concoloz",
     "pos": "Noun",
     "attributes": [],
@@ -5377,12 +5353,6 @@
   },
   {
     "lemma": "dipetalonemiyazis",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
-    "lemma": "diraktör",
     "pos": "Noun",
     "attributes": [],
     "source": "deterministic_consonant"
@@ -7914,12 +7884,6 @@
     "source": "deterministic_consonant"
   },
   {
-    "lemma": "façizm",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
     "lemma": "fekundasyon",
     "pos": "Noun",
     "attributes": [],
@@ -8736,12 +8700,6 @@
     "source": "llm_triage"
   },
   {
-    "lemma": "fırsant",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "llm_triage"
-  },
-  {
     "lemma": "fırçadilligiller",
     "pos": "Noun",
     "attributes": [],
@@ -9002,12 +8960,6 @@
   {
     "lemma": "gencetip",
     "pos": "Noun",
-    "attributes": [],
-    "source": "llm_triage"
-  },
-  {
-    "lemma": "geneetik",
-    "pos": "Adjective",
     "attributes": [],
     "source": "llm_triage"
   },
@@ -9534,12 +9486,6 @@
     "source": "deterministic_consonant"
   },
   {
-    "lemma": "göjen",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
     "lemma": "gökkuzgunugiller",
     "pos": "Noun",
     "attributes": [],
@@ -9685,12 +9631,6 @@
   },
   {
     "lemma": "hartmanellozis",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
-    "lemma": "hasansör",
     "pos": "Noun",
     "attributes": [],
     "source": "deterministic_consonant"
@@ -13244,12 +13184,6 @@
     "source": "deterministic_consonant"
   },
   {
-    "lemma": "isemik",
-    "pos": "Adjective",
-    "attributes": [],
-    "source": "llm_triage"
-  },
-  {
     "lemma": "iskaroz",
     "pos": "Noun",
     "attributes": [],
@@ -14594,12 +14528,6 @@
     "source": "deterministic_consonant"
   },
   {
-    "lemma": "kilumetre",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_vowel"
-  },
-  {
     "lemma": "kinetazon",
     "pos": "Noun",
     "attributes": [],
@@ -15936,12 +15864,6 @@
     "pos": "Noun",
     "attributes": [],
     "source": "deterministic_consonant"
-  },
-  {
-    "lemma": "kulometre",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_vowel"
   },
   {
     "lemma": "kumrugiller",
@@ -17324,12 +17246,6 @@
     "source": "deterministic_consonant"
   },
   {
-    "lemma": "mekenizma",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_vowel"
-  },
-  {
     "lemma": "meklizin",
     "pos": "Noun",
     "attributes": [],
@@ -18429,12 +18345,6 @@
   },
   {
     "lemma": "milbemisin",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
-    "lemma": "millimetr",
     "pos": "Noun",
     "attributes": [],
     "source": "deterministic_consonant"
@@ -21124,12 +21034,6 @@
     "source": "deterministic_consonant"
   },
   {
-    "lemma": "otomofil",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
     "lemma": "otomorfizm",
     "pos": "Noun",
     "attributes": [],
@@ -22064,12 +21968,6 @@
     "pos": "Noun",
     "attributes": [],
     "source": "deterministic_consonant"
-  },
-  {
-    "lemma": "pirasit",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "llm_triage"
   },
   {
     "lemma": "pirelinamin",
@@ -23699,12 +23597,6 @@
   },
   {
     "lemma": "radappertizasyon",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
-    "lemma": "radiatör",
     "pos": "Noun",
     "attributes": [],
     "source": "deterministic_consonant"
@@ -26554,12 +26446,6 @@
     "source": "deterministic_consonant"
   },
   {
-    "lemma": "taraktör",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
     "lemma": "tarihölçer",
     "pos": "Noun",
     "attributes": [],
@@ -26597,12 +26483,6 @@
   },
   {
     "lemma": "telaziyozis",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "deterministic_consonant"
-  },
-  {
-    "lemma": "telefizyon",
     "pos": "Noun",
     "attributes": [],
     "source": "deterministic_consonant"
@@ -29054,12 +28934,6 @@
     "pos": "Noun",
     "attributes": [],
     "source": "deterministic_consonant"
-  },
-  {
-    "lemma": "zepsi",
-    "pos": "Noun",
-    "attributes": [],
-    "source": "llm_triage"
   },
   {
     "lemma": "zerzefil",

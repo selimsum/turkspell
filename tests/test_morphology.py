@@ -1313,6 +1313,31 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         accepted_inv, _ = check_words(invalid)
         self.assertEqual(accepted_inv, [], f"Step 17B illegal forms leaked: {accepted_inv}")
 
+    def test_step18_ocr_hygiene_and_preservations(self):
+        """Step 18B: purged OCR typos/stray tech brands rejected; genuine µ-units, letters, & TDK words preserved."""
+        valid = [
+            # Preserved genuine µ-units, verb imperatives, & TDK/DD words kept accepted (NoSuggest only where flagged)
+            "µm", "µmol", "µs", "yuhla", "boşluk", "kapitalizm", "kilometre",
+            "fırsat", "otomobil", "traktör", "sürücü", "devlet", "lütfen", "öğrenci",
+            "ışık", "kardeş", "yavaş", "devlit" if not is_tdk_profile() else "kapsam",
+        ]
+        if not is_tdk_profile() and "turkspell-dd" not in DICT_PATH.lower():
+            valid.append("anerjik")
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 18B valid forms rejected: {rejected}")
+
+        invalid = [
+            # Indisputable OCR typos purged from bilim_sanat / bad_stems
+            "apityalizm", "asarsör", "asimlasyon", "colesterol", "diraktör",
+            "façizm", "fırsant", "geneetik", "kilumetre", "kulometre",
+            "mekenizma", "otomofil", "pirasit", "radiatör",
+            "taraktör", "telefizyon", "gayrimilli",
+            # Stray lowercase foreign/tech brands purged
+            "aptx", "divx", "xvid", "xfce", "xmind", "comex", "diseqc", "besys", "qradar", "stoxx",
+        ]
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Step 18B purged OCR/stray forms leaked: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -330,6 +330,7 @@ def load_lexicons():
                     if "NoSuggest" in item.get("attributes", []):
                         nosuggest_heads.add(lem)
     nosuggest_heads.update(_BUILD_WORDLISTS.get("step14_nosuggest_stems", []))
+    nosuggest_heads.update(_BUILD_WORDLISTS.get("step18_nosuggest_stems", []))
     globals()["NOSUGGEST_EXACT_HEADS"] = nosuggest_heads
 
     modern_lexicon = []

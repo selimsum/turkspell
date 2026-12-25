@@ -64484,11 +64484,6 @@
     "attributes": []
   },
   {
-    "lemma": "fow",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "fps",
     "pos": "Noun",
     "attributes": []
@@ -64526,11 +64521,6 @@
   {
     "lemma": "gr.",
     "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "gtu",
-    "pos": "ProperNoun",
     "attributes": []
   },
   {
@@ -64994,11 +64984,6 @@
     "attributes": []
   },
   {
-    "lemma": "mvmk",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "m²",
     "pos": "Noun",
     "attributes": []
@@ -65079,11 +65064,6 @@
     "attributes": []
   },
   {
-    "lemma": "pno",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "ppb",
     "pos": "Noun",
     "attributes": []
@@ -65135,11 +65115,6 @@
   },
   {
     "lemma": "rTMS",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "rfi",
     "pos": "ProperNoun",
     "attributes": []
   },
