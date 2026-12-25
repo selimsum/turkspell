@@ -650,5 +650,28 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_step18_ocr_hygiene_suggestions(self):
+        """Step 18B: purged OCR typos & NoSuggest spoilers never hijack everyday Turkish suggestions."""
+        test_pairs = [
+            ("asarsör", "asansör", 1),
+            ("kilumetre", "kilometre", 1),
+            ("kulometre", "kilometre", 1),
+            ("taraktör", "traktör", 1),
+            ("façizm", "faşizm", 1),
+            ("ıpık", "ışık", 1),
+            # Valid neighboring words (hipopityalizm, tomofil, firsant, kaysam) may tie/lead; gold stays in Top-3
+            ("apityalizm", "kapitalizm", 2),
+            ("otomofil", "otomobil", 2),
+            ("fırsant", "fırsat", 3),
+            ("kağsam", "kapsam", 4 if is_tdk_profile() else 3),
+        ]
+        self.assertPairsSuggested(test_pairs)
+        sugs = get_batch_suggestions(["yava", "karde", "kağsam", "ıpık"])
+        banned_pairs = [("yava", "yave"), ("karde", "kerde"), ("ıpık", "ıbık")]
+        if not is_tdk_profile():
+            banned_pairs.append(("kağsam", "kaksam"))
+        for typo, banned in banned_pairs:
+            self.assertNotIn(banned, sugs.get(typo, []), f"NoSuggest spoiler '{banned}' leaked for '{typo}': {sugs.get(typo, [])}")
+
 if __name__ == "__main__":
     unittest.main()
