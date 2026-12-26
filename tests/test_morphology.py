@@ -1367,6 +1367,24 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         accepted_inv, _ = check_words(invalid)
         self.assertEqual(accepted_inv, [], f"Step 19B illegal forms leaked: {accepted_inv}")
 
+    def test_step20_proper_noun_flag_hardening(self):
+        """Step 20B: leaked proper nouns require apostrophes and reject un-apostrophed common-noun inflections."""
+        valid = [
+            "Kolombiya'da", "Peru'nun", "Şili'de", "Paraguay'da", "Uruguay'da",
+            "Venezuela'da", "Karaçi'de", "Urumçi'de", "Misakımillî'nin",
+        ]
+        invalid = [
+            "Kolombiyada", "Perunun", "Şilide", "Paraguayda", "Uruguayda",
+            "Venezuelada", "Karaçide", "Urumçide", "Misakımillîde",
+        ]
+        if not is_tdk_profile():
+            valid.append("Misakımilli'nin")
+            invalid.append("Misakımillide")
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 20B valid apostrophed forms rejected: {rejected}")
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Step 20B un-apostrophed proper-noun leaks accepted: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()

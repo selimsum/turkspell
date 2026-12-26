@@ -708,5 +708,36 @@ class TestSuggestionRanking(unittest.TestCase):
             ])
         self.assertPairsSuggested(test_pairs)
 
+    def test_step20_generalized_and_apostrophe_suggestions(self):
+        """Step 20B: generalized stem-prefix REPs, filtered word REPs, and missing-apostrophe REPs rank gold Top-1."""
+        test_pairs = [
+            # Track 1B generalized stem-prefix REPs
+            ("gerçeklefltirilen", "gerçekleştirilen", 1),
+            ("oncelikle", "öncelikle", 1),
+            ("keşıfet", "keşfet", 1),
+            ("ögrencileri", "öğrencileri", 1),
+            ("ınsanları", "insanları", 1),
+            ("gerçeklestirdi", "gerçekleştirdi", 1),
+            # Track 1B precision-filtered word REPs
+            ("balikesir", "Balıkesir", 1),
+            ("antalyaya", "Antalya'ya", 1),
+            ("alanyada", "Alanya'da", 1),
+            ("fethiyede", "Fethiye'de", 1),
+            ("romanyada", "Romanya'da", 1),
+            ("rastgeldiğiniz", "rast geldiğiniz", 1),
+            ("tesekürler", "teşekkürler", 1),
+            ("televiyon", "televizyon", 1),
+            ("elekrik", "elektrik", 1),
+            ("ücresiz", "ücretsiz", 1),
+            # Track 2C vetted missing-apostrophe REPs
+            ("Trabzonsporun", "Trabzonspor'un", 1),
+            ("Dostoyevskinin", "Dostoyevski'nin", 1),
+            ("Aristotelesin", "Aristoteles'in", 1),
+            ("Shakespearein", "Shakespeare'in", 1),
+            ("Tolstoyun", "Tolstoy'un", 1),
+            ("Bahçeşehirde", "Bahçeşehir'de", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
 if __name__ == "__main__":
     unittest.main()
