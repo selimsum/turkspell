@@ -1385,6 +1385,38 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         accepted_inv, _ = check_words(invalid)
         self.assertEqual(accepted_inv, [], f"Step 20B un-apostrophed proper-noun leaks accepted: {accepted_inv}")
 
+    def test_step22_entities_modern_and_circumflex_guards(self):
+        """Step 22B: new proper nouns with apostrophes, Universal-only modern lemmas, and İslâm/TDK-hat guards."""
+        valid = [
+            "Erkan", "Erkan'a", "Erkan'ın",
+            "Binali", "Binali'ye",
+            "Kamil", "Kamil'e", "Kamil'in",
+            "Demirdöküm", "Demirdöküm'ün",
+            "BioNTech", "BioNTech'in",
+            "Cristiano", "Cristiano'nun",
+        ]
+        invalid = [
+            "erkan", "kamil", "İslâm",
+            # Archaic Ottoman -d variants must not leak past TDK voicing orthography
+            "Murad'a", "Murad'ı", "Murad'ın",
+        ]
+        if is_universal_profile():
+            valid.extend([
+                "pulmoner", "servikal", "enflamatuar", "serebral", "serebrali",
+                "glisemik", "metformin", "blockchain", "metaverse", "fintech",
+                "vaskülit", "vasküliti",
+            ])
+        if is_tdk_profile():
+            invalid.extend([
+                "Kağıthane", "Kabe", "Lapseki", "İslahiye",
+                "pulmoner", "servikal", "enflamatuar", "serebral", "glisemik",
+                "metformin", "blockchain", "metaverse", "fintech", "vaskülit",
+            ])
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 22B valid forms rejected: {rejected}")
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Step 22B illegal/leaked forms accepted: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()
