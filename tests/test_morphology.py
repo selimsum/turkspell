@@ -1338,6 +1338,35 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         accepted_inv, _ = check_words(invalid)
         self.assertEqual(accepted_inv, [], f"Step 18B purged OCR/stray forms leaked: {accepted_inv}")
 
+    def test_step19_circumflex_and_abbrev_hardening(self):
+        """Step 19B: Bl./bl. accepted, 32 ALL-CAPS dotted abbrevs forbidden, 81 homographs preserved, illicit unhatted forms forbidden."""
+        valid = [
+            # Track 2A/2B: lowercase & Title-case dotted abbreviations accepted
+            "bl.", "Bl.", "bot.", "Bot.", "kim.", "Kim.", "mim.", "Mim.", "tar.", "Tar.", "tel.", "Tel.",
+            # Track 1B: preserved valid noun-inflection homographs
+            "askeri", "dini", "fikri", "adedi", "cevizi", "demiri", "edebi", "cinsi", "nakli", "nakdi",
+            # Hatted TDK forms must stay accepted
+            "fânilik", "hâlen", "hâliyle", "hâlsizlik", "dâhiliye", "Pişekârlık",
+        ]
+        if "turkspell-dd" not in DICT_PATH.lower():
+            valid.append("millîlik")
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 19B valid forms rejected: {rejected}")
+
+        invalid = [
+            # Track 2B: FORBIDDENWORD blocks illegal ALL-CAPS lowercase dotted abbrevs
+            "BOT.", "KİM.", "MİM.", "TAR.", "TEL.", "KR.", "KRŞ.", "DAK.", "GÖN.", "FİL.",
+            # Track 1B: illicit unhatted forms forbidden in both TDK & DD
+            "manicilik", "alimce", "karsızca", "tabiinden", "vakıflık",
+        ]
+        if is_tdk_profile():
+            invalid.extend([
+                "fanilik", "millilik", "millici", "millicilik", "metinlik", "halende",
+                "halen", "haliyle", "daimi", "ebedi", "ezeli", "hayalı", "mahallilik", "millileşme",
+            ])
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Step 19B illegal forms leaked: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()

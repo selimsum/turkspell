@@ -759,6 +759,7 @@ MAP '’‘"""
         ])
         # Load all TDK-open compound suggestions (where joined is used in Dil Derneği)
         clean_extra.extend(_BUILD_WORDLISTS.get("tdk_open_compound_rep", []))
+        clean_extra = list(_BUILD_WORDLISTS.get("tdk_circumflex_rep", [])) + clean_extra
     elif profile == "dd":
         clean_extra.extend([
             "dâhilî dahili",
@@ -1780,6 +1781,14 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
             merged_heads[h] = set(fl)
         else:
             merged_heads[h].update(fl)
+
+    if FB_FLAG:
+        _fb_step19 = list(_BUILD_WORDLISTS.get("step19_forbidden_allcaps_dotted", []))
+        _fb_step19.extend(_BUILD_WORDLISTS.get("step19_forbidden_unhatted_both", []))
+        if profile == "tdk":
+            _fb_step19.extend(_BUILD_WORDLISTS.get("step19_forbidden_unhatted_tdk", []))
+        for _fb_w in _fb_step19:
+            merged_heads[_fb_w] = {FB_FLAG}
 
     valid_dic_flags = (set(UTF8_TO_LONG.keys()) - DEAD_FLAG_CHARS - {
         LONG_TO_UTF8[f] for f in ('u1', 'u2', 'u3', 'u4', 'uC', 'uI', 'uL', 'uN', 'uP', 'uQ', 'uR', 'uY') if f in LONG_TO_UTF8

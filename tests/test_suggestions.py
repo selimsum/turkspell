@@ -673,5 +673,40 @@ class TestSuggestionRanking(unittest.TestCase):
         for typo, banned in banned_pairs:
             self.assertNotIn(banned, sugs.get(typo, []), f"NoSuggest spoiler '{banned}' leaked for '{typo}': {sugs.get(typo, [])}")
 
+    def test_step19_multidot_dotted_and_circumflex_suggestions(self):
+        """Step 19B: multi-dot acronyms, dotted abbrevs, & TDK circumflex REPs rank gold at Top-1."""
+        test_pairs = [
+            # Track 2C: multi-dot acronyms -> compact ALL-CAPS
+            ("K.P.S.S.", "KPSS", 1),
+            ("K.D.V.", "KDV", 1),
+            ("U.E.F.A.", "UEFA", 1),
+            ("K.K.T.C.", "KKTC", 1),
+            ("T.L.", "TL", 1),
+            ("T.O.K.İ.", "TOKİ", 1),
+            ("A.V.M.", "AVM", 1),
+            ("T.F.F.", "TFF", 1),
+            ("D.N.A.", "DNA", 1),
+            ("V.I.P.", "VIP", 1),
+            # Track 2B: safe missing-dot & wrong-case dotted abbrevs
+            ("Bşk", "Bşk.", 1),
+            ("Adr", "Adr.", 1),
+            ("Asb", "Asb.", 1),
+            ("Bld", "Bld.", 1),
+            ("Blv", "Blv.", 1),
+            ("Ecz", "Ecz.", 1),
+            ("Ank", "Ank.", 1),
+        ]
+        if is_tdk_profile():
+            test_pairs.extend([
+                ("halen", "hâlen", 1),
+                ("fanilik", "fânilik", 1),
+                ("millilik", "millîlik", 1),
+                ("halsizlik", "hâlsizlik", 1),
+                ("dahiliye", "dâhiliye", 1),
+                ("halet", "hâlet", 1),
+                ("rükua", "rükûya", 1),
+            ])
+        self.assertPairsSuggested(test_pairs)
+
 if __name__ == "__main__":
     unittest.main()
