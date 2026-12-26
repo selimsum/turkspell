@@ -71,6 +71,13 @@
     ]
   },
   {
+    "lemma": "Aamir",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Aaron",
     "pos": "ProperNoun",
     "attributes": [
@@ -308,6 +315,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Abdurrahim",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Abdurrahman",
@@ -906,6 +918,13 @@
     "attributes": []
   },
   {
+    "lemma": "AdBlue",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "AdGuard",
     "pos": "ProperNoun",
     "attributes": [
@@ -1279,6 +1298,13 @@
     ]
   },
   {
+    "lemma": "Adıge",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Adıgüzel",
     "pos": "ProperNoun",
     "attributes": [
@@ -1520,6 +1546,11 @@
     ]
   },
   {
+    "lemma": "Agoda",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Agop",
     "pos": "ProperNoun",
     "attributes": []
@@ -1614,6 +1645,13 @@
     "attributes": []
   },
   {
+    "lemma": "Ahlatcı",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Ahmad",
     "pos": "ProperNoun",
     "attributes": [
@@ -1681,6 +1719,13 @@
   },
   {
     "lemma": "Ahvaz",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Ahzab",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -1873,6 +1918,13 @@
     "attributes": []
   },
   {
+    "lemma": "Akad",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Akagün",
     "pos": "ProperNoun",
     "attributes": [
@@ -1981,6 +2033,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Akat",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Akatay",
@@ -2310,6 +2367,13 @@
   },
   {
     "lemma": "Akgündüz",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Akhan",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -3072,6 +3136,13 @@
     ]
   },
   {
+    "lemma": "Akşemsettin",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Akşener",
     "pos": "ProperNoun",
     "attributes": []
@@ -3538,6 +3609,13 @@
     ]
   },
   {
+    "lemma": "Aleksander",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Aleksandr",
     "pos": "ProperNoun",
     "attributes": [
@@ -3560,6 +3638,13 @@
   },
   {
     "lemma": "Aleksey",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Aleksis",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -4929,6 +5014,13 @@
     ]
   },
   {
+    "lemma": "Alvaro",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Alves",
     "pos": "ProperNoun",
     "attributes": [
@@ -5017,6 +5109,13 @@
   },
   {
     "lemma": "Amanda",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Amanos",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -5534,6 +5633,11 @@
     ]
   },
   {
+    "lemma": "Anatolia",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Anavarza",
     "pos": "ProperNoun",
     "attributes": []
@@ -5566,6 +5670,13 @@
   },
   {
     "lemma": "Anday",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Anderlecht",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -5641,6 +5752,13 @@
   },
   {
     "lemma": "Andreessen",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Andres",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -5918,6 +6036,13 @@
     "attributes": []
   },
   {
+    "lemma": "Ankebut",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Anlay",
     "pos": "ProperNoun",
     "attributes": [
@@ -6132,6 +6257,11 @@
     ]
   },
   {
+    "lemma": "Antoine",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Antoinette",
     "pos": "ProperNoun",
     "attributes": [
@@ -6182,6 +6312,13 @@
   },
   {
     "lemma": "Antuan",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Antutu",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -7621,6 +7758,11 @@
     "attributes": []
   },
   {
+    "lemma": "Ashley",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Ashoka",
     "pos": "ProperNoun",
     "attributes": [
@@ -7874,6 +8016,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Aston",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Aston Martin",
@@ -9038,6 +9185,13 @@
     "attributes": []
   },
   {
+    "lemma": "Ayas",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Ayasofya",
     "pos": "ProperNoun",
     "attributes": []
@@ -9173,6 +9327,13 @@
   },
   {
     "lemma": "Aydar",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Aydem",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -9324,6 +9485,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Ayetullah",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Ayfer",
@@ -9964,6 +10130,13 @@
   },
   {
     "lemma": "Azubuike",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Azur",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -11483,6 +11656,11 @@
     "attributes": []
   },
   {
+    "lemma": "Barack",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Barajas",
     "pos": "ProperNoun",
     "attributes": [
@@ -11772,6 +11950,13 @@
   },
   {
     "lemma": "Barutçugil",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Baruş",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -12943,6 +13128,13 @@
     ]
   },
   {
+    "lemma": "Baştuğ",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Baştürk",
     "pos": "ProperNoun",
     "attributes": [
@@ -13153,6 +13345,11 @@
     ]
   },
   {
+    "lemma": "Bedia",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Bedih",
     "pos": "ProperNoun",
     "attributes": [
@@ -13241,6 +13438,13 @@
   },
   {
     "lemma": "Behiye",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Behiç",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -13870,6 +14074,13 @@
     ]
   },
   {
+    "lemma": "Bennu",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Bennur",
     "pos": "ProperNoun",
     "attributes": [
@@ -13903,6 +14114,13 @@
     ]
   },
   {
+    "lemma": "Benyamin",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Benz",
     "pos": "ProperNoun",
     "attributes": [
@@ -13922,6 +14140,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Bera",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Beral",
@@ -13979,6 +14202,11 @@
     ]
   },
   {
+    "lemma": "Berdan",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Berde",
     "pos": "ProperNoun",
     "attributes": [
@@ -14015,6 +14243,13 @@
   },
   {
     "lemma": "Berfin",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Berfu",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -14399,6 +14634,13 @@
     "lemma": "Best Buy",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Bestami",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Bestpay",
@@ -15006,6 +15248,11 @@
     ]
   },
   {
+    "lemma": "Bild",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Bilecik",
     "pos": "ProperNoun",
     "attributes": []
@@ -15306,6 +15553,11 @@
     "attributes": []
   },
   {
+    "lemma": "Binali",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Binance",
     "pos": "ProperNoun",
     "attributes": []
@@ -15380,6 +15632,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "BioNTech",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Bioder",
@@ -15658,6 +15915,13 @@
     "lemma": "Bitcoin",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Bitdefender",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Bitexen",
@@ -16566,6 +16830,13 @@
     ]
   },
   {
+    "lemma": "Bournemouth",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Bouvet",
     "pos": "ProperNoun",
     "attributes": [
@@ -16922,6 +17193,13 @@
   },
   {
     "lemma": "Brad",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Brady",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -17391,6 +17669,11 @@
     ]
   },
   {
+    "lemma": "Bruma",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Brunei",
     "pos": "ProperNoun",
     "attributes": []
@@ -17515,6 +17798,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Buderus",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Budget",
@@ -17832,6 +18120,11 @@
   },
   {
     "lemma": "Burdurluluk",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Burgan",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -18880,6 +19173,11 @@
     ]
   },
   {
+    "lemma": "Cahide",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Cahiliye Dönemi",
     "pos": "ProperNoun",
     "attributes": []
@@ -19448,6 +19746,13 @@
     "attributes": []
   },
   {
+    "lemma": "CarPlay",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Caracalla",
     "pos": "ProperNoun",
     "attributes": [
@@ -19479,6 +19784,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Cardfinans",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Cardiff",
@@ -19961,6 +20271,13 @@
     "attributes": []
   },
   {
+    "lemma": "Cebesoy",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Cebiroğlu",
     "pos": "ProperNoun",
     "attributes": [
@@ -20397,6 +20714,11 @@
     ]
   },
   {
+    "lemma": "Cevat",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Cevdet",
     "pos": "ProperNoun",
     "attributes": [
@@ -20614,6 +20936,13 @@
   },
   {
     "lemma": "Changchun",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Changpeng",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -20857,6 +21186,13 @@
     ]
   },
   {
+    "lemma": "Chiang",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Chianti",
     "pos": "ProperNoun",
     "attributes": [
@@ -20888,6 +21224,13 @@
     "lemma": "Chicago",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Chicco",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Chiesa",
@@ -20942,6 +21285,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Choi",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Chomsky",
@@ -21005,6 +21353,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Christoph",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Christophe",
@@ -21739,6 +22092,13 @@
     ]
   },
   {
+    "lemma": "Conan",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Congresium",
     "pos": "ProperNoun",
     "attributes": [
@@ -22100,6 +22460,11 @@
     ]
   },
   {
+    "lemma": "Cristiano",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Cristina",
     "pos": "ProperNoun",
     "attributes": [
@@ -22195,6 +22560,13 @@
   },
   {
     "lemma": "Cruzeiro",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Crysis",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -22396,6 +22768,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Cyberpunk",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Cybertruck",
@@ -22981,6 +23358,13 @@
     "lemma": "Dargeçit",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Dario",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Darius",
@@ -23909,6 +24293,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Demirdöküm",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Demirdöven",
@@ -25057,11 +25446,23 @@
     ]
   },
   {
+    "lemma": "Dimensity",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Dimitar",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Dimitris",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Dimitriy",
@@ -25270,6 +25671,13 @@
     ]
   },
   {
+    "lemma": "DisplayPort",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Ditaş",
     "pos": "ProperNoun",
     "attributes": [
@@ -25414,6 +25822,16 @@
     ]
   },
   {
+    "lemma": "Dmitriy",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Dmitry",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Dnepropetrovsk",
     "pos": "ProperNoun",
     "attributes": [
@@ -25494,6 +25912,11 @@
   },
   {
     "lemma": "Dolar",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Dolby",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -25703,6 +26126,13 @@
     "attributes": []
   },
   {
+    "lemma": "Dormen",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Dornan",
     "pos": "ProperNoun",
     "attributes": [
@@ -25772,6 +26202,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Dota",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Doug",
@@ -26089,6 +26524,13 @@
   },
   {
     "lemma": "Draghi",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Dragos",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -27411,6 +27853,13 @@
     "attributes": []
   },
   {
+    "lemma": "Efecan",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Efekan",
     "pos": "ProperNoun",
     "attributes": [
@@ -27643,6 +28092,13 @@
     "attributes": []
   },
   {
+    "lemma": "Eintracht",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Eisenhower",
     "pos": "ProperNoun",
     "attributes": [
@@ -27846,6 +28302,13 @@
     "lemma": "Elbasan tavası",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Elbe",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Elbeyli",
@@ -28089,6 +28552,13 @@
     "attributes": []
   },
   {
+    "lemma": "Ellibeş",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Ellie",
     "pos": "ProperNoun",
     "attributes": [
@@ -28274,6 +28744,13 @@
   },
   {
     "lemma": "Elşen",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Emaar",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -28634,6 +29111,11 @@
     "attributes": []
   },
   {
+    "lemma": "Enfal",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Engels",
     "pos": "ProperNoun",
     "attributes": [
@@ -28714,6 +29196,13 @@
     ]
   },
   {
+    "lemma": "Enner",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Ennio",
     "pos": "ProperNoun",
     "attributes": [
@@ -28754,6 +29243,13 @@
     ]
   },
   {
+    "lemma": "Ensari",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Ensarioğlu",
     "pos": "ProperNoun",
     "attributes": [
@@ -28773,6 +29269,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Enuygun",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Enver",
@@ -29429,6 +29930,11 @@
     ]
   },
   {
+    "lemma": "Erich",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Erick",
     "pos": "ProperNoun",
     "attributes": [
@@ -29670,6 +30176,13 @@
     "lemma": "Ermenistanlı",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Ernesto",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Ernie",
@@ -30607,6 +31120,13 @@
     ]
   },
   {
+    "lemma": "Etienne",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Etihad",
     "pos": "ProperNoun",
     "attributes": [
@@ -30997,6 +31517,11 @@
     ]
   },
   {
+    "lemma": "Evkur",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Evliyaoğlu",
     "pos": "ProperNoun",
     "attributes": [
@@ -31109,6 +31634,13 @@
   },
   {
     "lemma": "Eymen",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Eymir",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -31370,6 +31902,13 @@
   },
   {
     "lemma": "FXStreet",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Faber",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -31641,6 +32180,11 @@
     ]
   },
   {
+    "lemma": "Farah",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Faraç",
     "pos": "ProperNoun",
     "attributes": [
@@ -31838,6 +32382,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Fatoş",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Fatsa",
@@ -32104,6 +32653,11 @@
     ]
   },
   {
+    "lemma": "Feng",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Fenike",
     "pos": "ProperNoun",
     "attributes": []
@@ -32141,6 +32695,13 @@
   },
   {
     "lemma": "Ferahevler",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Feray",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -32386,6 +32947,13 @@
     ]
   },
   {
+    "lemma": "Ferroli",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Ferruh",
     "pos": "ProperNoun",
     "attributes": [
@@ -32408,6 +32976,13 @@
   },
   {
     "lemma": "Ferudun",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Feryal",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -32690,6 +33265,11 @@
     "attributes": []
   },
   {
+    "lemma": "Fileleftheros",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Filibe",
     "pos": "ProperNoun",
     "attributes": []
@@ -32827,6 +33407,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Findeks",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Finike",
@@ -33236,6 +33821,13 @@
     ]
   },
   {
+    "lemma": "Folkart",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Fonseca",
     "pos": "ProperNoun",
     "attributes": [
@@ -33285,6 +33877,13 @@
   },
   {
     "lemma": "Forlan",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Forrest",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -33549,6 +34148,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "François",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Fraport",
@@ -34020,6 +34624,13 @@
     ]
   },
   {
+    "lemma": "Fyodor",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Fâtiha",
     "pos": "ProperNoun",
     "attributes": [
@@ -34039,6 +34650,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Fünun",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Füreya",
@@ -34568,6 +35184,13 @@
     ]
   },
   {
+    "lemma": "Garmin",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Garnier",
     "pos": "ProperNoun",
     "attributes": []
@@ -34636,6 +35259,13 @@
   },
   {
     "lemma": "Garros",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Garry",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -34725,6 +35355,13 @@
   },
   {
     "lemma": "Gaultier",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Gavin",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -35216,6 +35853,11 @@
     ]
   },
   {
+    "lemma": "Georg",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "George",
     "pos": "ProperNoun",
     "attributes": [
@@ -35669,6 +36311,13 @@
     ]
   },
   {
+    "lemma": "Gina",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Gine",
     "pos": "ProperNoun",
     "attributes": []
@@ -35703,6 +36352,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Giorgio",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Giotto",
@@ -36604,6 +37258,13 @@
     ]
   },
   {
+    "lemma": "Grundig",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Gryphon",
     "pos": "ProperNoun",
     "attributes": [
@@ -36645,6 +37306,13 @@
     "lemma": "Guam",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Guangdong",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Guangzhou",
@@ -36775,6 +37443,13 @@
     ]
   },
   {
+    "lemma": "Gupse",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Gurbanoğlu",
     "pos": "ProperNoun",
     "attributes": [
@@ -36790,6 +37465,13 @@
   },
   {
     "lemma": "Gustav",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Gustave",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -39406,6 +40088,13 @@
     ]
   },
   {
+    "lemma": "Haas",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Haavisto",
     "pos": "ProperNoun",
     "attributes": [
@@ -40440,6 +41129,13 @@
     ]
   },
   {
+    "lemma": "Hampton",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Hamsik",
     "pos": "ProperNoun",
     "attributes": [
@@ -41177,6 +41873,13 @@
     ]
   },
   {
+    "lemma": "Hasibe",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Hasip",
     "pos": "ProperNoun",
     "attributes": [
@@ -41763,6 +42466,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Hebdo",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Hebe",
@@ -42547,6 +43255,13 @@
   },
   {
     "lemma": "Hilda",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Hilfiger",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -43957,6 +44672,13 @@
     "attributes": []
   },
   {
+    "lemma": "Hutchinson",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Hutton",
     "pos": "ProperNoun",
     "attributes": [
@@ -43992,6 +44714,13 @@
     ]
   },
   {
+    "lemma": "Hyatt",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Hyde",
     "pos": "ProperNoun",
     "attributes": [
@@ -44016,6 +44745,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Hyun",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Hyundai",
@@ -44803,6 +45537,13 @@
   },
   {
     "lemma": "Irfan",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Irina",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -45675,6 +46416,11 @@
     ]
   },
   {
+    "lemma": "Jens",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Jensen",
     "pos": "ProperNoun",
     "attributes": [
@@ -45759,6 +46505,13 @@
     ]
   },
   {
+    "lemma": "Jiang",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Jilin",
     "pos": "ProperNoun",
     "attributes": [
@@ -45828,6 +46581,13 @@
   },
   {
     "lemma": "Jivago",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Joao",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -46027,6 +46787,13 @@
   },
   {
     "lemma": "Joseon",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Josep",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -46734,6 +47501,13 @@
   },
   {
     "lemma": "Kaiserslautern",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Kaizen",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -48284,6 +49058,13 @@
     ]
   },
   {
+    "lemma": "Karani",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Karanlıkdere",
     "pos": "ProperNoun",
     "attributes": [
@@ -49061,6 +49842,13 @@
   },
   {
     "lemma": "Kate",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Katerina",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -50125,6 +50913,13 @@
     ]
   },
   {
+    "lemma": "Kendall",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Kendirlioğlu",
     "pos": "ProperNoun",
     "attributes": [
@@ -50893,6 +51688,11 @@
     "attributes": []
   },
   {
+    "lemma": "Kirişçi",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Kirkor",
     "pos": "ProperNoun",
     "attributes": [
@@ -51020,6 +51820,13 @@
   },
   {
     "lemma": "Kişot",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Kjaer",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -51198,6 +52005,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Kocadon",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Kocaeli",
@@ -51932,6 +52744,13 @@
     "attributes": []
   },
   {
+    "lemma": "Kostas",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Kotangölün",
     "pos": "ProperNoun",
     "attributes": [
@@ -52392,6 +53211,11 @@
   },
   {
     "lemma": "Ku",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Kuala",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -53156,6 +53980,13 @@
   },
   {
     "lemma": "Kusturica",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Kutadgu",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -55484,6 +56315,13 @@
     ]
   },
   {
+    "lemma": "Laravel",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Larin",
     "pos": "ProperNoun",
     "attributes": [
@@ -56797,6 +57635,13 @@
     ]
   },
   {
+    "lemma": "Lockheed",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Locoderm",
     "pos": "ProperNoun",
     "attributes": [
@@ -56867,6 +57712,11 @@
   },
   {
     "lemma": "Lokman Hekim",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Lokomotiv",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -57288,6 +58138,11 @@
     ]
   },
   {
+    "lemma": "Luiz",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Luka",
     "pos": "ProperNoun",
     "attributes": [
@@ -57338,6 +58193,11 @@
   },
   {
     "lemma": "Lumberjack",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Lumia",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -57901,6 +58761,13 @@
     ]
   },
   {
+    "lemma": "Madran",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Madrid",
     "pos": "ProperNoun",
     "attributes": []
@@ -57930,6 +58797,13 @@
     "lemma": "Maestro",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "MagSafe",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Magarsus",
@@ -58832,6 +59706,11 @@
     "attributes": []
   },
   {
+    "lemma": "Manço",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Mançu",
     "pos": "ProperNoun",
     "attributes": []
@@ -59327,6 +60206,11 @@
     ]
   },
   {
+    "lemma": "Marriott",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Mars",
     "pos": "ProperNoun",
     "attributes": []
@@ -59551,6 +60435,13 @@
     ]
   },
   {
+    "lemma": "Massimo",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Massimo Dutti",
     "pos": "ProperNoun",
     "attributes": []
@@ -59583,6 +60474,13 @@
   },
   {
     "lemma": "Masterson",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "MateBook",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -59678,6 +60576,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Matteo",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Matthias",
@@ -60124,6 +61027,11 @@
     ]
   },
   {
+    "lemma": "Mebusan",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Mebuskent",
     "pos": "ProperNoun",
     "attributes": [
@@ -60193,6 +61101,11 @@
     ]
   },
   {
+    "lemma": "Medcezir",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Medea",
     "pos": "ProperNoun",
     "attributes": [
@@ -60227,6 +61140,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Medicana",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Mediha",
@@ -60530,6 +61448,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Melen",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Meler",
@@ -62767,6 +63690,13 @@
     ]
   },
   {
+    "lemma": "MoneyGram",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Mongolist",
     "pos": "ProperNoun",
     "attributes": []
@@ -63347,6 +64277,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Moussa",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Movistar",
@@ -64128,6 +65063,13 @@
     ]
   },
   {
+    "lemma": "Myspace",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Málaga",
     "pos": "ProperNoun",
     "attributes": []
@@ -64244,6 +65186,13 @@
   },
   {
     "lemma": "Müjgan",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Mükerrem",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -64621,6 +65570,13 @@
     ]
   },
   {
+    "lemma": "Nacar",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Naci",
     "pos": "ProperNoun",
     "attributes": [
@@ -64715,11 +65671,23 @@
     "attributes": []
   },
   {
+    "lemma": "Nahda",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Nahit",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Nahl",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Nahyan",
@@ -64851,6 +65819,13 @@
   },
   {
     "lemma": "Nalçakan",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Namal",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -65194,6 +66169,13 @@
   },
   {
     "lemma": "Natalie",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Natasha",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -65806,6 +66788,11 @@
     ]
   },
   {
+    "lemma": "Nergiz",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Neri",
     "pos": "ProperNoun",
     "attributes": [
@@ -66396,6 +67383,11 @@
     ]
   },
   {
+    "lemma": "Nikkei",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Nikki",
     "pos": "ProperNoun",
     "attributes": [
@@ -66411,6 +67403,13 @@
   },
   {
     "lemma": "Niko",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Nikol",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -66938,6 +67937,13 @@
   },
   {
     "lemma": "Novgorod",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Novi",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -68007,6 +69013,13 @@
     "attributes": []
   },
   {
+    "lemma": "Oluç",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Olympia",
     "pos": "ProperNoun",
     "attributes": [
@@ -68121,6 +69134,13 @@
     "lemma": "OneDrive",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "OneNote",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "OnePlus",
@@ -68345,6 +69365,11 @@
   },
   {
     "lemma": "Orbit",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Orbitz",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -69251,6 +70276,13 @@
   },
   {
     "lemma": "Pacino",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Packard",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -70360,6 +71392,13 @@
     "attributes": []
   },
   {
+    "lemma": "Pearson",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Pedifen",
     "pos": "ProperNoun",
     "attributes": [
@@ -70637,6 +71676,11 @@
     "attributes": []
   },
   {
+    "lemma": "Pentium",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Penza",
     "pos": "ProperNoun",
     "attributes": [
@@ -70837,6 +71881,13 @@
     "attributes": []
   },
   {
+    "lemma": "Pertev",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Perth",
     "pos": "ProperNoun",
     "attributes": []
@@ -71014,6 +72065,11 @@
   },
   {
     "lemma": "Peugeot",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Peyami",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -71497,6 +72553,13 @@
     ]
   },
   {
+    "lemma": "Piyer",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Pizza Hut",
     "pos": "ProperNoun",
     "attributes": []
@@ -71582,6 +72645,13 @@
   },
   {
     "lemma": "Playboy",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Plesk",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -71749,6 +72819,13 @@
   },
   {
     "lemma": "Polina",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Polisan",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -72232,6 +73309,11 @@
     ]
   },
   {
+    "lemma": "Priceline",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Prigojin",
     "pos": "ProperNoun",
     "attributes": [
@@ -72387,6 +73469,13 @@
     "lemma": "Prusyalı",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Psaki",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Psiphon",
@@ -74205,6 +75294,11 @@
     ]
   },
   {
+    "lemma": "Rifat",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Rifkin",
     "pos": "ProperNoun",
     "attributes": [
@@ -74703,6 +75797,13 @@
     ]
   },
   {
+    "lemma": "Rohingya",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Rohit",
     "pos": "ProperNoun",
     "attributes": [
@@ -75006,6 +76107,13 @@
     ]
   },
   {
+    "lemma": "Rosie",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Rosier",
     "pos": "ProperNoun",
     "attributes": [
@@ -75287,6 +76395,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Rukiye",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Rum",
@@ -75874,6 +76987,13 @@
     ]
   },
   {
+    "lemma": "Sacha",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Sacher",
     "pos": "ProperNoun",
     "attributes": [
@@ -76304,6 +77424,16 @@
   },
   {
     "lemma": "Saksonya",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Sakura",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Sakıp",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -76842,6 +77972,13 @@
   },
   {
     "lemma": "Sandeep",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Sandero",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -77719,6 +78856,13 @@
     ]
   },
   {
+    "lemma": "Sasha",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Saso",
     "pos": "ProperNoun",
     "attributes": [
@@ -77865,6 +79009,13 @@
     ]
   },
   {
+    "lemma": "Sayek",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Sayer",
     "pos": "ProperNoun",
     "attributes": [
@@ -77978,6 +79129,13 @@
     ]
   },
   {
+    "lemma": "Sağıroğlu",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Sb",
     "pos": "ProperNoun",
     "attributes": []
@@ -78019,6 +79177,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Scarlett",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Schaerbeek",
@@ -78206,6 +79369,13 @@
     ]
   },
   {
+    "lemma": "Scooby",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Scorsese",
     "pos": "ProperNoun",
     "attributes": [
@@ -78356,6 +79526,13 @@
   },
   {
     "lemma": "Sedat",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Seddar",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -78731,6 +79908,13 @@
     ]
   },
   {
+    "lemma": "Semerkand",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Semerkant",
     "pos": "ProperNoun",
     "attributes": []
@@ -79001,6 +80185,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Sergey",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Sergeyeviç",
@@ -79435,6 +80624,13 @@
     ]
   },
   {
+    "lemma": "Seyda",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Seydikemer",
     "pos": "ProperNoun",
     "attributes": []
@@ -79488,6 +80684,13 @@
     "lemma": "Seyhan",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Seyid",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Seyidoğlu",
@@ -79555,6 +80758,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Seyyid",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Seyyide",
@@ -79650,6 +80858,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Shakhtar",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Shakira",
@@ -79844,6 +81057,11 @@
     ]
   },
   {
+    "lemma": "Shiba",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "ShiftDelete",
     "pos": "ProperNoun",
     "attributes": []
@@ -79939,6 +81157,13 @@
     "lemma": "Shure",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Shutterstock",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Shyamalan",
@@ -80172,6 +81397,11 @@
   },
   {
     "lemma": "Simav",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Simay",
     "pos": "ProperNoun",
     "attributes": []
   },
@@ -80762,6 +81992,11 @@
     "attributes": []
   },
   {
+    "lemma": "Slaven",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Slavist",
     "pos": "ProperNoun",
     "attributes": []
@@ -81193,6 +82428,13 @@
   },
   {
     "lemma": "Somer",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Sompo",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -82807,6 +84049,13 @@
     ]
   },
   {
+    "lemma": "Symbian",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Syriza",
     "pos": "ProperNoun",
     "attributes": [
@@ -84342,13 +85591,6 @@
   },
   {
     "lemma": "Tanğlay",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
-  {
-    "lemma": "Tanış",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -86432,6 +87674,13 @@
     "attributes": []
   },
   {
+    "lemma": "Timaş",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Timberlake",
     "pos": "ProperNoun",
     "attributes": [
@@ -86629,6 +87878,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Tirmizî",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Tiryaki",
@@ -87060,6 +88314,18 @@
     "lemma": "Tommy Hilfiger",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Tomris",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
+    "lemma": "Tomtom",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Tonale",
@@ -87708,6 +88974,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Travelocity",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Travelodge",
@@ -90093,6 +91364,13 @@
     "attributes": []
   },
   {
+    "lemma": "Umberto",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Umbria",
     "pos": "ProperNoun",
     "attributes": [
@@ -91536,6 +92814,13 @@
     ]
   },
   {
+    "lemma": "Vefik",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Vega",
     "pos": "ProperNoun",
     "attributes": [
@@ -91915,6 +93200,11 @@
     ]
   },
   {
+    "lemma": "Vialand",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Viber",
     "pos": "ProperNoun",
     "attributes": [
@@ -92083,6 +93373,13 @@
     ]
   },
   {
+    "lemma": "Viktorya",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Vildan",
     "pos": "ProperNoun",
     "attributes": [
@@ -92236,11 +93533,23 @@
     ]
   },
   {
+    "lemma": "Vitalik",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Vito",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Vitor",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Vitoria",
@@ -93766,6 +95075,13 @@
     ]
   },
   {
+    "lemma": "Yaris",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Yarkadaş",
     "pos": "ProperNoun",
     "attributes": [
@@ -93795,6 +95111,13 @@
     "lemma": "Yasemin",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "Yaser",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "Yasin",
@@ -95173,6 +96496,13 @@
     ]
   },
   {
+    "lemma": "Yong",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Yontma Taş Devri",
     "pos": "ProperNoun",
     "attributes": []
@@ -95183,6 +96513,13 @@
     "attributes": []
   },
   {
+    "lemma": "Yoon",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Yorgancıoğlu",
     "pos": "ProperNoun",
     "attributes": [
@@ -95191,6 +96528,13 @@
   },
   {
     "lemma": "Yorgi",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Yorgo",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -95542,6 +96886,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Yves",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Yâren",
@@ -95915,6 +97264,11 @@
     ]
   },
   {
+    "lemma": "Zaim",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Zaire",
     "pos": "ProperNoun",
     "attributes": []
@@ -96203,6 +97557,11 @@
     ]
   },
   {
+    "lemma": "Zekai",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Zekeriya",
     "pos": "ProperNoun",
     "attributes": [
@@ -96237,6 +97596,13 @@
   },
   {
     "lemma": "Zelandalı",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Zelda",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -96332,6 +97698,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Zenfone",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "Zengen",
@@ -96585,6 +97956,13 @@
   },
   {
     "lemma": "Zhao",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Zhou",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -97097,6 +98475,13 @@
   },
   {
     "lemma": "Zülküf",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Zümer",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -99108,6 +100493,11 @@
     ]
   },
   {
+    "lemma": "Çıray",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "Çıtak",
     "pos": "ProperNoun",
     "attributes": []
@@ -100924,6 +102314,13 @@
     ]
   },
   {
+    "lemma": "Ünverdi",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "Ünye",
     "pos": "ProperNoun",
     "attributes": []
@@ -101091,6 +102488,13 @@
   },
   {
     "lemma": "Üçtepe",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Üçyol",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -101901,6 +103305,13 @@
     "attributes": []
   },
   {
+    "lemma": "İnka",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "İnnova",
     "pos": "ProperNoun",
     "attributes": [
@@ -102184,6 +103595,13 @@
     "lemma": "İsfahan",
     "pos": "ProperNoun",
     "attributes": []
+  },
+  {
+    "lemma": "İsfanbul",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
   },
   {
     "lemma": "İshak",
@@ -102672,6 +104090,13 @@
     ]
   },
   {
+    "lemma": "İstoç",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
     "lemma": "İsveç",
     "pos": "ProperNoun",
     "attributes": []
@@ -102785,6 +104210,13 @@
   },
   {
     "lemma": "İyidoğan",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "İynemli",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -102930,6 +104362,11 @@
     ]
   },
   {
+    "lemma": "İzzeddin",
+    "pos": "ProperNoun",
+    "attributes": []
+  },
+  {
     "lemma": "İzzetbegoviç",
     "pos": "ProperNoun",
     "attributes": [
@@ -103019,6 +104456,11 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "İşbaşaran",
+    "pos": "ProperNoun",
+    "attributes": []
   },
   {
     "lemma": "İşbecer",
@@ -103289,6 +104731,13 @@
   },
   {
     "lemma": "Şakir",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Şakirpaşa",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"
@@ -104099,6 +105548,13 @@
   },
   {
     "lemma": "Şenpınar",
+    "pos": "ProperNoun",
+    "attributes": [
+      "NoSuggest"
+    ]
+  },
+  {
+    "lemma": "Şenses",
     "pos": "ProperNoun",
     "attributes": [
       "NoSuggest"

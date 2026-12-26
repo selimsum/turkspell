@@ -34,7 +34,7 @@ MAP '’‘
 MAXDIFF 10
 MAXNGRAMSUGS 8
 
-REP 9587
+REP 9601
 REP sından$ 'sından
 REP sinden$ 'sinden
 REP sundan$ 'sundan
@@ -190,10 +190,8 @@ REP teala teâlâ
 REP mesela meselâ
 REP ilan ilân
 REP selam selâm
-REP resul resûl
 REP lazim lâzım
 REP lazım lâzım
-REP lakin lâkin
 REP kainat kâinat
 REP katip kâtip
 REP halukarda hâlükârda
@@ -3334,7 +3332,6 @@ REP ^tercıh$ tercih
 REP ^dusunen$ düşünen
 REP ^ıpuçları$ ipuçları
 REP ^jonksiyon$ fonksiyon
-REP ^ıslâm$ İslam
 REP ^bıtcoın$ bitcoin
 REP ^ındirilir$ indirilir
 REP ^olacaktir$ olacaktır
@@ -7831,6 +7828,23 @@ REP ^yeruşalime$ Yeruşalim'e
 REP ^yeşilköye$ Yeşilköy'e
 REP ^zehranın$ Zehra'nın
 REP ^özkoçun$ Özkoç'un
+REP ^islâm$ İslam
+REP ^resûl$ resul
+REP ^lâkin$ lakin
+REP ^yâni$ yani
+REP ^yâ$ ya
+REP ^medenî$ medeni
+REP ^ilâhî$ ilahi
+REP ^ilâhi$ ilahi
+REP ^hanîfe$ Hanife
+REP ^İslâm$ İslam
+REP ^İlâhî$ İlahi
+REP ^İlâhi$ İlahi
+REP ^Resûl$ resul
+REP ^Lâkin$ lakin
+REP ^Yâni$ yani
+REP ^Yâ$ ya
+REP ^Medenî$ medeni
 REP yanliz yalnız
 REP deil değil
 REP diil değil

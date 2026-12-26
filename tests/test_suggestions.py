@@ -766,5 +766,36 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_step22_archaic_hat_and_acronym_suggestions(self):
+        """Step 22B: archaic-hat REPs (İslâm -> İslam) and unlocked Title-case acronyms rank Top-1."""
+        test_pairs = [
+            # Archaic circumflexes -> TDK 2026 unhatted canonical
+            ("İslâm", "İslam", 1),
+            ("Resûl", "Resul", 1),
+            ("resûl", "resul", 1),
+            ("Lâkin", "Lakin", 1),
+            ("Yâni", "Yani", 1),
+            ("Medenî", "Medeni", 1),
+            ("İlâhî", "İlahi", 1),
+            # Unlocked high-frequency acronyms
+            ("Pkk", "PKK", 1),
+            ("Fetö", "FETÖ", 1),
+            ("Hdp", "HDP", 1),
+            ("Sms", "SMS", 1),
+            ("Işid", "IŞİD", 1),
+            ("İbb", "İBB", 1),
+            ("Bıst", "BIST", 1),
+            ("Yks", "YKS", 1),
+            ("Ohal", "OHAL", 1),
+            ("Deaş", "DEAŞ", 1),
+            ("Pubg", "PUBG", 1),
+            ("Müsiad", "MÜSİAD", 1),
+            # Dotted-abbrev collision guard: BNB stays NoSuggest so Bnb. wins
+            ("Bnb", "Bnb.", 1),
+            ("bnb.", "Bnb.", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
+
 if __name__ == "__main__":
     unittest.main()
