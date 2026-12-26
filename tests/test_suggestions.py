@@ -739,5 +739,32 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_step21_proper_nosuggest_unlock_suggestions(self):
+        """Step 21B (Option 3): unlocked high-freq proper nouns suggest gold Top-1 without hijacking 'taha -> daha'."""
+        test_pairs = [
+            # Tier 1 (cap >= 2000, len >= 5)
+            ("Selahattinin", "Selahattin'in", 1),
+            ("Çernobilde", "Çernobil'de", 1),
+            ("Yeditepede", "Yeditepe'de", 1),
+            ("faruk", "Faruk", 1),
+            ("tayyip", "Tayyip", 1),
+            # Tier 2 (500 <= cap < 2000, len >= 5)
+            ("Mozartın", "Mozart'ın", 1),
+            ("Çayyolunda", "Çayyolu'nda", 1),
+            ("Basmanede", "Basmane'de", 1),
+            # Tier 3 (cap >= 500, len == 4)
+            ("Tahaya", "Taha'ya", 1),
+            ("Saitin", "Sait'in", 1),
+            ("Akifin", "Akif'in", 1),
+            ("Nurinin", "Nuri'nin", 1),
+            ("Fuatın", "Fuat'ın", 1),
+            ("Zeusun", "Zeus'un", 1),
+            ("Soçide", "Soçi'de", 1),
+            ("Ağvada", "Ağva'da", 1),
+            # Collision guard: ultra-common lowercase word stays Top-1
+            ("taha", "daha", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
 if __name__ == "__main__":
     unittest.main()
