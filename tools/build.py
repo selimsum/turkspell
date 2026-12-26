@@ -759,6 +759,7 @@ MAP '’‘"""
         ])
         # Load all TDK-open compound suggestions (where joined is used in Dil Derneği)
         clean_extra.extend(_BUILD_WORDLISTS.get("tdk_open_compound_rep", []))
+        clean_extra = list(_BUILD_WORDLISTS.get("tdk_circumflex_rep", [])) + clean_extra
     elif profile == "dd":
         clean_extra.extend([
             "dâhilî dahili",
@@ -1781,6 +1782,48 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
         else:
             merged_heads[h].update(fl)
 
+    if FB_FLAG:
+        _fb_step19 = list(_BUILD_WORDLISTS.get("step19_forbidden_allcaps_dotted", []))
+        _fb_step19.extend(_BUILD_WORDLISTS.get("step19_forbidden_unhatted_both", []))
+        if profile == "tdk":
+            _fb_step19.extend(_BUILD_WORDLISTS.get("step19_forbidden_unhatted_tdk", []))
+        for _fb_w in _fb_step19:
+            merged_heads[_fb_w] = {FB_FLAG}
+
+    _s20_proper_only = _BUILD_WORDLISTS.get("step20_proper_only_strip_plain", [])
+    _s20_deriv_back = set(LONG_TO_UTF8[k] for k in ("LI", "LK", "PB", "SZ") if k in LONG_TO_UTF8)
+    _s20_deriv_front = set(LONG_TO_UTF8[k] for k in ("LI", "LK", "PF", "SZ") if k in LONG_TO_UTF8)
+    for _pw in _s20_proper_only:
+        if _pw not in merged_heads:
+            continue
+        _old_fl = merged_heads[_pw]
+        _lv = ""
+        for _ch in reversed(tr_lower(_pw)):
+            if _ch in "aıâouûeiîöü":
+                _lv = _ch
+                break
+        if _lv in "aıâ":
+            _pfl = set(PROPER_B) | _s20_deriv_back
+        elif _lv in "ouû":
+            _pfl = set(PROPER_O) | _s20_deriv_back
+        elif _lv in "öü":
+            _pfl = set(PROPER_U) | _s20_deriv_front
+        else:
+            _pfl = set(PROPER_F) | _s20_deriv_front
+        if KC_FLAG:
+            _pfl.add(KC_FLAG)
+        if NS_FLAG and NS_FLAG in _old_fl:
+            _pfl.add(NS_FLAG)
+        merged_heads[_pw] = _pfl
+
+    # Strip derivational flags from 2-letter surname 'Şi' so *Şilide (Şi+li+de) is rejected
+    if "Şi" in merged_heads:
+        for _dfk in ("LI", "LF", "SZ", "LK"):
+            if _dfk in LONG_TO_UTF8:
+                merged_heads["Şi"].discard(LONG_TO_UTF8[_dfk])
+
+    _s20_un_ns = set(_BUILD_WORDLISTS.get("step20_un_nosuggest_proper_stems", []))
+
     valid_dic_flags = (set(UTF8_TO_LONG.keys()) - DEAD_FLAG_CHARS - {
         LONG_TO_UTF8[f] for f in ('u1', 'u2', 'u3', 'u4', 'uC', 'uI', 'uL', 'uN', 'uP', 'uQ', 'uR', 'uY') if f in LONG_TO_UTF8
     }) | _SPECIAL_EXTRA_CHARS
@@ -1820,8 +1863,10 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                 continue
         if h in ("co", "Co"):
             fl_set.discard(_CK_CHAR)
-        if NS_FLAG and h in globals().get("NOSUGGEST_EXACT_HEADS", set()) and h not in rep_keep_multi and "X" not in fl_set:
+        if NS_FLAG and h in globals().get("NOSUGGEST_EXACT_HEADS", set()) and h not in rep_keep_multi and h not in _s20_un_ns and "X" not in fl_set:
             fl_set.add(NS_FLAG)
+        if NS_FLAG and h in _s20_un_ns:
+            fl_set.discard(NS_FLAG)
         fl_combined = "".join(sorted(fl_set))
         deduped_entries.append(f"{h}/{fl_combined}" if fl_combined else h)
 
