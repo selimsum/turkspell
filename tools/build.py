@@ -1822,7 +1822,10 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
             if _dfk in LONG_TO_UTF8:
                 merged_heads["Şi"].discard(LONG_TO_UTF8[_dfk])
 
-    _s20_un_ns = set(_BUILD_WORDLISTS.get("step20_un_nosuggest_proper_stems", []))
+    _s20_un_ns = (
+        set(_BUILD_WORDLISTS.get("step20_un_nosuggest_proper_stems", []))
+        | set(_BUILD_WORDLISTS.get("step21_un_nosuggest_proper_stems", []))
+    )
 
     valid_dic_flags = (set(UTF8_TO_LONG.keys()) - DEAD_FLAG_CHARS - {
         LONG_TO_UTF8[f] for f in ('u1', 'u2', 'u3', 'u4', 'uC', 'uI', 'uL', 'uN', 'uP', 'uQ', 'uR', 'uY') if f in LONG_TO_UTF8
