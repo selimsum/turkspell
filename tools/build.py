@@ -682,7 +682,7 @@ def build_hardened_aff(profile="tdk"):
     # FineWeb-2 1.12B-token frequency-ordered TRY string (includes y/Y)
     aff_text = re.sub(
         r'^TRY .*$',
-        "TRY aeinrlıkdtmsyuobüzşgvhcçğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ",
+        "TRY aeinrlıkdtmsyuobüzşgvhçcğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ",
         aff_text,
         count=1,
         flags=re.MULTILINE,
