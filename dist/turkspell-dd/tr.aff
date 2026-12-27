@@ -21,7 +21,7 @@ BREAK —
 
 # Suggestion parameters
 KEY qwertyuıopğü|asdfghjklşi|zxcvbnmöç|QWERTYUIOPĞÜ|ASDFGHJKLŞİ|ZXCVBNMÖÇ|qaz|wsx|edc|rfv|tgb|yhn|ujm|ıkö|olç|pş|ği|QAZ|WSX|EDC|RFV|TGB|YHN|UJM|IKÖ|OLÇ|PŞ|Ğİ|wa|esz|rdx|tfc|ygv|uhb|ıjn|okm|plö|ğşç|üi|WA|ESZ|RDX|TFC|YGV|UHB|IJN|OKM|PLÖ|ĞŞÇ|Üİ|qs|wd|ef|rg|th|yj|uı|ık|ol|pş|ğü|sx|dc|fv|gb|hn|jm|kö|lç
-TRY aeinrlıkdtmsyuobüzşgvhcçğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ
+TRY aeinrlıkdtmsyuobüzşgvhçcğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ
 MAP 8
 MAP aâAÂ
 MAP uüûUÜÛ
@@ -34,7 +34,7 @@ MAP '’‘
 MAXDIFF 10
 MAXNGRAMSUGS 8
 
-REP 9754
+REP 9792
 REP sından$ 'sından
 REP sinden$ 'sinden
 REP sundan$ 'sundan
@@ -99,6 +99,9 @@ REP iycez$ eyeceğiz
 REP iyceksin$ eyeceksin
 REP iyceksiniz$ eyeceksiniz
 REP iycekler$ eyecekler
+REP ^bıcak$ bıçak
+REP ^denicem$ deneyeceğim
+REP ^aksıyon$ aksiyon
 REP ıcak$ acak
 REP ıcam$ acağım
 REP ıcaz$ acağız
@@ -113,6 +116,31 @@ REP mıyom$ mıyorum
 REP miyom$ miyorum
 REP muyom$ muyorum
 REP müyom$ müyorum
+REP iyon$ iyorsun
+REP ıyon$ ıyorsun
+REP uyon$ uyorsun
+REP üyon$ üyorsun
+REP iyoz$ iyoruz
+REP ıyoz$ ıyoruz
+REP uyoz$ uyoruz
+REP üyoz$ üyoruz
+REP iyom$ iyorum
+REP ıyom$ ıyorum
+REP uyom$ uyorum
+REP üyom$ üyorum
+REP yom$ yorum
+REP yon$ yorsun
+REP yoz$ yoruz
+REP ıcan$ acaksın
+REP icen$ eceksin
+REP ucan$ acaksın
+REP ücen$ eceksin
+REP ucam$ acağım
+REP ücem$ eceğim
+REP ıyo$ ıyor
+REP iyo$ iyor
+REP uyo$ uyor
+REP üyo$ üyor
 REP ^TC$ T.C.
 REP ^Dr$ Dr.
 REP ^Prof$ Prof.
@@ -4010,7 +4038,7 @@ REP ^rsatlar$ fırsatlar
 REP ^agliyor$ ağlıyor
 REP ^tarafli$ taraflı
 REP ^cıkarıp$ çıkarıp
-REP ^almıcam$ alacağım
+REP ^almıcam$ almayacağım
 REP ^erotık$ erotik
 REP ^napıyosunuz$ ne_yapıyorsunuz
 REP ^bâzan$ bazan
@@ -4131,7 +4159,7 @@ REP ^artıcak$ artacak
 REP ^olucaksınız$ olacaksınız
 REP ^ıbrahim$ İbrahim
 REP ^söylüyo$ söylüyor
-REP ^ariyom$ alıyorum
+REP ^ariyom$ arıyorum
 REP ^lamayacak$ olamayacak
 REP ^yasiyorum$ yaşıyorum
 REP ^girdigim$ girdiğim
@@ -4220,7 +4248,6 @@ REP ^detaylari$ detayları
 REP ^olmazdi$ olmazdı
 REP ^sakli$ saklı
 REP ^dolab$ dolap
-REP ^aksıyon$ aksiyon
 REP ^ınformasyon$ enformasyon
 REP ^yaptirmak$ yaptırmak
 REP ^kisilerde$ kişilerde
@@ -4328,7 +4355,7 @@ REP ^cıktım$ çıktım
 REP ^bızde$ bizde
 REP ^durucam$ duracağım
 REP ^ebilecek$ bilecek
-REP ^görüyon$ görüyor
+REP ^görüyon$ görüyorsun
 REP ^eytan$ şeytan
 REP ^ımam$ imam
 REP ^gondermek$ göndermek
@@ -4500,7 +4527,7 @@ REP ^zorlaşttığı$ zorlaştığı
 REP ^anlasilir$ anlaşılır
 REP ^yazim$ yazım
 REP ^napmalıyım$ ne_yapmalıyım
-REP ^bakıyon$ bakıyor
+REP ^bakıyon$ bakıyorsun
 REP ^mahsülleri$ mahsulleri
 REP ^yildir$ yıldır
 REP ^kullanıcaz$ kullanacağız
@@ -5123,7 +5150,7 @@ REP ^erisim$ erişim
 REP ^kuafor$ kuaför
 REP ^hafıf$ hafif
 REP ^esîr$ esir
-REP ^nolurr$ ne_oldu
+REP ^nolurr$ ne_olur
 REP ^götürücem$ götüreceğim
 REP ^gidicez$ gideceğiz
 REP ^yaptıgını$ yaptığını
@@ -5158,7 +5185,6 @@ REP ^çekiyo$ çekiyor
 REP ^kollari$ kolları
 REP ^vucuduna$ vücuduna
 REP ^ziyaretci$ ziyaretçi
-REP ^bıcak$ bıçak
 REP ^yagmur$ yağmur
 REP ^istediginiz$ istediğiniz
 REP ^kulanılacak$ kullanılacak
@@ -5456,7 +5482,7 @@ REP ^kullanacam$ kullanacağım
 REP ^kalıyo$ kalıyor
 REP ^firsatta$ fırsatta
 REP ^yesim$ yeşim
-REP ^oyüzden$ yüzden
+REP ^oyüzden$ o_yüzden
 REP ^tacikistan$ Tacikistan
 REP ^yalıyodum$ yalıyordum
 REP ^çindekiler$ içindekiler
@@ -6050,7 +6076,6 @@ REP ^turpcu$ turpçu
 REP ^onikinci$ on_ikinci
 REP ^konservatuar$ konservatuvar
 REP ^topyekun$ topyekûn
-REP ^denicem$ deneyeceğim
 REP ^acıp$ açıp
 REP ^sokuyodum$ sokuyordum
 REP ^kosgeb$ KOSGEB
@@ -7845,6 +7870,19 @@ REP ^Lâkin$ lakin
 REP ^Yâni$ yani
 REP ^Yâ$ ya
 REP ^Medenî$ medeni
+REP ^nolur$ ne_olur
+REP ^napıyon$ ne_yapıyorsun
+REP ^napiyon$ ne_yapıyorsun
+REP ^napcam$ ne_yapacağım
+REP ^napcaz$ ne_yapacağız
+REP ^nehaber$ ne_haber
+REP ^yapiyo$ yapıyor
+REP ^anlatcam$ anlatacağım
+REP ^birgün$ bir_gün
+REP ^birtek$ bir_tek
+REP ^pekgüzel$ pek_güzel
+REP ^ikibin$ iki_bin
+REP ^biryer$ bir_yer
 REP dâhilî dahili
 REP hâkî haki
 REP î i

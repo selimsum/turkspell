@@ -2432,7 +2432,7 @@ BREAK —
 
 # Suggestion parameters
 KEY {key_param}
-TRY aeinrlıkdtmsyuobüzşgvhcçğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ
+TRY aeinrlıkdtmsyuobüzşgvhçcğpöfjâîû'’AEİRLIKDTMSYUOBÜZŞGVHCÇĞPÖFJÂÎÛ
 {map_block}
 MAXDIFF 10
 MAXNGRAMSUGS 8

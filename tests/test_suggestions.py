@@ -796,6 +796,51 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_step24_spoken_and_compound_suggestions(self):
+        """Step 24B: spoken suffix & -yo$ REPs, legacy bug/shadowing fixes, vetted open compounds, and loanword guard."""
+        test_pairs = [
+            # Spoken suffix & -yo$ Top-1 checks
+            ("geliyon", "geliyorsun", 1),
+            ("yapıyoz", "yapıyoruz", 1),
+            ("bilmiyom", "bilmiyorum", 1),
+            ("biliyon", "biliyorsun", 1),
+            ("bakıyo", "bakıyor", 1),
+            ("acıyo", "acıyor", 1),
+            ("arıyo", "arıyor", 1),
+            ("ağrıyo", "ağrıyor", 1),
+            ("anlatıyo", "anlatıyor", 1),
+            ("açılıyo", "açılıyor", 1),
+            ("gelicen", "geleceksin", 1),
+            ("yapıcan", "yapacaksın", 1),
+            # Legacy bug & shadowing fixes
+            ("oyüzden", "o yüzden", 1),
+            ("nolurr", "ne olur", 1),
+            ("nolur", "ne olur", 1),
+            ("almıcam", "almayacağım", 1),
+            ("ariyom", "arıyorum", 1),
+            ("görüyon", "görüyorsun", 1),
+            ("bakıyon", "bakıyorsun", 1),
+            ("denicem", "deneyeceğim", 1),
+            ("bıcak", "bıçak", 1),
+            # Vetted spoken & fused open compounds
+            ("napıyon", "ne yapıyorsun", 1),
+            ("napiyon", "ne yapıyorsun", 1),
+            ("napcam", "ne yapacağım", 1),
+            ("napcaz", "ne yapacağız", 1),
+            ("nehaber", "ne haber", 1),
+            ("yapiyo", "yapıyor", 1),
+            ("anlatcam", "anlatacağım", 1),
+            ("birgün", "bir gün", 1),
+            ("birtek", "bir tek", 1),
+            ("pekgüzel", "pek güzel", 1),
+            ("ikibin", "iki bin", 1),
+            ("biryer", "bir yer", 1),
+            # Loanword guard (REP ıyon$ iyon unaffected)
+            ("aksıyon", "aksiyon", 1),
+            ("tansıyon", "tansiyon", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
 
 if __name__ == "__main__":
     unittest.main()

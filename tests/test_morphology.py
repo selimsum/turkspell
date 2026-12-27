@@ -1467,6 +1467,15 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         accepted_inv, _ = check_words(invalid)
         self.assertEqual(accepted_inv, [], f"Step 23B illegal/leaked forms accepted: {accepted_inv}")
 
+    def test_step24_proper_and_dead_stem_acceptance(self):
+        """Step 24B: Birgün/BirGün/herhâlde proper & orthography forms (plus rare real stems) remain accepted as valid."""
+        valid = [
+            "Birgün", "BirGün", "Birgün'de", "herhâlde",
+            "enir", "sokra", "bürük", "intan", "parpa", "anasıl",
+        ]
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 24B valid forms rejected: {rejected}")
+
 
 if __name__ == "__main__":
     unittest.main()
