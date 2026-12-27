@@ -1417,6 +1417,56 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         accepted_inv, _ = check_words(invalid)
         self.assertEqual(accepted_inv, [], f"Step 22B illegal/leaked forms accepted: {accepted_inv}")
 
+    def test_step23_proper_grammar_and_harmony_hardening(self):
+        """Step 23B: pF wildcard-dot fix, pB/pO/pU silent-e hiatus fix, COPULAS_PROP voicing, BRAND_FLAG_MAP, districts & lowercase leaks."""
+        valid = [
+            # Front-harmony & palatal-l
+            "Ahmet'e", "Ahmet'i", "Ahmet'in", "Ahmet'ti", "Ahmet'tir",
+            "İzmir'e", "İzmir'in", "Türkiye'ye", "Türkiye'yi", "Türkiye'nin",
+            "Ali'ye", "Ali'yi", "Ali'di",
+            "Kemal'e", "Kemal'in", "İsmail'e", "İsmail'in", "Kamil'e", "Kamil'in",
+            # Back/rounded silent-e & brands
+            "Google'a", "Google'ın", "Google'da", "Google'ı",
+            "Apple'a", "Apple'ın", "Apple'da",
+            "YouTube'a", "YouTube'un", "YouTube'da",
+            "iPhone'a", "iPhone'un", "iPhone'da",
+            "Twitter'a", "Twitter'da",
+            "Vodafone'un", "Vodafone'a", "Chrome'un", "Chrome'a",
+            "Skype'ın", "Oracle'ın", "Gaulle'ün", "Loreal'in",
+            # Front-harmony silent-e proper nouns
+            "Shakespeare'in", "Binance'in", "Steve'in", "Cambridge'in", "VMware'in",
+            # Track 2 districts/places requiring apostrophes
+            "Turgutlu'da", "Salihli'de", "Kumluca'da", "Reyhanlı'da",
+            "Sungurlu'da", "Kadirli'de", "Şirince'de", "Armutlu'da", "Söğütlü'de",
+            # Track 2 true derived nouns remain un-apostrophed
+            "Adanalı", "Adanalılar", "Almanca", "Almancada",
+            "Atatürkçü", "Atatürkçülüğün", "Türklük",
+        ]
+        invalid = [
+            # Track 1 pF* wildcard-dot harmony & hiatus leaks
+            "Ahmet'a", "Ahmet'ı", "Ahmet'ın", "Ahmet'un",
+            "İzmir'a", "İzmir'ın",
+            "Kemal'a", "Kemal'ın", "İsmail'a", "İsmail'ın", "Kamil'a", "Kamil'ın",
+            "Türkiye'e", "Türkiye'i", "Türkiye'in",
+            "Ali'e", "Ali'i", "Ali'in",
+            # Track 1 pB/pO [eıiEİ] hiatus leaks
+            "Ağrı'a", "Ağrı'ı", "Ağrı'ın", "Adapazarı'a",
+            # Track 1 COPULAS_PROP voicing leaks
+            "Ahmet'di", "Ahmet'dir", "Ali'ti", "Ankara'tır",
+            # Track 1 BRAND_FLAG_MAP plain-locative & wrong-harmony leaks
+            "Googleda", "Appleda", "Twitterda", "YouTubeda", "iPhoneda", "iPadde",
+            "Google'e", "Apple'e", "YouTube'e", "iPhone'e",
+            # Track 2 misclassified non-ambiguous places without apostrophe
+            "Kumlucada", "Şirincede",
+            # Track 3 non-TDK lowercase proper-only leaks
+            "mahmut", "mahmutta", "meralde", "kaana", "medinede", "medine",
+            "tifliste", "kapalıçarşıda", "kızılayda", "hdmi", "ddos",
+        ]
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 23B valid forms rejected: {rejected}")
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Step 23B illegal/leaked forms accepted: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()

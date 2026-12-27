@@ -111,6 +111,7 @@ COMMON_CASE_CHARS = {
 _BUILD_WORDLISTS = load_build_wordlists(TURKSPELL_DIR)
 
 PURE_PROPER_NOUNS = set(_BUILD_WORDLISTS["pure_proper_nouns"])
+NON_DERIVED_PROPER_EXCEPTIONS |= set(_BUILD_WORDLISTS.get("step23_non_derived_proper_exceptions", []))
 
 RE_OCR_FRAGMENT = re.compile(r'^[rlmny][b-df-hj-np-tv-z]')
 RE_REPEATED_CHARS = re.compile(r'(.)\1\1')
@@ -826,13 +827,13 @@ UNIT_FLAG_MAP = {
 }
 
 BRAND_FLAG_MAP = {
-    "iPhone": remap_flag_string("KC CK CL cl L1 L2".replace(" ", "")) + PROPER_O + PROPER_F,
-    "iPad": remap_flag_string("KC CK cl L2".replace(" ", "")) + PROPER_F + PROPER_B,
-    "YouTube": remap_flag_string("CK CL cl L1 L2".replace(" ", "")) + PROPER_O + PROPER_F,
-    "Google": remap_flag_string("CK CL cl L1 L2".replace(" ", "")) + PROPER_B + PROPER_F,
-    "Apple": remap_flag_string("CK CL cl L1 L2".replace(" ", "")) + PROPER_B + PROPER_F,
-    "Twitter": remap_flag_string("CK CL cl L1 L2".replace(" ", "")) + PROPER_B + PROPER_F,
-    "VMware": remap_flag_string("CK cl L2".replace(" ", "")) + PROPER_F,
+    "iPhone": (KC_FLAG or "") + PROPER_O,
+    "iPad": (KC_FLAG or "") + PROPER_F + PROPER_B,
+    "YouTube": (KC_FLAG or "") + PROPER_O,
+    "Google": (KC_FLAG or "") + PROPER_B,
+    "Apple": (KC_FLAG or "") + PROPER_B,
+    "Twitter": (KC_FLAG or "") + PROPER_B,
+    "VMware": (KC_FLAG or "") + PROPER_F,
     "A101": PROPER_F,
 }
 
@@ -1821,6 +1822,12 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
         for _dfk in ("LI", "LF", "SZ", "LK"):
             if _dfk in LONG_TO_UTF8:
                 merged_heads["Şi"].discard(LONG_TO_UTF8[_dfk])
+
+    # Step 23B: purge vetted non-TDK lowercase proper-only twins & strip plain case flags from 'Hdmi'
+    for _lw in _BUILD_WORDLISTS.get("step23_purge_lowercase_proper_only", []):
+        merged_heads.pop(_lw, None)
+    if "Hdmi" in merged_heads:
+        merged_heads["Hdmi"] -= COMMON_CASE_CHARS
 
     _s20_un_ns = (
         set(_BUILD_WORDLISTS.get("step20_un_nosuggest_proper_stems", []))
