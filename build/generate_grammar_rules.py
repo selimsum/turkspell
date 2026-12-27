@@ -2655,18 +2655,25 @@ def gen_proper_flags() -> list[str]:
         ins_suf: str,          # instrumental:  'la / 'le
         cop_suffix: str,       # copula stem vowel for harmonize(): 'a' or 'e'
     ):
+        # Load Step 23B front-harmony silent-e exact-stem list once
+        _bw_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "lexicons", "build_wordlists.json")
+        front_silent_e_stems = []
+        if flag_prefix == "pF" and os.path.exists(_bw_path):
+            import json as _json
+            with open(_bw_path, "r", encoding="utf-8") as _bwf:
+                front_silent_e_stems = _json.load(_bwf).get("step23_front_silent_e_stems", [])
+
         # --- Genitive flag ---
         rules_N = []
         sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   CONS_RE, rules_N, use_ki_flag=True)
         sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}",  VOWEL_RE,  rules_N, use_ki_flag=True)
-        if flag_prefix in ("pB", "pO"):
-            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   "[eıiEİ]", rules_N, use_ki_flag=True)
+        if flag_prefix in ("pB", "pO", "pU"):
+            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   "[eE]", rules_N, use_ki_flag=True)
         if flag_prefix == "pF":
-            sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}",   ".", rules_N, use_ki_flag=True)
-            sfx_ki(f"{flag_prefix}N", "0", f"'ın",          ".", rules_N, use_ki_flag=True)
-            sfx_ki(f"{flag_prefix}N", "0", f"'un",          ".", rules_N, use_ki_flag=True)
             sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}",  "tl",          rules_N, use_ki_flag=True)
             sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}",  "TL",          rules_N, use_ki_flag=True)
+            for se_stem in front_silent_e_stems:
+                sfx_ki(f"{flag_prefix}N", "0", f"'{gen_cons}", se_stem, rules_N, use_ki_flag=True)
         for cond_pattern in VOWEL_UNIT_CONDS:
             sfx_ki(f"{flag_prefix}N", "0", f"'{gen_vowel}", cond_pattern, rules_N, use_ki_flag=True)
         blocks.append(make_flag_block(f"{flag_prefix}N", unique(rules_N)))
@@ -2703,13 +2710,13 @@ def gen_proper_flags() -> list[str]:
             sfx(f"{flag_prefix}Y", "0", f"'{dat_vowel}", VOWEL_RE),
             sfx(f"{flag_prefix}Y", "0", f"'n{dat_cons}",  VOWEL_RE),
         ]
-        if flag_prefix in ("pB", "pO"):
-            rules_Y.append(sfx(f"{flag_prefix}Y", "0", f"'{dat_cons}",  "[eıiEİ]"))
+        if flag_prefix in ("pB", "pO", "pU"):
+            rules_Y.append(sfx(f"{flag_prefix}Y", "0", f"'{dat_cons}",  "[eE]"))
         if flag_prefix == "pF":
-            rules_Y.append(sfx(f"{flag_prefix}Y", "0", f"'{dat_cons}",  "."))
-            rules_Y.append(sfx(f"{flag_prefix}Y", "0", f"'a",          "."))
             rules_Y.append(sfx(f"{flag_prefix}Y", "0", f"'{dat_vowel}", "tl"))
             rules_Y.append(sfx(f"{flag_prefix}Y", "0", f"'{dat_vowel}", "TL"))
+            for se_stem in front_silent_e_stems:
+                rules_Y.append(sfx(f"{flag_prefix}Y", "0", f"'{dat_cons}", se_stem))
         for cond_pattern in VOWEL_UNIT_CONDS:
             rules_Y.append(sfx(f"{flag_prefix}Y", "0", f"'{dat_vowel}", cond_pattern))
         blocks.append(make_flag_block(f"{flag_prefix}Y", unique(rules_Y)))
@@ -2720,13 +2727,13 @@ def gen_proper_flags() -> list[str]:
             sfx(f"{flag_prefix}A", "0", f"'{acc_vowel}", VOWEL_RE),
             sfx(f"{flag_prefix}A", "0", f"'n{acc_cons}",  VOWEL_RE),
         ]
-        if flag_prefix in ("pB", "pO"):
-            rules_A.append(sfx(f"{flag_prefix}A", "0", f"'{acc_cons}",  "[eıiEİ]"))
+        if flag_prefix in ("pB", "pO", "pU"):
+            rules_A.append(sfx(f"{flag_prefix}A", "0", f"'{acc_cons}",  "[eE]"))
         if flag_prefix == "pF":
-            rules_A.append(sfx(f"{flag_prefix}A", "0", f"'{acc_cons}",  "."))
-            rules_A.append(sfx(f"{flag_prefix}A", "0", f"'ı",          "."))
             rules_A.append(sfx(f"{flag_prefix}A", "0", f"'{acc_vowel}", "tl"))
             rules_A.append(sfx(f"{flag_prefix}A", "0", f"'{acc_vowel}", "TL"))
+            for se_stem in front_silent_e_stems:
+                rules_A.append(sfx(f"{flag_prefix}A", "0", f"'{acc_cons}", se_stem))
         for cond_pattern in VOWEL_UNIT_CONDS:
             rules_A.append(sfx(f"{flag_prefix}A", "0", f"'{acc_vowel}", cond_pattern))
         blocks.append(make_flag_block(f"{flag_prefix}A", unique(rules_A)))
@@ -2736,6 +2743,9 @@ def gen_proper_flags() -> list[str]:
             sfx(f"{flag_prefix}I", "0", f"'{ins_suf}/{prop_cop}", CONS_RE),
             sfx(f"{flag_prefix}I", "0", f"'y{ins_suf}/{prop_cop}", VOWEL_RE),
         ]
+        if flag_prefix == "pF":
+            for se_stem in front_silent_e_stems:
+                rules_I.append(sfx(f"{flag_prefix}I", "0", f"'{ins_suf}/{prop_cop}", se_stem))
         for cond_pattern in VOWEL_UNIT_CONDS:
             rules_I.append(sfx(f"{flag_prefix}I", "0", f"'y{ins_suf}/{prop_cop}", cond_pattern))
         blocks.append(make_flag_block(f"{flag_prefix}I", unique(rules_I)))
@@ -2876,7 +2886,17 @@ def gen_proper_flags() -> list[str]:
         for cop_tmpl in COPULAS_PROP:
             resolved = harmonize(cop_suffix, cop_tmpl)
             if resolved:
-                rules_C.append(sfx(f"{flag_prefix}C", "0", resolved, "."))
+                if cop_tmpl.startswith(("'dI", "'dIr")):
+                    cond = "[^çfhkpsştxÇFHKPSŞTX]"
+                elif cop_tmpl.startswith(("'tI", "'tIr")):
+                    cond = "[çfhkpsştxÇFHKPSŞTXC]"
+                elif cop_tmpl.startswith(("'Im", "'In", "'Iz")):
+                    cond = CONS_RE
+                elif cop_tmpl.startswith(("'m", "'n")) and not cop_tmpl.startswith("'mIş"):
+                    cond = VOWEL_RE
+                else:
+                    cond = "."
+                rules_C.append(sfx(f"{flag_prefix}C", "0", resolved, cond))
         blocks.append(make_flag_block(f"{flag_prefix}C", unique(rules_C)))
 
         # --- Acronym / Unit apostrophe plural & derivation flag (aBC, aOC, aFC, aUC) ---
