@@ -34,7 +34,7 @@ MAP '’‘
 MAXDIFF 10
 MAXNGRAMSUGS 8
 
-REP 12217
+REP 12221
 REP ^halsizlik$ hâlsizlik
 REP ^dahiliye$ dâhiliye
 REP ^halet$ hâlet
@@ -110,6 +110,12 @@ REP iycekler$ eyecekler
 REP ^bıcak$ bıçak
 REP ^denicem$ deneyeceğim
 REP ^aksıyon$ aksiyon
+REP ^kavrami$ kavramı
+REP ^beenim$ benim
+REP ^türkiyenin$ Türkiye'nin
+REP ^türk$ Türk
+REP ^türkçe$ Türkçe
+REP ^iphone$ iPhone
 REP ıcak$ acak
 REP ıcam$ acağım
 REP ıcaz$ acağız
@@ -439,7 +445,6 @@ REP haftasonunda hafta_sonunda
 REP haftasonunu hafta_sonunu
 REP haftasonları hafta_sonları
 REP haftaiçi hafta_içi
-REP haftaiçinde hafta_içi
 REP geceyarısı gece_yarısı
 REP günortası gün_ortası
 REP arasıra ara_sıra
@@ -2164,9 +2169,8 @@ REP ^Yzb$ Yzb.
 REP ^yzb$ Yzb.
 REP ^age$ a.g.e.
 REP ^agm$ a.g.m.
-REP ^A.g.y$ a.g.y.
-REP ^a.g.y$ a.g.y.
-REP ^agy$ a.g.y.
+REP ^A.g.y$ agy.
+REP ^a.g.y$ agy.
 REP ^Anat$ anat.
 REP ^anat$ anat.
 REP ^Bkz$ bkz.
@@ -2285,7 +2289,6 @@ REP ^fayiz$ faiz
 REP ^turkçe$ Türkçe
 REP ^hrıstiyan$ Hıristiyan
 REP ^sodıum$ sodyum
-REP ^kavrami$ kavramı
 REP ^turizim$ turizm
 REP ^tbmmnin$ TBMM'nin
 REP ^çikip$ çıkıp
@@ -2348,7 +2351,7 @@ REP ^kılıçdaroğluna$ Kılıçdaroğlu'na
 REP ^döğme$ dövme
 REP ^yürürlülüğe$ yürürlüğe
 REP ^parıs$ Paris
-REP ^avrupasında$ Avrupası'nda
+REP ^avrupasında$ Avrupa'sında
 REP ^turklerin$ Türklerin
 REP ^miyon$ milyon
 REP ^yaşin$ yaşın
@@ -2699,7 +2702,7 @@ REP ^diyorlarki$ diyorlar_ki
 REP ^dışkaynak$ dış_kaynak
 REP ^napıyorum$ ne_yapıyorum
 REP ^itibarende$ itibaren_de
-REP ^istesende$ istese_de
+REP ^istesende$ istesen_de
 REP ^kendilerininde$ kendilerinin_de
 REP ^azçok$ az_çok
 REP ^herhalükarda$ her_hâlükârda
@@ -3256,7 +3259,6 @@ REP ^sirasi sırası
 REP ^vidy vide
 REP ^vermis vermiş
 REP üyon$ iyon
-REP micem$ bileceğim
 REP ^verdig verdiğ
 REP ^tesb tesp
 REP ^anlami anlamı
@@ -3288,7 +3290,6 @@ REP ^gıderım$ giderim
 REP ^eğıtım$ eğitim
 REP ^geıecek$ gelecek
 REP ^mastirbasyon$ mastürbasyon
-REP ^beenim$ benim
 REP ^gerçeklefltirilen$ gerçekleştirilen
 REP ^türkeri$ Türkiye
 REP ^gerçeklefltirilecek$ gerçekleştirilecek
@@ -3357,7 +3358,7 @@ REP ^ıpekyol$ İpekyol
 REP ^ısim$ isim
 REP ^bulacaksiniz$ bulacaksınız
 REP ^olaylarin$ olayların
-REP ^isbirligi$ işbirliği
+REP ^isbirligi$ iş_birliği
 REP ^gozler$ gözler
 REP ^gozle$ gözle
 REP ^haklarini$ haklarını
@@ -3620,7 +3621,7 @@ REP ^kırımoglu$ Kırımoğlu
 REP ^bahiskutusu$ bahis_kutusu
 REP ^ihtiyacimiz$ ihtiyacımız
 REP ^seksı$ seksi
-REP ^gidiyon$ gidiyor
+REP ^gidiyon$ gidiyorsun
 REP ^gözaltina$ gözaltına
 REP ^içindedır$ içindedir
 REP ^bakinca$ bakınca
@@ -3781,7 +3782,7 @@ REP ^sarimsak$ sarımsak
 REP ^baglidir$ bağlıdır
 REP ^uyandim$ uyandım
 REP ^olusuyor$ oluşuyor
-REP ^altyazi$ altyazı
+REP ^altyazi$ alt_yazı
 REP ^yazarin$ yazarın
 REP ^bazilarina$ bazılarına
 REP ^dosyasi$ dosyası
@@ -3798,7 +3799,7 @@ REP ^ogrenecek$ öğrenecek
 REP ^kodlari$ kodları
 REP ^gunleri$ günleri
 REP ^basladim$ başladım
-REP ^düşünüyom$ düşünüyor
+REP ^düşünüyom$ düşünüyorum
 REP ^olduklari$ oldukları
 REP ^gercekler$ gerçekler
 REP ^düsünmek$ düşünmek
@@ -3810,7 +3811,7 @@ REP ^duzenli$ düzenli
 REP ^yuzme$ yüzme
 REP ^yanliş$ yanlış
 REP ^gruplari$ grupları
-REP ^oyuzden$ yüzünden
+REP ^oyuzden$ o_yüzden
 REP ^aletı$ aleti
 REP ^adiyla$ adıyla
 REP ^ceek$ çek
@@ -4229,7 +4230,7 @@ REP ^kolaydir$ kolaydır
 REP ^konstrüksüyon$ konstrüksiyon
 REP ^anlatacam$ anlatacağım
 REP ^yayinlanacak$ yayınlanacak
-REP ^emeklı$ Emekli
+REP ^emeklı$ emekli
 REP ^burayi$ burayı
 REP ^tarihde$ tarihte
 REP ^uzunlugu$ uzunluğu
@@ -4437,7 +4438,7 @@ REP ^oturmus$ oturmuş
 REP ^ıkıncı$ ikinci
 REP ^kesîr$ kesir
 REP ^verdım$ verdim
-REP ^dogalgaz$ doğalgaz
+REP ^dogalgaz$ doğal_gaz
 REP ^korelâsyon$ korelasyon
 REP ^degerlendirmek$ değerlendirmek
 REP ^ınternasyonal$ enternasyonal
@@ -4813,7 +4814,7 @@ REP ^ılgi$ ilgi
 REP ^bâtılı$ batılı
 REP ^sagir$ sağır
 REP ^benziyo$ benziyor
-REP ^bitenekadar$ bite_kadar
+REP ^bitenekadar$ bitmesine_kadar
 REP ^manzarasi$ manzarası
 REP ^amator$ amatör
 REP ^basitce$ basitçe
@@ -4823,7 +4824,7 @@ REP ^artigercek$ artıracak
 REP ^içicek$ içecek
 REP ^atiyor$ atıyor
 REP ^diilse$ değilse
-REP ^cikaracak$ çıkacak
+REP ^cikaracak$ çıkaracak
 REP ^toplayip$ toplayıp
 REP ^çalışıcaz$ çalışacağız
 REP ^gelistirecek$ geliştirecek
@@ -4961,7 +4962,7 @@ REP ^ruyada$ rüyada
 REP ^araciligi$ aracılığı
 REP ^çekecem$ çekeceğim
 REP ^soyledi$ söyledi
-REP ^disisleri$ dışişleri
+REP ^disisleri$ dış_işleri
 REP ^izleyecem$ izleyeceğim
 REP ^akçaabat$ Akçaabat
 REP ^ettigin$ ettiğin
@@ -5028,7 +5029,7 @@ REP ^kontrüksiyon$ konstrüksiyon
 REP ^osmanlilarin$ Osmanlıların
 REP ^vaadedilen$ vaat_edilen
 REP ^verildigi$ verildiği
-REP ^ayçicek$ açacak
+REP ^ayçicek$ ayçiçeği
 REP ^inşaallah$ inşallah
 REP ^edebilirmiyim$ edebilir_miyim
 REP ^baslıyor$ başlıyor
@@ -5750,7 +5751,7 @@ REP ^orjinalindeki$ orijinalindeki
 REP ^dayi$ dayı
 REP ^istiyosun$ istiyorsun
 REP ^simulatörü$ simülatörü
-REP ^temelkuran$ temel_kuran
+REP ^temelkuran$ temel_kural
 REP ^oldugundan$ olduğundan
 REP ^odeyecek$ ödeyecek
 REP ^imkon$ imkân
@@ -5888,7 +5889,7 @@ REP ^biş$ bir_şey
 REP ^atasehir$ Ataşehir
 REP ^stress$ stres
 REP ^kollektörü$ kolektörü
-REP ^gökcek$ göcek
+REP ^gökcek$ Göcek
 REP ^nolucak$ ne_olacak
 REP ^kalmıs$ kalmış
 REP ^klübü$ kulübü
@@ -6015,7 +6016,7 @@ REP ^aktuel$ aktüel
 REP ^birşeyden$ bir_şeyden
 REP ^inkılâpçılık$ inkılapçılık
 REP ^birşeyim$ bir_şeyim
-REP ^insuflasyon$ insüflasyon
+REP ^insuflasyon$ enflasyon
 REP ^gelecege$ geleceğe
 REP ^nappi$ ne_yapıyorsun
 REP ^mazallah$ maşallah
@@ -6111,7 +6112,7 @@ REP ^vurucam$ vuracağım
 REP ^noluyor$ ne_oluyor
 REP ^gavur$ gâvur
 REP ^gökce$ gökçe
-REP ^gocek$ göcek
+REP ^gocek$ Göcek
 REP ^ettigini$ ettiğini
 REP ^çıkıcaz$ çıkacağız
 REP ^gittigimde$ gittiğimde
@@ -6217,9 +6218,7 @@ REP ^metodlarını$ metotlarını
 REP ^vekaleti$ vekâleti
 REP ^müteahhite$ müteahhide
 REP ^fazi$ fazı
-REP ^konuşulacağa$ konuşulacağına
 REP ^yeşilırmak$ Yeşilırmak
-REP ^biyotıp$ biyotip
 REP ^siraya$ sıraya
 REP ^oyunseverlere$ oyun_severlere
 REP ^likitin$ likidin
@@ -6228,7 +6227,6 @@ REP ^değilmidir$ değil_midir
 REP ^köprücek$ köprücük
 REP ^gelm$ gelim
 REP ^koter$ kotar
-REP ^yıldıztabya$ yıldız_tabya
 REP ^vekaleten$ vekâleten
 REP ^imkana$ imkâna
 REP ^kainatı$ kâinatı
@@ -6716,8 +6714,6 @@ REP ^sb$ Sb.
 REP ^sl$ Sl.
 REP ^srp$ Srp.
 REP ^tbp$ Tbp.
-REP ^telg$ Telg.
-REP ^tic$ Tic.
 REP ^tlf$ Tlf.
 REP ^tug$ Tug.
 REP ^tüma$ Tüma.
@@ -6728,7 +6724,6 @@ REP ^yard$ Yard.
 REP ^yb$ Yb.
 REP ^yd$ Yd.
 REP ^yrb$ Yrb.
-REP ^zool$ Zool.
 REP ^age$ age.
 REP ^agm$ agm.
 REP ^agy$ agy.
@@ -6763,7 +6758,6 @@ REP ^ibr$ İbr.
 REP ^imp$ İmp.
 REP ^ital$ İtal.
 REP ^izm$ İzm.
-REP ^işl$ İşl.
 REP ^şb$ Şb.
 REP ^şrt$ Şrt.
 REP ^t.e.k$ TEK
@@ -7557,7 +7551,7 @@ REP ^Adr$ Adr.
 REP ^Ank$ Ank.
 REP ^Asb$ Asb.
 REP ^Ass$ Ass.
-REP ^Atgm$ Atgm.
+REP ^Atgm$ Atğm.
 REP ^Atğm$ Atğm.
 REP ^Bld$ Bld.
 REP ^Blv$ Blv.
@@ -7703,7 +7697,7 @@ REP ^gaziantepten$ Gaziantep'ten
 REP ^gemiadamlarının$ gemi_adamlarının
 REP ^güleryüzle$ güler_yüzle
 REP ^hanimi$ hanımı
-REP ^hükumetimiz$ hükümetimiz
+REP ^hükumetimiz$ hükûmetimiz
 REP ^imami$ imamı
 REP ^ismaile$ İsmail'e
 REP ^işgüvenliği$ iş_güvenliği
@@ -7732,7 +7726,7 @@ REP ^çalisanlari$ çalışanları
 REP ^çalistigini$ çalıştığını
 REP ^çizgifilmleri$ çizgi_filmleri
 REP ^ısten$ işten
-REP ^şemşipaşa$ Şemsi_paşa
+REP ^şemşipaşa$ Şemsi_Paşa
 REP ^adımsında$ adımında
 REP ^afferin$ aferin
 REP ^aldatmaıyor$ aldatmıyor
@@ -7814,11 +7808,11 @@ REP ^elvankentten$ Elvankent'ten
 REP ^fatmagülün$ Fatmagül'ün
 REP ^flaubertin$ Flaubert'in
 REP ^foucaultnun$ Foucault'nun
-REP ^grantın$ Grant'ın
+REP ^grantın$ Grant'in
 REP ^güleryüzün$ Güleryüz'ün
 REP ^hakîmin$ Hakîm'in
 REP ^hamzaçebinin$ Hamzaçebi'nin
-REP ^henrynin$ Henry'nin
+REP ^henrynin$ Henry'in
 REP ^hocaefendinin$ Hocaefendi'nin
 REP ^hristofyasın$ Hristofyas'ın
 REP ^içerenköyden$ İçerenköy'den
@@ -7847,8 +7841,8 @@ REP ^shakespearein$ Shakespeare'in
 REP ^sokratesin$ Sokrates'in
 REP ^tanpınarın$ Tanpınar'ın
 REP ^tanrıkulunun$ Tanrıkulu'nun
-REP ^tiktokta$ Tiktok'ta
-REP ^tiktoktan$ Tiktok'tan
+REP ^tiktokta$ TikTok'ta
+REP ^tiktoktan$ TikTok'tan
 REP ^tolkienin$ Tolkien'in
 REP ^tolstoyun$ Tolstoy'un
 REP ^trabzonspora$ Trabzonspor'a
@@ -7891,6 +7885,16 @@ REP ^birtek$ bir_tek
 REP ^pekgüzel$ pek_güzel
 REP ^ikibin$ iki_bin
 REP ^biryer$ bir_yer
+REP ^Ltd$ Ltd.
+REP ^Bl$ bl.
+REP ^bl$ bl.
+REP ^Ort$ Ort.
+REP ^Kd$ Kd.
+REP ^astrol$ astrol.
+REP ^mec$ mec.
+REP ^fel$ fel.
+REP ^hek$ hek.
+REP ^fiz$ fiz.
 REP resmi resmî
 REP milli millî
 REP dini dinî

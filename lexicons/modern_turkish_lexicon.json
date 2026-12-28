@@ -14064,5 +14064,21 @@
     "tdk_compatible": false,
     "nosuggest": false,
     "freq": 62
+  },
+  {
+    "lemma": "premium",
+    "pos": "Noun",
+    "attributes": [],
+    "tdk_compatible": false,
+    "nosuggest": false,
+    "freq": 25159
+  },
+  {
+    "lemma": "admin",
+    "pos": "Noun",
+    "attributes": [],
+    "tdk_compatible": false,
+    "nosuggest": false,
+    "freq": 20233
   }
 ]
