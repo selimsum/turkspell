@@ -24,9 +24,9 @@
 * **Yüksek Doğruluk**: Temiz ve kurallara uygun yazılmış Türkçe metinlerde meşru sözcükleri yanlışlıkla hata olarak işaretlemez. Testlerde sıfır yanlış alarm skoru ile en iyi performansı sergiler.
 * **Katı Dil Bilimsel Otorite**: **Türk Dil Kurumu (TDK) Yazım Kılavuzu (2026 Baskısı)**, **TDK Bilim ve Sanat Terimleri Sözlüğü** (4.934 terim) ve **Dil Derneği** söz varlığını referans alır. Web kazıyıcı çöplerinden (crawler spam), uydurma köklerden ve yabancı terim kirliliğinden arındırılmıştır.
 * **Çift Standart Uyumu**: Varsayılan olarak hem TDK kurallarını (*dâhil*, *lâzım*, *resmî*) hem de Dil Derneği yazımını (*dahil*, *lazım*, *resmi*) doğru kabul eder, ancak farklı profillerle de kullanılabilir.
-* **Derlem Destekli Morfoloji ve Yapay Zekâ Denetimi**: **FineWeb-2** (3M Türkçe belge, 1,12B+ token) taraması ile `Qwen4-35B` ve `Bilge-9B-base` çapraz doğrulamasından geçirilen girdilerle üretken soyut isim ve ortaç/ek zinciri aileleri (*-ırlık/-irlik*, *-ebilirlik*, *-emezlik*, *-kenki*, *-dığındandır* vb.), ses bilimsel ayrımlar (*adet/adedi* vs. *âdet/âdeti*), **593 yeni `CompoundP3sg` iyelikli birleşik ad** (*adaçayı/adaçayları*, *yılankemiği/yılankemikleri*), **1.464** modern Türkçe terim, **16.726** özel ad ve **10.326** kısaltma TDK/DD otoritesiyle doğrulanarak sözlüğe kazandırılmıştır. Ayrıntılı denetim kayıtları [`reports/`](reports/) dizinindedir.
-* **Gelişmiş Öneri Matrisi (`MAP 8` Ayrık Eşleme & 9.639+ `REP` Kuralı)**: `uüûUÜÛ` ve `iıîİIÎ` gibi çoklu ünlü/inceltme kaymalarını tekilleştiren ayrık `MAP 8` matrisi ve **7.848** denetlenmiş özel `REP` kuralıyla (Universal toplamda **9.639**, TDK'de **12.217**, DD'de **9.792**) Derin Eklemeli (Deep Affixation) testinde **%86,70 Top-1 / %93,70 Top-5** (TDK; Varsayılan'da **%86,10 / %93,80**) ve Benchmark v3 TDK'de **%82,50 Top-1 / %95,60 Top-5 (0,882 MRR)** başarısına ulaşır.
-* **Hafif, Optimize ve Hızlı**: **127.357** temiz kök başlığı (TDK'de **116.813**, DD'de **121.774**) ve tek karakterli UTF-8 bayrak mimarisiyle minimum bellek (RAM) tüketimi için optimize edilmiştir.
+* **Derlem Destekli Morfoloji ve Yapay Zekâ Denetimi**: **FineWeb-2** (3M Türkçe belge, 1,12B+ token) taraması ile `Qwen4-35B` ve `Bilge-9B-base` çapraz doğrulamasından geçirilen girdilerle üretken soyut isim ve ortaç/ek zinciri aileleri (*-ırlık/-irlik*, *-ebilirlik*, *-emezlik*, *-kenki*, *-dığındandır* vb.), ses bilimsel ayrımlar (*adet/adedi* vs. *âdet/âdeti*), **593 yeni `CompoundP3sg` iyelikli birleşik ad** (*adaçayı/adaçayları*, *yılankemiği/yılankemikleri*), **1.466** modern Türkçe terim, **16.726** özel ad ve **10.325** kısaltma TDK/DD otoritesiyle doğrulanarak sözlüğe kazandırılmıştır. Ayrıntılı denetim kayıtları [`reports/`](reports/) dizinindedir.
+* **Gelişmiş Öneri Matrisi (`MAP 8` Ayrık Eşleme & 9.643+ `REP` Kuralı)**: `uüûUÜÛ` ve `iıîİIÎ` gibi çoklu ünlü/inceltme kaymalarını tekilleştiren ayrık `MAP 8` matrisi ve **7.852** denetlenmiş özel `REP` kuralıyla (Universal toplamda **9.643**, TDK'de **12.221**, DD'de **9.796**) Derin Eklemeli (Deep Affixation) testinde **%86,70 Top-1 / %93,70 Top-5** (TDK; Varsayılan'da **%86,00 / %93,70**) ve Benchmark v3 TDK'de **%82,40 Top-1 / %95,60 Top-5 (0,882 MRR)** başarısına ulaşır.
+* **Hafif, Optimize ve Hızlı**: **127.360** temiz kök başlığı (TDK'de **116.812**, DD'de **121.775**) ve tek karakterli UTF-8 bayrak mimarisiyle minimum bellek (RAM) tüketimi için optimize edilmiştir.
 
 ---
 
@@ -44,9 +44,9 @@ Turkspell, standartlaştırılmış [**Turkspell Benchmark v3**](https://github.
 ### 1. Turkspell Benchmark v3 — TDK Standardı (50.000 Temiz + 50.000 Hatalı Token)
 | Sözlük / Motor | Precision (%) | Recall (%) | F1 Skoru (%) | Top-1 (%) | Top-3 (%) | Top-5 (%) | MRR | Süre (sn) |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Turkspell (TDK)** | **99,75** | **99,97** | **99,86** | **82,50** | **93,70** | **95,60** | **0,882** | 30,6 |
-| **Turkspell (Varsayılan)** | **99,75** | 98,73 | 99,24 | 80,70 | 91,70 | 93,80 | 0,864 | 28,4 |
-| **Turkspell (DD)** | 99,55 | 98,73 | 99,14 | 80,80 | 91,90 | 93,90 | 0,865 | 34,6 |
+| **Turkspell (TDK)** | **99,75** | **99,97** | **99,86** | **82,40** | **93,70** | **95,60** | **0,882** | 32,2 |
+| **Turkspell (Varsayılan)** | **99,75** | 98,73 | 99,24 | 80,80 | 91,90 | 93,90 | 0,865 | 33,1 |
+| **Turkspell (DD)** | 99,55 | 98,73 | 99,14 | 80,80 | 91,80 | 93,80 | 0,865 | 30,9 |
 | [**hunspell-tr-moz**](https://github.com/selimsum/hunspell-tr-moz) | 91,66 | 94,36 | 92,99 | 49,70 | 61,80 | 64,90 | 0,561 | 94,1 |
 | **Windows Spell API (tr-TR)** | 89,02 | 95,28 | 92,05 | 63,90 | 71,80 | 73,20 | 0,679 | **13,1** |
 | [**tdd-ai**](https://github.com/tdd-ai/hunspell-tr) | 90,54 | 93,17 | 91,83 | 49,30 | 60,80 | 63,60 | 0,553 | 38,5 |
@@ -56,9 +56,9 @@ Turkspell, standartlaştırılmış [**Turkspell Benchmark v3**](https://github.
 ### 2. Turkspell Benchmark v3 — Çift Standart / Dil Derneği (51.000 Temiz + 50.000 Hatalı Token)
 | Sözlük / Motor | Precision (%) | Recall (%) | F1 Skoru (%) | Top-1 (%) | Top-3 (%) | Top-5 (%) | MRR | Süre (sn) |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Turkspell (Varsayılan)** | **99,75** | 98,73 | **99,24** | 80,70 | 91,70 | 93,80 | 0,864 | 37,1 |
-| **Turkspell (TDK)** | 98,35 | **99,97** | 99,15 | **82,50** | **93,70** | **95,60** | **0,882** | 33,6 |
-| **Turkspell (DD)** | 99,54 | 98,73 | 99,13 | 80,70 | 91,80 | 93,80 | 0,864 | 29,2 |
+| **Turkspell (Varsayılan)** | **99,75** | 98,73 | **99,24** | 80,80 | 91,90 | 93,90 | 0,865 | 31,6 |
+| **Turkspell (TDK)** | 98,35 | **99,97** | 99,15 | **82,50** | **93,80** | **95,70** | **0,883** | 30,7 |
+| **Turkspell (DD)** | 99,54 | 98,73 | 99,13 | 80,60 | 91,60 | 93,60 | 0,863 | 34,3 |
 | [**hunspell-tr-moz**](https://github.com/selimsum/hunspell-tr-moz) | 91,66 | 94,36 | 92,99 | 49,70 | 61,80 | 64,90 | 0,561 | 77,3 |
 | **Windows Spell API (tr-TR)** | 88,17 | 95,28 | 91,59 | 63,90 | 71,80 | 73,20 | 0,679 | **11,5** |
 | [**tdd-ai**](https://github.com/tdd-ai/hunspell-tr) | 89,41 | 93,17 | 91,25 | 49,30 | 60,80 | 63,60 | 0,553 | 48,3 |
@@ -80,18 +80,18 @@ Turkspell, standartlaştırılmış [**Turkspell Benchmark v3**](https://github.
 ### 4. Uzmanlaşmış ve Ek Benchmark Paketleri (Turkspell vs. Windows Spell API & En İyi Hunspell Rakibi)
 | Benchmark Paketi | Turkspell (En İyi Profil) | Windows Spell API (`tr-TR`) | En İyi Hunspell Rakibi |
 |---|---|---|---|
-| **Turkspell v2 (TDK)** | **%99,45 F1** / **%86,20 Top-1** (DD; %86,10 Varsayılan) | %91,14 F1 / %66,80 Top-1 | %94,12 F1 / %60,50 Top-1 (`hunspell-tr-moz`) |
-| **Turkspell v2 (DD)** | **%99,31 F1** / **%85,30 Top-1** (Varsayılan) | %90,59 F1 / %63,80 Top-1 | %94,60 F1 / %62,60 Top-1 (`hunspell-tr-moz`) |
-| **Gold V4 (TDK)** | **%100,00 F1** / **%87,90 Top-1** (TDK) | %93,37 F1 / %66,30 Top-1 | %94,73 F1 / %54,70 Top-1 (`hunspell-tr-moz`) |
-| **Gold V4 (TDK + DD)** | **%99,95 F1** / **%89,20 Top-1** (Varsayılan) | %93,09 F1 / %66,80 Top-1 | %94,74 F1 / %54,50 Top-1 (`hunspell-tr-moz`) |
+| **Turkspell v2 (TDK)** | **%99,45 F1** / **%85,80 Top-1** (TDK; %85,70 Varsayılan) | %91,14 F1 / %66,80 Top-1 | %94,12 F1 / %60,50 Top-1 (`hunspell-tr-moz`) |
+| **Turkspell v2 (DD)** | **%99,30 F1** / **%85,30 Top-1** (Varsayılan) | %90,59 F1 / %63,80 Top-1 | %94,60 F1 / %62,60 Top-1 (`hunspell-tr-moz`) |
+| **Gold V4 (TDK)** | **%100,00 F1** / **%88,30 Top-1** (TDK) | %93,37 F1 / %66,30 Top-1 | %94,73 F1 / %54,70 Top-1 (`hunspell-tr-moz`) |
+| **Gold V4 (TDK + DD)** | **%99,95 F1** / **%89,00 Top-1** (Varsayılan) | %93,09 F1 / %66,80 Top-1 | %94,74 F1 / %54,50 Top-1 (`hunspell-tr-moz`) |
 | **Mukayese V1 (Clean)** | **%99,78 F1** / %74,50 Top-1 / %97,60 Top-5 (TDK) | %98,76 F1 / **%80,60 Top-1** | %99,09 F1 / %74,70 Top-1 (`hunspell-tr-moz` / `tdd-ai`) |
-| **Mukayese V2 (Clean)** | **%99,77 F1** / %66,00 Top-1 / %78,30 Top-5 (TDK; %78,60 DD) | %99,01 F1 / **%74,20 Top-1** | %99,34 F1 / %58,60 Top-1 (`hunspell-tr-moz`) |
+| **Mukayese V2 (Clean)** | **%99,77 F1** / %66,10 Top-1 / %78,40 Top-5 (TDK) | %99,01 F1 / **%74,20 Top-1** | %99,34 F1 / %58,60 Top-1 (`hunspell-tr-moz`) |
 | **Şapka / Circumflex (TDK)** | **%87,41 F1** / **%77,63 Top-1** (TDK) | %28,73 F1 / %1,32 Top-1 | %26,67 F1 / %1,05 Top-1 (`hunspell-tr-moz`) |
 | **Şapka / Circumflex (DD)** | **%98,64 F1** / **%97,31 Top-1** (DD) | %14,01 F1 / %0,90 Top-1 | %65,66 F1 / %6,73 Top-1 (`hunspell-tr-moz`) |
 | **Özel Adlar & Kesme** | **%85,77 F1** / **%72,80 Top-1** (TDK) · %85,69 F1 / **%72,90 Top-1** (Varsayılan) | %83,87 F1 / %63,90 Top-1 | %59,94 F1 / %25,80 Top-1 (`harunzafer` / `vdemir`) |
-| **Kısaltmalar (Birleşik)** | **%91,49 F1 (%100 P)** / **%79,66 Top-1** (Varsayılan) | %73,13 F1 / %35,17 Top-1 | %49,69 F1 / %13,14 Top-1 (`vdemir`) |
+| **Kısaltmalar (Birleşik)** | **%91,74 F1 (%100 P)** / **%80,93 Top-1** (Varsayılan) | %73,13 F1 / %35,17 Top-1 | %49,69 F1 / %13,14 Top-1 (`vdemir`) |
 | **Derin Eklemeli (Deep Affix)** | **%100,00 F1** / **%86,70 Top-1** / %93,70 Top-5 (TDK) | %98,95 F1 / %78,40 Top-1 | %99,97 F1 / %63,30 Top-1 (`harunzafer` / `tdd-ai`) |
-| **Vikipedi Akademik Derlem (`trwiki`)** | **%88,17 P / %78,98 R (%83,32 F1)** (Varsayılan) | — | — |
+| **Vikipedi Akademik Derlem (`trwiki`)** | **%88,22 P / %79,04 R (%83,38 F1)** (Varsayılan) | — | — |
 
 ---
 
@@ -130,7 +130,7 @@ turkspell/
 │   ├── utf8_flag_mapping.py   # Dondurulmuş UTF-8 bayrak eşleme tablosu
 │   └── validate_build.py      # Yapı bütünlüğü ve kalite kontrol aracı
 │
-├── tests/                     # Otomasyon ve Regresyon Test Paketi (112 test)
+├── tests/                     # Otomasyon ve Regresyon Test Paketi (114 test)
 │   ├── test_morphology.py     # Pozitif morfolojik çekim testleri
 │   ├── test_overgeneration.py # Aşırı üretim ve anomali engelleme testleri
 │   ├── test_suggestions.py    # Öneri kalitesi ve MRR kıyaslama testleri
@@ -186,7 +186,7 @@ Turkspell reposunda `master` branch'i **Varsayılan** profili temsil ederken, `t
 | **Zorunlu Anlam Ayrımı** | *mahkum*, *sukut* | ❌ Hata (*mahkûm*, *sükût* önerilir) | ❌ Hata (*mahkûm*, *sükût* önerilir) | TDK kurallarında şapkasız biçimi olmayan veya anlamı bozan kökler her iki sürümde de hata olarak işaretlenir. |
 | **Birleşik Sözcük Yazımı** | *özdenetim*, *sesgeçirmez*, *acıbadem* | ✅ Geçerli (Bitişik kabul edilir) | ❌ Hata (*öz denetim*, *ses geçirmez*, *acı badem* önerilir) | Dil Derneği kuralı gereği bitişik yazılan 2.500'ü aşkın birleşik kelime `master` dalında tanınırken, `tdk` branch'inde TDK'nin ayrı yazım kuralı (*öz denetim*, *acı badem*) uygulanır. |
 | **İkili Yumuşama (Dual-Voicing)** | *teleskobu* / *teleskopu* | ✅ İkisi de geçerli | Yalnızca *teleskobu* geçerli (*teleskopu* elenir) | TDK yabancı kökenli bazı kelimelerde ünlüyle başlayan ek aldığında yumuşama öngörürken (*teleskobu*, *bergamodu*, *bacı*), Dil Derneği sert ünsüzü korur (*teleskopu*, *bergamotu*). `master` her iki tercihi de geçerli sayar. |
-| **Sözcük Dağarcığı (Kök Sayısı)** | Leksikon genişliği | **127.357** kök (TDK + Dil Derneği + Bilim-Sanat + Modern/Özel Ad) | **116.813** kök (Yalnızca Resmî TDK + Bilim-Sanat) | `tdk` branch'i Dil Derneğine özgü yaklaşık 10.500 kök ve türevi katı TDK uyumu adına sözlükten temizlemiştir. |
+| **Sözcük Dağarcığı (Kök Sayısı)** | Leksikon genişliği | **127.360** kök (TDK + Dil Derneği + Bilim-Sanat + Modern/Özel Ad) | **116.812** kök (Yalnızca Resmî TDK + Bilim-Sanat) | `tdk` branch'i Dil Derneğine özgü yaklaşık 10.500 kök ve türevi katı TDK uyumu adına sözlükten temizlemiştir. |
 | **Önerilen Kullanım Alanı** | Hedef Kitle | Web tarayıcıları (Firefox), günlük yazışmalar, blog ve serbest metinler (maksimum konfor, sıfır yanlış alarm). | Resmî devlet yazışmaları, akademik tezler, TDK imla standardını zorunlu tutan yayınevleri. |
 
 ---
@@ -197,9 +197,9 @@ Turkspell, şişirilmiş statik kurallar veya yüz binlerce çekimli sözcük ye
 
 | Sözlük / Profil | `.aff` Boyutu | `.dic` Boyutu | **Toplam Boyut** | Kök Başlık Sayısı (Stems) | Mimari / Biçim |
 |---|:---:|:---:|:---:|:---:|:---:|
-| **Turkspell Varsayılan** | **1,39 MB** | **7,16 MB** | **8,55 MB** | 127.357 | Dinamik Zincirleme UTF-8 Bayrak (~0,77 MB XPI) |
-| **Turkspell TDK Profili** | 1,46 MB | 6,47 MB | **7,94 MB** | 116.813 | Katı TDK Şapka/Kök Standardı (~0,73 MB XPI) |
-| **Turkspell Dil Derneği Profili** | 1,39 MB | 6,73 MB | **8,12 MB** | 121.774 | Dil Derneği Şapkasızlaşma Standardı |
+| **Turkspell Varsayılan** | **1,39 MB** | **7,16 MB** | **8,55 MB** | 127.360 | Dinamik Zincirleme UTF-8 Bayrak (~0,77 MB XPI) |
+| **Turkspell TDK Profili** | 1,46 MB | 6,47 MB | **7,94 MB** | 116.812 | Katı TDK Şapka/Kök Standardı (~0,73 MB XPI) |
+| **Turkspell Dil Derneği Profili** | 1,39 MB | 6,73 MB | **8,12 MB** | 121.775 | Dil Derneği Şapkasızlaşma Standardı |
 | **Windows Spell API (tr-TR)** | — | — | **Sistem Yerleşik** | — | Win32 COM (`MsSpell`, haricî dosya ayak izi yok) |
 | [**hunspell-tr-moz**](https://github.com/selimsum/hunspell-tr-moz) | 31,79 MB | 1,30 MB | **33,10 MB** | 86.460 | Statik Uzun Bayrak Bloku |
 | [**tdd-ai**](https://github.com/tdd-ai/hunspell-tr) | 2,35 MB | 34,54 MB | **36,88 MB** | 75.909 | Aşırı Büyük `.dic` Leksikonu |
@@ -474,11 +474,11 @@ MAP sşSŞ       # Islıklı ünsüz varyantları
 MAP '’‘        # Kesme işareti ve tipografik tırnaklar
 ```
 
-Bu ayrık matris sayesinde kullanıcı örneğin `ruzgar` yazdığında motor doğrudan `rüzgâr` önerisine, `imkani` yazdığında `imkânı` önerisine yönlendirilir; birden fazla noktalı/şapkalı harf eksikliği bulunan `ASCII-stripped` hatalarda Derin Eklemeli (Deep Affixation) Top-1 başarısı **%86,10** düzeyine (TDK profilinde **%86,70**) çıkar.
+Bu ayrık matris sayesinde kullanıcı örneğin `ruzgar` yazdığında motor doğrudan `rüzgâr` önerisine, `imkani` yazdığında `imkânı` önerisine yönlendirilir; birden fazla noktalı/şapkalı harf eksikliği bulunan `ASCII-stripped` hatalarda Derin Eklemeli (Deep Affixation) Top-1 başarısı **%86,00** düzeyine (TDK profilinde **%86,70**) çıkar.
 
 #### 2. Kapsamlı Fonetik ve İmla Düzeltme Tablosu (`REP`)
 
-[`tools/build.py`](tools/build.py) tarafından derlenen `tr.aff` dosyasına Türkçenin en yaygın yazım yanlışlarını kapsayan, FineWeb-2 derlem madenciliği + `Qwen4`/`Bilge-9B` denetimiyle zenginleştirilmiş **7.848** özel `REP` kuralı dahil toplam **9.639** `REP` kuralı (TDK profilinde **12.217**, DD profilinde **9.792**) enjekte edilir:
+[`tools/build.py`](tools/build.py) tarafından derlenen `tr.aff` dosyasına Türkçenin en yaygın yazım yanlışlarını kapsayan, FineWeb-2 derlem madenciliği + `Qwen4`/`Bilge-9B` denetimiyle zenginleştirilmiş **7.852** özel `REP` kuralı dahil toplam **9.643** `REP` kuralı (TDK profilinde **12.221**, DD profilinde **9.796**) enjekte edilir:
 
 * **Fonetik ve Düzeltme İşareti Ayrımı**:
   `adeti -> âdeti / adedi` | `adete -> âdete / adede` | `adetin -> âdetin / adedin`
@@ -589,9 +589,9 @@ Bu proje **MIT Lisansı** altında özgür bir yazılım olarak sunulmaktadır. 
 * **High Accuracy**: Does not falsely flag legitimate words in clean, well-formed Turkish texts. Delivers top-tier performance with zero false alarms in evaluation benchmarks.
 * **Strict Linguistic Authority**: References the **Turkish Language Association (TDK) Writing Guide (2026 Edition)**, the **TDK Science and Arts Terms Lexicon** (4,934 terms), and the **Dil Derneği** vocabulary. Purged of crawler spam, fabricated roots, and foreign term pollution.
 * **Dual-Standard Compatibility**: Accepts both TDK orthography (*dâhil*, *lâzım*, *resmî*) and Dil Derneği conventions (*dahil*, *lazım*, *resmi*) by default, while supporting specialized profiles.
-* **Corpus-Driven Morphology & AI Auditing**: Enhanced via **FineWeb-2** (3M Turkish documents, 1.12B+ tokens) scanning and dual `Qwen4-35B` + `Bilge-9B-base` verification—capturing productive derivational and suffix-chain families (*-ırlık/-irlik*, *-ebilirlik*, *-emezlik*, *-kenki*, *-dığındandır*, etc.), phonological distinctions (*adet/adedi* vs. *âdet/âdeti*), **593 verified `CompoundP3sg` possessive compounds** (*adaçayı/adaçayları*, *yılankemiği/yılankemikleri*), **1,464** modern Turkish lemmas, **16,726** proper nouns, and **10,326** official abbreviations audited against TDK/DD authority. Detailed audit logs live in [`reports/`](reports/).
-* **Disjoint Suggestion Matrix (`MAP 8` & 9,639+ `REP` Rules)**: Replacing overlapping character classes with strictly disjoint `MAP 8` (`uüûUÜÛ`, `iıîİIÎ`) and **7,848** curated custom `REP` rules (**9,639** total in Universal, **12,217** in TDK, **9,792** in DD) delivers **86.70%** Top-1 (**93.70%** Top-5) on Deep Affixation (TDK; **86.10% / 93.80%** in Universal) and **82.50% Top-1 / 95.60% Top-5 (0.882 MRR)** on Benchmark v3 TDK.
-* **Lightweight, Optimized & Fast**: **127,357** sanitized root stems (**116,813** in TDK; **121,774** in DD) and single-character UTF-8 flag architecture designed for minimal RAM consumption.
+* **Corpus-Driven Morphology & AI Auditing**: Enhanced via **FineWeb-2** (3M Turkish documents, 1.12B+ tokens) scanning and dual `Qwen4-35B` + `Bilge-9B-base` verification—capturing productive derivational and suffix-chain families (*-ırlık/-irlik*, *-ebilirlik*, *-emezlik*, *-kenki*, *-dığındandır*, etc.), phonological distinctions (*adet/adedi* vs. *âdet/âdeti*), **593 verified `CompoundP3sg` possessive compounds** (*adaçayı/adaçayları*, *yılankemiği/yılankemikleri*), **1,466** modern Turkish lemmas, **16,726** proper nouns, and **10,325** official abbreviations audited against TDK/DD authority. Detailed audit logs live in [`reports/`](reports/).
+* **Disjoint Suggestion Matrix (`MAP 8` & 9,643+ `REP` Rules)**: Replacing overlapping character classes with strictly disjoint `MAP 8` (`uüûUÜÛ`, `iıîİIÎ`) and **7,852** curated custom `REP` rules (**9,643** total in Universal, **12,221** in TDK, **9,796** in DD) delivers **86.70%** Top-1 (**93.70%** Top-5) on Deep Affixation (TDK; **86.00% / 93.70%** in Universal) and **82.40% Top-1 / 95.60% Top-5 (0.882 MRR)** on Benchmark v3 TDK.
+* **Lightweight, Optimized & Fast**: **127,360** sanitized root stems (**116,812** in TDK; **121,775** in DD) and single-character UTF-8 flag architecture designed for minimal RAM consumption.
 
 ---
 
@@ -609,9 +609,9 @@ Turkspell delivers **99.75–100.00% Precision**, **99.97% Recall**, **99.86% F1
 ### 1. Turkspell Benchmark v3 — TDK Standard (50,000 Clean + 50,000 Misspelled Tokens)
 | Dictionary / Engine | Precision (%) | Recall (%) | F1 Score (%) | Top-1 (%) | Top-3 (%) | Top-5 (%) | MRR | Latency (s) |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Turkspell (TDK)** | **99.75** | **99.97** | **99.86** | **82.50** | **93.70** | **95.60** | **0.882** | 30.6 |
-| **Turkspell (Default)** | **99.75** | 98.73 | 99.24 | 80.70 | 91.70 | 93.80 | 0.864 | 28.4 |
-| **Turkspell (DD)** | 99.55 | 98.73 | 99.14 | 80.80 | 91.90 | 93.90 | 0.865 | 34.6 |
+| **Turkspell (TDK)** | **99.75** | **99.97** | **99.86** | **82.40** | **93.70** | **95.60** | **0.882** | 32.2 |
+| **Turkspell (Default)** | **99.75** | 98.73 | 99.24 | 80.80 | 91.90 | 93.90 | 0.865 | 33.1 |
+| **Turkspell (DD)** | 99.55 | 98.73 | 99.14 | 80.80 | 91.80 | 93.80 | 0.865 | 30.9 |
 | [**hunspell-tr-moz**](https://github.com/selimsum/hunspell-tr-moz) | 91.66 | 94.36 | 92.99 | 49.70 | 61.80 | 64.90 | 0.561 | 94.1 |
 | **Windows Spell API (tr-TR)** | 89.02 | 95.28 | 92.05 | 63.90 | 71.80 | 73.20 | 0.679 | **13.1** |
 | [**tdd-ai**](https://github.com/tdd-ai/hunspell-tr) | 90.54 | 93.17 | 91.83 | 49.30 | 60.80 | 63.60 | 0.553 | 38.5 |
@@ -621,9 +621,9 @@ Turkspell delivers **99.75–100.00% Precision**, **99.97% Recall**, **99.86% F1
 ### 2. Turkspell Benchmark v3 — Dual-Standard / Dil Derneği (51,000 Clean + 50,000 Misspelled Tokens)
 | Dictionary / Engine | Precision (%) | Recall (%) | F1 Score (%) | Top-1 (%) | Top-3 (%) | Top-5 (%) | MRR | Latency (s) |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Turkspell (Default)** | **99.75** | 98.73 | **99.24** | 80.70 | 91.70 | 93.80 | 0.864 | 37.1 |
-| **Turkspell (TDK)** | 98.35 | **99.97** | 99.15 | **82.50** | **93.70** | **95.60** | **0.882** | 33.6 |
-| **Turkspell (DD)** | 99.54 | 98.73 | 99.13 | 80.70 | 91.80 | 93.80 | 0.864 | 29.2 |
+| **Turkspell (Default)** | **99.75** | 98.73 | **99.24** | 80.80 | 91.90 | 93.90 | 0.865 | 31.6 |
+| **Turkspell (TDK)** | 98.35 | **99.97** | 99.15 | **82.50** | **93.80** | **95.70** | **0.883** | 30.7 |
+| **Turkspell (DD)** | 99.54 | 98.73 | 99.13 | 80.60 | 91.60 | 93.60 | 0.863 | 34.3 |
 | [**hunspell-tr-moz**](https://github.com/selimsum/hunspell-tr-moz) | 91.66 | 94.36 | 92.99 | 49.70 | 61.80 | 64.90 | 0.561 | 77.3 |
 | **Windows Spell API (tr-TR)** | 88.17 | 95.28 | 91.59 | 63.90 | 71.80 | 73.20 | 0.679 | **11.5** |
 | [**tdd-ai**](https://github.com/tdd-ai/hunspell-tr) | 89.41 | 93.17 | 91.25 | 49.30 | 60.80 | 63.60 | 0.553 | 48.3 |
@@ -645,18 +645,18 @@ Turkspell delivers **99.75–100.00% Precision**, **99.97% Recall**, **99.86% F1
 ### 4. Specialized & Additional Benchmark Suites (Turkspell vs. Windows Spell API & Best Hunspell Competitor)
 | Benchmark Suite | Turkspell (Best Profile) | Windows Spell API (`tr-TR`) | Best Hunspell Competitor |
 |---|---|---|---|
-| **Turkspell v2 (TDK)** | **99.45% F1** / **86.20% Top-1** (DD; 86.10% Default) | 91.14% F1 / 66.80% Top-1 | 94.12% F1 / 60.50% Top-1 (`hunspell-tr-moz`) |
-| **Turkspell v2 (DD)** | **99.31% F1** / **85.30% Top-1** (Default) | 90.59% F1 / 63.80% Top-1 | 94.60% F1 / 62.60% Top-1 (`hunspell-tr-moz`) |
-| **Gold V4 (TDK-only)** | **100.00% F1** / **87.90% Top-1** (TDK) | 93.37% F1 / 66.30% Top-1 | 94.73% F1 / 54.70% Top-1 (`hunspell-tr-moz`) |
-| **Gold V4 (TDK + DD)** | **99.95% F1** / **89.20% Top-1** (Default) | 93.09% F1 / 66.80% Top-1 | 94.74% F1 / 54.50% Top-1 (`hunspell-tr-moz`) |
+| **Turkspell v2 (TDK)** | **99.45% F1** / **85.80% Top-1** (TDK; 85.70% Default) | 91.14% F1 / 66.80% Top-1 | 94.12% F1 / 60.50% Top-1 (`hunspell-tr-moz`) |
+| **Turkspell v2 (DD)** | **99.30% F1** / **85.30% Top-1** (Default) | 90.59% F1 / 63.80% Top-1 | 94.60% F1 / 62.60% Top-1 (`hunspell-tr-moz`) |
+| **Gold V4 (TDK-only)** | **100.00% F1** / **88.30% Top-1** (TDK) | 93.37% F1 / 66.30% Top-1 | 94.73% F1 / 54.70% Top-1 (`hunspell-tr-moz`) |
+| **Gold V4 (TDK + DD)** | **99.95% F1** / **89.00% Top-1** (Default) | 93.09% F1 / 66.80% Top-1 | 94.74% F1 / 54.50% Top-1 (`hunspell-tr-moz`) |
 | **Mukayese V1 (Clean)** | **99.78% F1** / 74.50% Top-1 / 97.60% Top-5 (TDK) | 98.76% F1 / **80.60% Top-1** | 99.09% F1 / 74.70% Top-1 (`hunspell-tr-moz` / `tdd-ai`) |
-| **Mukayese V2 (Clean)** | **99.77% F1** / 66.00% Top-1 / 78.30% Top-5 (TDK; 78.60% DD) | 99.01% F1 / **74.20% Top-1** | 99.34% F1 / 58.60% Top-1 (`hunspell-tr-moz`) |
+| **Mukayese V2 (Clean)** | **99.77% F1** / 66.10% Top-1 / 78.40% Top-5 (TDK) | 99.01% F1 / **74.20% Top-1** | 99.34% F1 / 58.60% Top-1 (`hunspell-tr-moz`) |
 | **Circumflex (TDK)** | **87.41% F1** / **77.63% Top-1** (TDK) | 28.73% F1 / 1.32% Top-1 | 26.67% F1 / 1.05% Top-1 (`hunspell-tr-moz`) |
 | **Circumflex (DD)** | **98.64% F1** / **97.31% Top-1** (DD) | 14.01% F1 / 0.90% Top-1 | 65.66% F1 / 6.73% Top-1 (`hunspell-tr-moz`) |
 | **Proper Nouns & Apostrophe** | **85.77% F1** / **72.80% Top-1** (TDK) · 85.69% F1 / **72.90% Top-1** (Default) | 83.87% F1 / 63.90% Top-1 | 59.94% F1 / 25.80% Top-1 (`harunzafer` / `vdemir`) |
-| **Abbreviations (Combined)** | **91.49% F1 (100% P)** / **79.66% Top-1** (Default) | 73.13% F1 / 35.17% Top-1 | 49.69% F1 / 13.14% Top-1 (`vdemir`) |
+| **Abbreviations (Combined)** | **91.74% F1 (100% P)** / **80.93% Top-1** (Default) | 73.13% F1 / 35.17% Top-1 | 49.69% F1 / 13.14% Top-1 (`vdemir`) |
 | **Deep Affixation Stress Test** | **100.00% F1** / **86.70% Top-1** / 93.70% Top-5 (TDK) | 98.95% F1 / 78.40% Top-1 | 99.97% F1 / 63.30% Top-1 (`harunzafer` / `tdd-ai`) |
-| **Wikipedia Academic Corpus (`trwiki`)** | **88.17% P / 78.98% R (83.32% F1)** (Default) | — | — |
+| **Wikipedia Academic Corpus (`trwiki`)** | **88.22% P / 79.04% R (83.38% F1)** (Default) | — | — |
 
 ---
 
@@ -695,7 +695,7 @@ turkspell/
 │   ├── utf8_flag_mapping.py   # Frozen UTF-8 flag mapping registry
 │   └── validate_build.py      # Build integrity & quality verification tool
 │
-├── tests/                     # Automated Testing & Regression Test Suite (112 tests)
+├── tests/                     # Automated Testing & Regression Test Suite (114 tests)
 │   ├── test_morphology.py     # Positive morphological inflection tests
 │   ├── test_overgeneration.py # Overgeneration and anomaly prevention tests
 │   ├── test_suggestions.py    # Suggestion quality and MRR evaluation tests
@@ -751,7 +751,7 @@ In the Turkspell repository, the `master` branch represents the **Default** prof
 | **Mandatory Semantic Disambiguation** | *mahkum*, *sukut* | ❌ Error (Suggests *mahkûm*, *sükût*) | ❌ Error (Suggests *mahkûm*, *sükût*) | Both branches purge illicit unhatted duplicates. |
 | **Compound Word Orthography** | *özdenetim*, *sesgeçirmez*, *acıbadem* | ✅ Valid (Joined compound) | ❌ Error (Suggests *öz denetim*, *ses geçirmez*, *acı badem*) | Dil Derneği joins these 2,500+ compound nouns, which `master` accepts. The `tdk` branch strictly enforces TDK's separated open compounds. |
 | **Dual Voicing Behavior** | *teleskobu* vs. *teleskopu* | ✅ Both accepted | Only *teleskobu* accepted | TDK rules voice foreign loanwords before vowels (*teleskobu*, *bergamodu*), while Dil Derneği maintains unvoiced consonants (*teleskopu*, *bergamotu*). `master` supports both. |
-| **Stem Vocabulary Count** | Lexicon coverage | **127,357** stems (TDK + DD + Science & Arts + Modern/Names) | **116,813** stems (Strict TDK + Science & Arts) | The `tdk` branch purges ~10,500 Dil Derneği-exclusive lemmas to guarantee 100% adherence to TDK's official lexicon. |
+| **Stem Vocabulary Count** | Lexicon coverage | **127,360** stems (TDK + DD + Science & Arts + Modern/Names) | **116,812** stems (Strict TDK + Science & Arts) | The `tdk` branch purges ~10,500 Dil Derneği-exclusive lemmas to guarantee 100% adherence to TDK's official lexicon. |
 | **Target Use Case** | Audience | Web browsing (Firefox), content creation, blogging, everyday typing (zero false alarms). | Academic research, government documents, official correspondence, and TDK-compliant publishers. |
 
 ---
@@ -762,9 +762,9 @@ Rather than bloated static rule sets or hundreds of thousands of pre-inflected w
 
 | Dictionary / Profile | `.aff` Size | `.dic` Size | **Total Size** | Root Stems Count | Architecture / Format |
 |---|:---:|:---:|:---:|:---:|:---:|
-| **Turkspell Default** | **1.39 MB** | **7.16 MB** | **8.55 MB** | 127,357 | Dynamic Chained UTF-8 Flags (~0.77 MB XPI) |
-| **Turkspell TDK Profile** | 1.46 MB | 6.47 MB | **7.94 MB** | 116,813 | Strict TDK Circumflex/Stem Rules (~0.73 MB XPI) |
-| **Turkspell Dil Derneği Profile** | 1.39 MB | 6.73 MB | **8.12 MB** | 121,774 | Dil Derneği Unaccented Conventions |
+| **Turkspell Default** | **1.39 MB** | **7.16 MB** | **8.55 MB** | 127,360 | Dynamic Chained UTF-8 Flags (~0.77 MB XPI) |
+| **Turkspell TDK Profile** | 1.46 MB | 6.47 MB | **7.94 MB** | 116,812 | Strict TDK Circumflex/Stem Rules (~0.73 MB XPI) |
+| **Turkspell Dil Derneği Profile** | 1.39 MB | 6.73 MB | **8.12 MB** | 121,775 | Dil Derneği Unaccented Conventions |
 | **Windows Spell API (tr-TR)** | — | — | **OS Built-in** | — | Win32 COM (`MsSpell`, no external file footprint) |
 | [**hunspell-tr-moz**](https://github.com/selimsum/hunspell-tr-moz) | 31.79 MB | 1.30 MB | **33.10 MB** | 86,460 | Static Long-Flag Block |
 | [**tdd-ai**](https://github.com/tdd-ai/hunspell-tr) | 2.35 MB | 34.54 MB | **36.88 MB** | 75,909 | Oversized `.dic` Lexicon |
@@ -1039,11 +1039,11 @@ MAP sşSŞ       # Sibilant consonants
 MAP '’‘        # Apostrophe variants and typographic quotes
 ```
 
-When a user types `ruzgar`, the engine directly surfaces `rüzgâr` as the Rank 1 suggestion; typing `imkani` prioritizes `imkânı`; and multi-diacritic ASCII-stripped typos reach **86.10% Top-1** (**93.80% Top-5**) on Deep Affixation (**86.70% / 93.70%** on TDK profile).
+When a user types `ruzgar`, the engine directly surfaces `rüzgâr` as the Rank 1 suggestion; typing `imkani` prioritizes `imkânı`; and multi-diacritic ASCII-stripped typos reach **86.00% Top-1** (**93.70% Top-5**) on Deep Affixation (**86.70% / 93.70%** on TDK profile).
 
 #### 2. Comprehensive Phonetic & Typo Replacement Table (`REP`)
 
-Injected into `tr.aff` by [`tools/build.py`](tools/build.py), the `REP` table features **7,848** curated custom rules mined from FineWeb-2 and verified with `Qwen4`/`Bilge-9B` (**9,639** total rules in Universal, **12,217** in TDK profile, **9,792** in DD profile):
+Injected into `tr.aff` by [`tools/build.py`](tools/build.py), the `REP` table features **7,852** curated custom rules mined from FineWeb-2 and verified with `Qwen4`/`Bilge-9B` (**9,643** total rules in Universal, **12,221** in TDK profile, **9,796** in DD profile):
 
 * **Phonetic & Circumflex Disambiguation**:
   `adeti -> âdeti / adedi` | `adete -> âdete / adede` | `adetin -> âdetin / adedin`

@@ -37555,9 +37555,7 @@
   {
     "lemma": "Göcek",
     "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
+    "attributes": []
   },
   {
     "lemma": "Gödek",
@@ -52582,11 +52580,6 @@
     "attributes": [
       "NoSuggest"
     ]
-  },
-  {
-    "lemma": "Korg",
-    "pos": "ProperNoun",
-    "attributes": []
   },
   {
     "lemma": "Korgan",
@@ -106226,5 +106219,10 @@
     "attributes": [
       "NoSuggest"
     ]
+  },
+  {
+    "lemma": "Şemsi",
+    "pos": "ProperNoun",
+    "attributes": []
   }
 ]

@@ -1476,6 +1476,19 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         _, rejected = check_words(valid)
         self.assertEqual(rejected, [], f"Step 24B valid forms rejected: {rejected}")
 
+    def test_step25_undotted_abbrevs_and_universal_modern(self):
+        """Step 25B: bare Ltd/Korg rejected, dotted & homographs kept, Universal-only premium/admin gated."""
+        valid = ["Ltd.", "Korg.", "Bl.", "bl.", "Sb", "Yb", "Kora", "Tuğa", "trük"]
+        invalid = ["Ltd", "Korg"]
+        if is_universal_profile():
+            valid.extend(["premium", "admin"])
+        if is_tdk_profile():
+            invalid.extend(["premium", "admin"])
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 25B valid forms rejected: {rejected}")
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Step 25B illegal/leaked forms accepted: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()

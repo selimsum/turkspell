@@ -841,6 +841,46 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_step25_rep_fixes_abbrevs_and_oov_top1(self):
+        """Step 25B: Track 1 REP fixes/promotions, Track 3 bare->dotted REPs, Track 4 high-impact Top-1 fixes."""
+        test_pairs = [
+            # Track 1 fixed & promoted REPs
+            ("temelkuran", "temel kural", 1),
+            ("emeklı", "emekli", 1),
+            ("şemşipaşa", "Şemsi Paşa", 1),
+            ("tiktokta", "TikTok'ta", 1),
+            ("insuflasyon", "enflasyon", 1),
+            ("düşünüyom", "düşünüyorum", 1),
+            ("gidiyon", "gidiyorsun", 1),
+            ("oyuzden", "o yüzden", 1),
+            ("ayçicek", "ayçiçeği", 1),
+            ("cikaracak", "çıkaracak", 1),
+            ("Atgm", "Atğm.", 1),
+            ("istesende", "istesen de", 1),
+            ("hükumetimiz", "hükûmetimiz", 1),
+            ("gocek", "Göcek", 1),
+            ("kavrami", "kavramı", 1),
+            ("beenim", "benim", 1),
+            # Track 3 bare -> dotted REPs
+            ("Ltd", "Ltd.", 1),
+            ("Korg", "Korg.", 1),
+            ("Bl", "Bl.", 1),
+            ("bl", "bl.", 1),
+            ("Ort", "Ort.", 1),
+            ("huk", "huk.", 2),
+            ("fiz", "fiz.", 1),
+            ("telg", "telg.", 1),
+            ("tic", "tic.", 1),
+            ("zool", "zool.", 1),
+            ("işl", "işl.", 1),
+            # Track 4 high-impact Top-1 fixes
+            ("türkiyenin", "Türkiye'nin", 1),
+            ("türk", "Türk", 1),
+            ("türkçe", "Türkçe", 1),
+            ("iphone", "iPhone", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
 
 if __name__ == "__main__":
     unittest.main()

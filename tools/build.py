@@ -1668,7 +1668,7 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
         if profile == "tdk" and n in ("Elazığ", "Hakkari"):
             continue
         if (n in unhatted_to_purge or n_lower in unhatted_to_purge) and not any(c in n for c in "âîû"):
-            if not (profile != "tdk" and n in ("Elazığ", "Hakkari")) and n not in ("Erkan", "Kamil"):
+            if not (profile != "tdk" and n in ("Elazığ", "Hakkari")) and n not in ("Erkan", "Kamil", "Şemsi"):
                 continue
         if profile == "tdk" and n not in custom_names_orig and n_lower in dd_words_to_purge:
             continue
