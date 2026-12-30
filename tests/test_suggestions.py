@@ -881,6 +881,47 @@ class TestSuggestionRanking(unittest.TestCase):
         ]
         self.assertPairsSuggested(test_pairs)
 
+    def test_step26_undotted_abbrevs_and_unshadowed_reps(self):
+        """Step 26: bare->dotted abbrev REPs, promoted unshadowed REPs, unlocked proper REPs, and fixed wrong-target REPs."""
+        test_pairs = [
+            # Option 2A: pure undotted abbreviation REPs
+            ("dk", "dk.", 1),
+            ("sn", "sn.", 1),
+            ("kr", "kr.", 1),
+            ("krş", "krş.", 1),
+            ("Or", "Or.", 1),
+            # Option 2B: 12 promoted unshadowed exact REPs
+            ("devami", "devamı", 1),
+            ("ıkili", "ikili", 1),
+            ("ıkisi", "ikisi", 1),
+            ("arasin", "arasın", 1),
+            ("yaslarinda", "yaşlarında", 1),
+            ("yasamadim", "yaşamadım", 1),
+            ("haslanmis", "haşlanmış", 1),
+            ("yasiyor", "yaşıyor", 1),
+            ("yasiyorum", "yaşıyorum", 1),
+            ("kisminin", "kısmının", 1),
+            ("cokta", "çok da", 1),
+            ("nasilda", "nasıl da", 1),
+            # Option 2B: 6 unlocked zero-collision NoSuggest proper nouns
+            ("tüvturk", "TÜVTÜRK", 1),
+            ("cıtroen", "Citroen", 1),
+            ("vagner", "Wagner", 1),
+            ("acibadem", "Acıbadem", 1),
+            ("abdusselam", "Abdüsselam", 1),
+            ("çerkesya", "Çerkesya", 1),
+            # Option 2B: fixed wrong-target exact REPs
+            ("gorusmek", "görüşmek", 1),
+            ("bayılıyom", "bayılıyorum", 1),
+            ("olsalarda", "olsalar da", 1),
+            ("herşeyimi", "her şeyimi", 1),
+            ("istiyon", "istiyorsun", 1),
+            ("diyoz", "diyoruz", 1),
+            ("aşagıda", "aşağıda", 1),
+            ("bahcede", "bahçede", 1),
+        ]
+        self.assertPairsSuggested(test_pairs)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -41750,11 +41750,6 @@
     "attributes": []
   },
   {
-    "lemma": "Or",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
     "lemma": "Or.",
     "pos": "ProperNoun",
     "attributes": []
@@ -55014,9 +55009,7 @@
   {
     "lemma": "TÜVTÜRK",
     "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
+    "attributes": []
   },
   {
     "lemma": "TÜYAP",
@@ -64329,11 +64322,6 @@
     "attributes": []
   },
   {
-    "lemma": "dk",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "dk.",
     "pos": "Noun",
     "attributes": []
@@ -64729,17 +64717,7 @@
     "attributes": []
   },
   {
-    "lemma": "kr",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
     "lemma": "kr.",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "krş",
     "pos": "Noun",
     "attributes": []
   },
@@ -65150,11 +65128,6 @@
   },
   {
     "lemma": "sm",
-    "pos": "Noun",
-    "attributes": []
-  },
-  {
-    "lemma": "sn",
     "pos": "Noun",
     "attributes": []
   },

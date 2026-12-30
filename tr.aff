@@ -34,7 +34,7 @@ MAP '’‘
 MAXDIFF 10
 MAXNGRAMSUGS 8
 
-REP 9643
+REP 9648
 REP sından$ 'sından
 REP sinden$ 'sinden
 REP sundan$ 'sundan
@@ -108,6 +108,18 @@ REP ^türkiyenin$ Türkiye'nin
 REP ^türk$ Türk
 REP ^türkçe$ Türkçe
 REP ^iphone$ iPhone
+REP ^devami$ devamı
+REP ^ıkili$ ikili
+REP ^ıkisi$ ikisi
+REP ^arasin$ arasın
+REP ^yaslarinda$ yaşlarında
+REP ^yasamadim$ yaşamadım
+REP ^haslanmis$ haşlanmış
+REP ^yasiyor$ yaşıyor
+REP ^yasiyorum$ yaşıyorum
+REP ^kisminin$ kısmının
+REP ^cokta$ çok_da
+REP ^nasilda$ nasıl_da
 REP ıcak$ acak
 REP ıcam$ acağım
 REP ıcaz$ acağız
@@ -2073,7 +2085,6 @@ REP ^yeralıyor$ yer_alıyor
 REP ^kırkbeş$ kırk_beş
 REP ^çipseti$ çip_seti
 REP ^enyakın$ en_yakın
-REP ^cokta$ çok_da
 REP ^hiçbirzaman$ hiçbir_zaman
 REP ^heyetlerarası$ heyetler_arası
 REP ^bilgievi$ bilgi_evi
@@ -2198,7 +2209,6 @@ REP ^İng$ İng.
 REP ^isp$ İsp.
 REP ^İsp$ İsp.
 REP ^cafe$ kafe
-REP ^ıkili$ ikili
 REP ^turkiye$ Türkiye
 REP ^osmanli$ Osmanlı
 REP ^türkiyeden$ Türkiye'den
@@ -2302,7 +2312,6 @@ REP ^asyaya$ Asya'ya
 REP ^cokk$ çok
 REP ^filistine$ Filistin'e
 REP ^tasir$ taşır
-REP ^arasin$ arasın
 REP ^belcika$ Belçika
 REP ^poliester$ polyester
 REP ^şanlıurfaya$ Şanlıurfa'ya
@@ -2366,7 +2375,6 @@ REP ^icerde$ içeride
 REP ^tklayn$ tıklayın
 REP ^iranı$ İran'ı
 REP ^rusyayı$ Rusya'yı
-REP ^ıkisi$ ikisi
 REP ^katalunya$ Katalonya
 REP ^viza$ vize
 REP ^pekala$ pekâlâ
@@ -2665,7 +2673,6 @@ REP ^bantgenişliği$ bant_genişliği
 REP ^seside$ sesi_de
 REP ^terketmeden$ terk_etmeden
 REP ^hayattada$ hayatta_da
-REP ^nasilda$ nasıl_da
 REP ^yetermi$ yeter_mi
 REP ^sevkedilmesi$ sevk_edilmesi
 REP ^önlibero$ ön_libero
@@ -3328,7 +3335,6 @@ REP ^ıslem$ işlem
 REP ^bekliycem$ bekleyeceğim
 REP ^kendısı$ kendisi
 REP ^kahramanmaras$ Kahramanmaraş
-REP ^yaslarinda$ yaşlarında
 REP ^matrıks$ matris
 REP ^naklıye$ nakliye
 REP ^ıkinci$ ikinci
@@ -3410,7 +3416,7 @@ REP ^ekrankartı$ ekran_kartı
 REP ^ısterseniz$ isterseniz
 REP ^reterdasyon$ retardasyon
 REP ^söylicem$ söyleyeceğim
-REP ^gorusmek$ görmek
+REP ^gorusmek$ görüşmek
 REP ^olanlari$ olanları
 REP ^bunlarin$ bunların
 REP ^bulabilrisiniz$ bulabilirsiniz
@@ -3469,7 +3475,6 @@ REP ^szler$ sözler
 REP ^yontemleri$ yöntemleri
 REP ^optıon$ opsiyon
 REP ^koleksıyon$ koleksiyon
-REP ^yasamadim$ yaşamadım
 REP ^ekonomık$ ekonomik
 REP ^ciddigazete$ ciddi_gazete
 REP ^naptorun$ ne_yaptın
@@ -3581,7 +3586,7 @@ REP ^kullanilir$ kullanılır
 REP ^aradim$ aradım
 REP ^ayrilmak$ ayrılmak
 REP ^aldigimiz$ aldığımız
-REP ^geliyon$ geliyor
+REP ^geliyon$ geliyorsun
 REP ^uygulanir$ uygulanır
 REP ^durumlari$ durumları
 REP ^günâh$ günah
@@ -3665,7 +3670,6 @@ REP ^kullanimi$ kullanımı
 REP ^degisiklikleri$ değişiklikleri
 REP ^soyleyecek$ söyleyecek
 REP ^gerçeklestirilen$ gerçekleştirilen
-REP ^haslanmis$ haşlanmış
 REP ^teskilat$ teşkilat
 REP ^ıstersen$ istersen
 REP ^artiyor$ artıyor
@@ -3907,7 +3911,6 @@ REP ^calismaya$ çalışmaya
 REP ^anlamıyom$ anlamıyorum
 REP ^yazıcam$ yazacağım
 REP ^anyonik$ anonim
-REP ^yasiyor$ yaşıyor
 REP ^anliyorum$ anlıyorum
 REP ^hayâtı$ hayatı
 REP ^olmamali$ olmamalı
@@ -3966,7 +3969,6 @@ REP ^bekliyolar$ bekliyorlar
 REP ^gerceklesecek$ gerçekleşecek
 REP ^dossi$ dosya
 REP ^gecicek$ geçecek
-REP ^devami$ devamı
 REP ^geçtigi$ geçtiği
 REP ^icten$ içten
 REP ^çalışıyom$ çalışıyorum
@@ -4020,7 +4022,7 @@ REP ^otomosyon$ otomasyon
 REP ^ıhmal$ ihmal
 REP ^sunmaktadir$ sunmaktadır
 REP ^büyüklügünde$ büyüklüğünde
-REP ^bayılıyom$ bayılıyor
+REP ^bayılıyom$ bayılıyorum
 REP ^edemiycem$ edemeyeceğim
 REP ^yapacagi$ yapacağı
 REP ^oylece$ öylece
@@ -4162,7 +4164,6 @@ REP ^ıbrahim$ İbrahim
 REP ^söylüyo$ söylüyor
 REP ^ariyom$ arıyorum
 REP ^lamayacak$ olamayacak
-REP ^yasiyorum$ yaşıyorum
 REP ^girdigim$ girdiğim
 REP ^yazari$ yazarı
 REP ^enerj$ enerji
@@ -4348,7 +4349,7 @@ REP ^çesitli$ çeşitli
 REP ^adroid$ Android
 REP ^berı$ beri
 REP ^söledim$ söyledim
-REP ^olsalarda$ olsa_da
+REP ^olsalarda$ olsalar_da
 REP ^mücadale$ mücadele
 REP ^diyabetes$ diyabet
 REP ^tamamladi$ tamamladı
@@ -4717,7 +4718,7 @@ REP ^degin$ değin
 REP ^otomotik$ otomatik
 REP ^yazdıgım$ yazdığım
 REP ^formulasyon$ formülasyon
-REP ^biliyon$ milyon
+REP ^biliyon$ biliyorsun
 REP ^bagirsak$ bağırsak
 REP ^konuşucak$ konuşacak
 REP ^begendim$ beğendim
@@ -4760,7 +4761,7 @@ REP ^lutuf$ lütuf
 REP ^âlemîn$ alemin
 REP ^cikicak$ çıkacak
 REP ^taşdan$ taştan
-REP ^ınsanların$ İnsanların
+REP ^ınsanların$ insanların
 REP ^yargi$ yargı
 REP ^vermiycem$ vermeyeceğim
 REP ^ilâç$ ilaç
@@ -4806,7 +4807,7 @@ REP ^ılgi$ ilgi
 REP ^bâtılı$ batılı
 REP ^sagir$ sağır
 REP ^benziyo$ benziyor
-REP ^bitenekadar$ bitmesine_kadar
+REP ^bitenekadar$ bitene_kadar
 REP ^manzarasi$ manzarası
 REP ^amator$ amatör
 REP ^basitce$ basitçe
@@ -5332,7 +5333,7 @@ REP ^simulasyonlar$ simülasyonlar
 REP ^isareti$ işareti
 REP ^birşeyimiz$ bir_şeyimiz
 REP ^kanli$ kanlı
-REP ^herşeyimi$ her_şeyim
+REP ^herşeyimi$ her_şeyimi
 REP ^dogumdan$ doğumdan
 REP ^müzigi$ müziği
 REP ^kullanilan$ kullanılan
@@ -5398,7 +5399,6 @@ REP ^bulundugum$ bulunduğum
 REP ^yuzde$ yüzde
 REP ^saci$ saçı
 REP ^şöförlerin$ şoförlerin
-REP ^kisminin$ kısmının
 REP ^kupasi$ kupası
 REP ^süperr$ süper
 REP ^cezasi$ cezai
@@ -5520,7 +5520,7 @@ REP ^sevdigini$ sevdiğini
 REP ^naptım$ ne_yaptım
 REP ^posizyon$ pozisyon
 REP ^ilkyarı$ ilk_yarı
-REP ^istiyon$ istiyor
+REP ^istiyon$ istiyorsun
 REP ^arabasi$ arabası
 REP ^kadinlara$ kadınlara
 REP ^gelmis$ gelmiş
@@ -5600,7 +5600,7 @@ REP ^erkegim$ erkeğim
 REP ^yillarca$ yıllarca
 REP ^suclu$ suçlu
 REP ^sevicem$ seveceğim
-REP ^ınsallah$ İnşallah
+REP ^ınsallah$ inşallah
 REP ^ızleme$ izleme
 REP ^menu$ menü
 REP ^ögle$ öğle
@@ -5664,7 +5664,7 @@ REP ^seviyodu$ seviyordu
 REP ^bulucaz$ bulacağız
 REP ^bişkin$ şişkin
 REP ^bayiliyorum$ bayılıyorum
-REP ^aşagıda$ aşağı_da
+REP ^aşagıda$ aşağıda
 REP ^tutucam$ tutacağım
 REP ^diabet$ diyabet
 REP ^cikacak$ çıkacak
@@ -5805,7 +5805,7 @@ REP ^yanlızlığa$ yalnızlığa
 REP ^olcam$ olacağım
 REP ^istedigimi$ istediğimi
 REP ^napıcam$ ne_yapacağım
-REP ^bulûğ$ buluğ
+REP ^bulûğ$ büluğ
 REP ^üstadlar$ ustalar
 REP ^yillara$ yıllara
 REP ^oynuyo$ oynuyor
@@ -5914,7 +5914,7 @@ REP ^sokuyodu$ sokuyordu
 REP ^komsiyon$ komisyon
 REP ^monitor$ monitör
 REP ^hanehalkının$ hane_halkının
-REP ^diyoz$ diyorlar
+REP ^diyoz$ diyoruz
 REP ^heyacanı$ heyecanı
 REP ^tuttugu$ tuttuğu
 REP ^kıravat$ kravat
@@ -6138,7 +6138,7 @@ REP ^biribirinden$ biri_birinden
 REP ^casıno$ kazino
 REP ^tiyolar$ tüyolar
 REP ^istakoz$ istasyon
-REP ^bahcede$ bahçe_de
+REP ^bahcede$ bahçede
 REP ^itimad$ itimat
 REP ^salayacak$ sallayacak
 REP ^mescid$ mescit
@@ -7887,6 +7887,11 @@ REP ^mec$ mec.
 REP ^fel$ fel.
 REP ^hek$ hek.
 REP ^fiz$ fiz.
+REP ^dk$ dk.
+REP ^sn$ sn.
+REP ^kr$ kr.
+REP ^krş$ krş.
+REP ^Or$ Or.
 REP yanliz yalnız
 REP deil değil
 REP diil değil
