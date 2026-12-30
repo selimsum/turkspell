@@ -1489,6 +1489,20 @@ class TestZemberekAnomalyRescues(unittest.TestCase):
         accepted_inv, _ = check_words(invalid)
         self.assertEqual(accepted_inv, [], f"Step 25B illegal/leaked forms accepted: {accepted_inv}")
 
+    def test_step26_tdk_proper_derivations_and_undotted_abbrevs(self):
+        """Step 26: TDK proper-noun LI/LK/SZ derivation parity and pure undotted abbreviation purge."""
+        valid = [
+            "Amsterdamlı", "Amsterdamlılar", "Beyrutlu", "Bangkoklu",
+            "Afganistanlı", "Andorralı", "Bişkekli", "Aşkabatlı", "Almanyalı",
+            "dk.", "sn.", "kr.", "krş.", "Or.",
+            "Hz", "Sn", "Md", "Sb", "Yb",
+        ]
+        invalid = ["dk", "sn", "kr", "krş", "Or"]
+        _, rejected = check_words(valid)
+        self.assertEqual(rejected, [], f"Step 26 valid forms rejected: {rejected}")
+        accepted_inv, _ = check_words(invalid)
+        self.assertEqual(accepted_inv, [], f"Step 26 illegal/leaked forms accepted: {accepted_inv}")
+
 
 if __name__ == "__main__":
     unittest.main()

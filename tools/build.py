@@ -66,6 +66,7 @@ UNDOTTED_ABBREV_PURGE = {
     "bl", "bs", "coğ", "doğ", "drl", "dzl", "ed", "ekon", "fel", "fiz", "fizy",
     "geom", "gn", "hek", "hlk", "huk", "jeol", "koor", "mec", "müz", "psikol",
     "sa", "sf", "snt", "sp", "çev", "TC",
+    "dk", "sn", "kr", "krş", "Or",
 }
 
 NON_DERIVED_PROPER_EXCEPTIONS = {
@@ -1200,7 +1201,7 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
         # 1b. In TDK profile, purge words unique to Dil Derneği; purge universal-only modern terms from TDK/DD
         if profile != "universal" and head_lower in universal_only_modern:
             continue
-        if profile == "tdk" and head_lower in dd_words_to_purge:
+        if profile == "tdk" and head_lower in dd_words_to_purge and head not in custom_names_orig:
             removed_dd_words += 1
             continue
         if profile == "dd" and head_lower in bilim_sanat_only_to_purge:
