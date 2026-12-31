@@ -45,7 +45,7 @@ def turkish_capitalize(s: str) -> str:
 ALL_CAPS_ABBREVS = {'abd', 'dna', 'gps', 'uuı', 'uv', 'bbc', 'vr', 'eeg', 'yz', 'sscb', 'esa', 'rfid', 'dehb', 'mit', 'ngc', 'hiv', 'sls', 'atp', 'cern', 'iq', 'tl'}
 
 CASE_PRESERVED_OVERRIDES = {
-    'khz': 'KHz',
+    'khz': 'kHz',
     'mhz': 'MHz',
     'eugh': 'EuGH',
     'amerika birleşik devletleri': 'Amerika Birleşik Devletleri',

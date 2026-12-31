@@ -324,7 +324,7 @@ Derleme hattı, web kazıyıcı veya filtrelenmemiş kullanıcı verileri yerine
 * **TDK Bilim ve Sanat Terimleri Sözlüğü ([`lexicons/bilim_sanat_lexicon.json`](lexicons/bilim_sanat_lexicon.json))**: TDK tarafından yayımlanan tıp, biyoloji, fizik, felsefe, sanat ve mühendislik alanlarındaki 4.934 adet temiz ve doğrulanmış terim kökü.
 * **Dil Derneği Yazım Kılavuzu ([`raw_data/dil_dernegi_words.txt`](raw_data/dil_dernegi_words.txt))**: Nispet eki `î` yerine `i` kullanımını standartlaştıran alternatif resmî lügat.
 * **Özel Adlar ve Yer İsimleri ([`lexicons/custom_names.json`](lexicons/custom_names.json))**: Türkiye mülkî idare birimleri, dünya ülkeleri, tarihî şahsiyetler ve doğrulanmış özel isimler.
-* **Resmî Kısaltmalar ([`lexicons/custom_abbreviations.json`](lexicons/custom_abbreviations.json))**: Büyük/küçük harf duyarlılığı korunan ulusal ve uluslararası kısaltmalar (`TBMM`, `TÜBİTAK`, `KHz`, `Wi-Fi`).
+* **Resmî Kısaltmalar ([`lexicons/custom_abbreviations.json`](lexicons/custom_abbreviations.json))**: Büyük/küçük harf duyarlılığı korunan ulusal ve uluslararası kısaltmalar (`TBMM`, `TÜBİTAK`, `kHz`, `Wi-Fi`).
 * **Zemberek Morfolojik Referansı ([`lexicons/zemberek_lexicon.json`](lexicons/zemberek_lexicon.json))**: Kök başlıkları, sözcük türleri (POS) ve morfotaktik özelliklerin çapraz doğrulaması.
 
 ### 2. Morfolojik Kural ve Bayrak Mimarisi
@@ -889,7 +889,7 @@ The build pipeline strictly avoids unfiltered web scrapes, relying entirely on v
 * **TDK Science & Arts Terms Lexicon ([`lexicons/bilim_sanat_lexicon.json`](lexicons/bilim_sanat_lexicon.json))**: 4,934 cleaned and verified academic stems across medicine, biology, physics, philosophy, arts, and engineering published by TDK.
 * **Dil Derneği Yazım Kılavuzu ([`raw_data/dil_dernegi_words.txt`](raw_data/dil_dernegi_words.txt))**: Official alternative lexicon standardizing nisba `î` to `i`.
 * **Proper Nouns & Geographic Names ([`lexicons/custom_names.json`](lexicons/custom_names.json))**: Verified proper nouns, administrative regions, countries, and historical figures.
-* **Official Abbreviations ([`lexicons/custom_abbreviations.json`](lexicons/custom_abbreviations.json))**: Case-preserved national and international acronyms (`TBMM`, `TÜBİTAK`, `KHz`, `Wi-Fi`).
+* **Official Abbreviations ([`lexicons/custom_abbreviations.json`](lexicons/custom_abbreviations.json))**: Case-preserved national and international acronyms (`TBMM`, `TÜBİTAK`, `kHz`, `Wi-Fi`).
 * **Zemberek Morphological Reference ([`lexicons/zemberek_lexicon.json`](lexicons/zemberek_lexicon.json))**: Cross-validated root stems, POS tags, and morphotactic attributes.
 
 ### 2. Morphological Rules and UTF-8 Flag Architecture
