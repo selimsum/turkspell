@@ -12465,16 +12465,7 @@
     "pos": "ProperNoun",
     "attributes": []
   },
-  {
-    "lemma": "Dl",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Dm",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
+
   {
     "lemma": "Doç.",
     "pos": "ProperNoun",
@@ -29003,13 +28994,7 @@
       "NoSuggest"
     ]
   },
-  {
-    "lemma": "KEV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
+
   {
     "lemma": "KEYDER",
     "pos": "ProperNoun",
@@ -29125,13 +29110,7 @@
       "NoSuggest"
     ]
   },
-  {
-    "lemma": "KG",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
+
   {
     "lemma": "KGB",
     "pos": "ProperNoun",
@@ -29877,13 +29856,7 @@
       "NoSuggest"
     ]
   },
-  {
-    "lemma": "KPA",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
+
   {
     "lemma": "KPB",
     "pos": "ProperNoun",
@@ -30802,13 +30775,7 @@
       "NoSuggest"
     ]
   },
-  {
-    "lemma": "KW",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
+
   {
     "lemma": "KYB",
     "pos": "ProperNoun",
@@ -30947,21 +30914,7 @@
       "NoSuggest"
     ]
   },
-  {
-    "lemma": "Kbit",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Kbps",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
-  {
-    "lemma": "Kbps'ye",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
+
   {
     "lemma": "Kd.",
     "pos": "ProperNoun",
@@ -34629,13 +34582,7 @@
       "NoSuggest"
     ]
   },
-  {
-    "lemma": "MEV",
-    "pos": "ProperNoun",
-    "attributes": [
-      "NoSuggest"
-    ]
-  },
+
   {
     "lemma": "MEWA",
     "pos": "ProperNoun",
@@ -37388,11 +37335,7 @@
     "pos": "ProperNoun",
     "attributes": []
   },
-  {
-    "lemma": "Mh",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
+
   {
     "lemma": "Mim.",
     "pos": "ProperNoun",
@@ -64286,11 +64229,7 @@
     "pos": "Noun",
     "attributes": []
   },
-  {
-    "lemma": "db",
-    "pos": "Noun",
-    "attributes": []
-  },
+
   {
     "lemma": "db.",
     "pos": "Noun",
@@ -64662,6 +64601,11 @@
     "attributes": []
   },
   {
+    "lemma": "kbit",
+    "pos": "Noun",
+    "attributes": []
+  },
+  {
     "lemma": "kbps",
     "pos": "Noun",
     "attributes": []
@@ -64716,11 +64660,7 @@
     "pos": "Noun",
     "attributes": []
   },
-  {
-    "lemma": "kw",
-    "pos": "Noun",
-    "attributes": []
-  },
+
   {
     "lemma": "l",
     "pos": "Noun",
@@ -64881,11 +64821,7 @@
     "pos": "ProperNoun",
     "attributes": []
   },
-  {
-    "lemma": "mhz",
-    "pos": "ProperNoun",
-    "attributes": []
-  },
+
   {
     "lemma": "mim",
     "pos": "Noun",

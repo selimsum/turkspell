@@ -827,7 +827,10 @@ UNIT_FLAG_MAP = {
     "kr": ACRO_O, "krş": ACRO_O,
 }
 
-KEEPCASE_UNIT_HEADS = frozenset({"kHz"})
+KEEPCASE_UNIT_HEADS = frozenset({
+    "kHz", "MHz", "kbps", "kW", "kPa", "keV", "MeV",
+    "kg", "mH", "dm", "dl", "dB", "kbit",
+})
 
 BRAND_FLAG_MAP = {
     "iPhone": (KC_FLAG or "") + PROPER_O,
