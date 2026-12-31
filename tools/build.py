@@ -827,6 +827,8 @@ UNIT_FLAG_MAP = {
     "kr": ACRO_O, "krş": ACRO_O,
 }
 
+KEEPCASE_UNIT_HEADS = frozenset({"kHz"})
+
 BRAND_FLAG_MAP = {
     "iPhone": (KC_FLAG or "") + PROPER_O,
     "iPad": (KC_FLAG or "") + PROPER_F + PROPER_B,
@@ -1875,6 +1877,8 @@ def build_sanitized_dic(tdk_words, dd_words, custom_abbrevs, custom_abbrevs_orig
                 continue
         if h in ("co", "Co"):
             fl_set.discard(_CK_CHAR)
+        if h in KEEPCASE_UNIT_HEADS and KC_FLAG:
+            fl_set.add(KC_FLAG)
         if NS_FLAG and h in globals().get("NOSUGGEST_EXACT_HEADS", set()) and h not in rep_keep_multi and h not in _s20_un_ns and "X" not in fl_set:
             fl_set.add(NS_FLAG)
         if NS_FLAG and h in _s20_un_ns:
